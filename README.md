@@ -13,7 +13,7 @@ Live address (once published): https://gearbench06.github.io/
 
 ## Before applying to Amazon Associates
 
-- Fill in the contact email (search for `[contact email to be added]` in `src/pages/privacy.html`, then rebuild).
+- Fill in the contact email (search for `gearbench06@gmail.com` in `src/pages/privacy.html`, then rebuild).
 - Have Will read the posts and the About page.
 
 ## After Associates approval: swap in the real tag
