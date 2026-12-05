@@ -1,0 +1,105 @@
+title: Best Filament Dryers for PLA and PETG: SUNLU, Creality, Polymaker and eSUN Compared
+category: 3d-printing
+order: 02
+description: Wet filament ruins prints. Here's what a filament dryer does, how hot it needs to get, and how the SUNLU S2 and S4, Creality Space Pi, Polymaker PolyDryer and eSUN eBOX compare, with current prices.
+date: 2026-12-05
+updated: 2026-12-05
+---
+If your PETG is stringing like a spider web and your PLA pops and crackles in the nozzle, the plastic is probably wet, not bad. Filament soaks up moisture from the air, and the usual fix is a dedicated dryer.
+
+These are researched picks. I went through manufacturer specs, independent roundups and listings. Prices and star ratings below are what I saw in Dec 2026 and can change.
+
+## Do you actually need one?
+
+Probably, if you print PETG or buy budget filament. The most repeated advice in Bambu forum threads we read is to dry PETG before every serious print. One owner wrote that PETG "drove me nuts, with stringing, blobs, and adhesion problems" until they started drying everything as soon as the bag was opened. Another reply in the same thread said you always want dry filament because it gives more uniform results.
+
+Budget brands add to it. A community roundup of Elegoo, eSUN and SUNLU calls "wet from the factory" the most repeated complaint about eSUN and says moisture absorption is the most cited issue with SUNLU, which ships in plain bags rather than vacuum-sealed packaging. Its advice: buy SUNLU when you have a dryer.
+
+If you only print PLA out of fresh vacuum-sealed bags and finish the spool in a few weeks, you can skip it. Everyone else, read on.
+
+## What to look for
+
+**Max temperature.** For PLA and PETG, 70 °C is plenty. SpoolClarity's spec-based roundup points out that every published PLA and PETG drying value it tracks is 70 °C or lower. You only need 80 °C and up for nylon, PC and carbon-fiber nylon blends.
+
+**Spool count.** One spool is the cheapest. Two to four spools is where it gets useful if you run an AMS or multiple colors.
+
+**Spool size.** Check the maximum spool diameter. The SUNLU S2, for example, is listed for spools up to about 210 mm in diameter and 85 mm wide, per FilamentFinders.
+
+**Feed while drying.** Most of the picks below let you feed the printer straight out of the box through a PTFE tube, so the filament keeps drying while you print.
+
+**Reference drying settings from the filament makers** (always check your own spool's label, these vary):
+
+| Filament | Maker guidance we found |
+|---|---|
+| Bambu PETG Basic | 65 °C for 8 hours (per FilamentPicks' summary) |
+| Polymaker PETG | 60 °C for 6 hours after moisture exposure (same source) |
+| Generic PLA / PETG | 50 °C if it gets wet (per 3D Fuel's guide) |
+| eSUN PLA | 4 to 6 hours at 45 °C if the spool wasn't sealed (per SpoolHound's community tip) |
+
+## Quick comparison
+
+| Dryer | Spools | Max temp (maker/roundup) | Price seen on Amazon | Stars seen |
+|---|---|---|---|---|
+| [SUNLU S2](amz:B09XMT9SVX) | 1 | 70 °C | about $45 | 4.4 |
+| [SUNLU S1 Plus](amz:B09HJL95RH) | 1 | see listing | about $32 | 4.6 (2,933 ratings) |
+| [eSUN eBOX Lite](amz:B0969L64TT) | 1 | see listing | about $36 | 4.4 (1,759 ratings) |
+| [Creality Space Pi SE](amz:B0GHTWQNR7) | 1 | 65 °C (listing) | about $40 | 4.7 (647 ratings) |
+| [Polymaker PolyDryer](amz:B0CK1BX9G2) | 1 (plus storage box) | see listing | about $70 | 4.6 (137 ratings) |
+| [Creality Space Pi Plus](amz:B0D22D1L46) | 2 | 70 °C | about $89 | 4.6 (137 ratings) |
+| [SUNLU S4](amz:B0CQJMV71Z) | 4 | 70 °C | about $117 | 4.6 |
+| [Creality Space Pi X4](amz:B0F7LTR3N7) | 4 (two chambers) | 85 °C | about $159 | 4.6 (87 ratings) |
+
+## The picks
+
+### Best for one spool and a tight budget: SUNLU S2
+
+[The SUNLU S2](amz:B09XMT9SVX) shows up in nearly every roundup we read as the default single-spool dryer. Published specs: 35 to 70 °C, one standard 1 kg spool, a screen showing temperature and humidity, and you can print straight from the box. SpoolClarity lists it at about 48 W. FilamentFinders says SUNLU states filament can keep drying while it feeds the printer.
+
+The Amazon listing was about $45 and showed 4.4 stars. The catch: one spool at a time, a 70 °C ceiling, and no use for nylon.
+
+### Cheapest options: SUNLU S1 Plus and eSUN eBOX Lite
+
+[SUNLU S1 Plus](amz:B09HJL95RH) is the older, cheaper box at about $32. The listing describes a fan for faster drying and a 2-inch screen showing temperature, time and humidity. It had 4.6 stars from nearly 3,000 ratings.
+
+[eSUN eBOX Lite](amz:B0969L64TT) is a simple spool holder with a heater, about $36 and 4.4 stars. FilamentFinders describes it as best for keeping an already-dry spool warm while it prints. Another roundup lists the basic controls as the main con.
+
+If you're not sure you'll stick with 3D printing, either of these is a low-risk way to find out whether drying fixes your problems.
+
+### Budget with good ratings: Creality Space Pi SE
+
+[The Creality Space Pi SE](amz:B0GHTWQNR7) is a newer single-spool box. The listing says its PTC heater with a fan gets to 65 °C within 15 minutes and that it takes PLA, PETG, ABS, TPU, PC, PA and other filaments. About $40, 4.7 stars from 647 ratings. That temperature is fine for PLA and PETG but not enough for nylon. This one isn't covered by the roundups we read, so treat it as lightly researched.
+
+### Dry and store in one: Polymaker PolyDryer
+
+[The Polymaker PolyDryer](amz:B0CK1BX9G2) is a drying unit plus sealed storage box. A roundup lists drying and airtight storage in one as the selling point, and extra boxes cost more per spool. About $70, 4.6 stars. If you're the type to leave filament sitting on a shelf for months, the sealed box is the point.
+
+### Best two-spool dryer: Creality Space Pi Plus
+
+[The Creality Space Pi Plus](amz:B0D22D1L46) holds two 1 kg spools, with two PTC heaters at 160 W total, a 4-inch touchscreen and one-key presets for 12 filament types per the listing. Filameld's roundup picked it as best overall because it's hard to set wrong. Listing price was about $89 (a 4.6-star product from 137 ratings).
+
+### Best for an AMS or several colors: SUNLU S4
+
+[The SUNLU S4](amz:B0CQJMV71Z) holds four 1 kg spools, heats from 35 to 70 °C, and per Filameld has a 350 W PTC heater, three circulation fans and eight feed holes, plus an automatic storage mode. Planet3DP's writer says it's the dryer they use. About $117, 4.6 stars. It's bigger and costs more, but if you're swapping colors constantly, one dryer for four spools beats four dryers.
+
+### For nylon and carbon-fiber blends: Creality Space Pi X4
+
+[The Creality Space Pi X4](amz:B0F7LTR3N7) is the only one here that gets past 70 °C. The listing says 85 °C max, with dual independent heating chambers and four spools. FilamentFinders lists it as one of the documented options for engineering materials. About $159, 4.6 stars from 87 ratings. If all you print is PLA and PETG, this is overkill. The Bambu Lab X2D can print engineering filaments, so a hotter dryer would make sense for nylon, but for PLA and PETG a $45 box does the same job.
+
+## Things to check before you buy
+
+We didn't find one complaint that repeats across all of these dryers, so here are the specific cautions that came up in the sources:
+
+- **Spool size.** The S2 is listed for spools up to about 210 mm across and 85 mm wide. Another low-profile dryer, the EIBOS Easdry, has a 220 x 72 mm limit, per FilamentFinders. Measure your spools first.
+- **Spool material at higher temps.** The Space Pi X4 listing warns that other brands' plastic spools need to be heat resistant at its temperatures.
+- **Cardboard spools.** Cardboard spools from some budget brands warp with humidity and are a common gripe in the Bambu community. A dryer doesn't change that.
+- **Temperature ceilings.** Filameld flags that the cheapest two-spool box it looked at, the Sovol SH01, tops out at 50 °C. Fine for PLA, thin for PETG.
+- **A dryer is not storage.** A box that dries filament won't keep it dry on a shelf afterward unless it also seals. That's the PolyDryer's whole pitch.
+
+## What we'd buy
+
+- **One printer, PLA and PETG:** SUNLU S2, or the Creality Space Pi SE if you want a newer box.
+- **You run an AMS or print in multiple colors:** the SUNLU S4 or Creality Space Pi Plus.
+- **Nylon, PC, carbon fiber nylon:** Creality Space Pi X4.
+- **Just testing the theory:** SUNLU S1 Plus or eSUN eBOX Lite.
+
+Dryers cost less than a couple of failed 8-hour prints' worth of filament. If you only buy one accessory for your printer this year, make it this one. Then see our [PLA and PETG guide](../best-pla-petg-filament-functional-parts/) for what to put in it.
