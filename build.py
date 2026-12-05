@@ -11,7 +11,7 @@ import markdown
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE_URL = "https://gearbench06.github.io"   # GitHub user site (repo GearBench06.github.io)
-AMAZON_TAG = "WILLTAG-20"                              # <- swap for Will's real tag after approval
+AMAZON_TAG = "gearbench03-20"
 SITE_NAME = "Gear Bench"
 TAGLINE = "Honest gear research from a working foreman"
 AUTHOR = "Will Causey"
