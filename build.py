@@ -16,7 +16,7 @@ SITE_NAME = "Gear Bench"
 TAGLINE = "Honest gear research from a working foreman"
 AUTHOR = "Will Causey"
 DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
-CONTACT_PLACEHOLDER = "[contact email to be added]"
+CONTACT_PLACEHOLDER = "<a href="mailto:gearbench06@gmail.com">gearbench06@gmail.com</a>"
 TODAY = "2026-12-05"
 
 CATEGORIES = [
