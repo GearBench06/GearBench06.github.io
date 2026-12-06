@@ -37,3 +37,7 @@ All Amazon links are built from one constant. Every link is a plain `amazon.com/
 - Every page footer and the top of every post carry: "As an Amazon Associate I earn from qualifying purchases."
 - No Amazon product images, no shortened or hidden links.
 - Posts are research guides. First-person "I tested it" reviews go only on gear Will actually owns, with his own words and photos.
+
+## Images and photos
+- Hero/card images are generic, unbranded illustrations in `assets/img/` (12 images, full 1280px + 512px thumbs, webp). Mapping is the `IMAGES` dict in `build.py`. Never use Amazon or manufacturer product photos.
+- Hands-on review photo slot: add `photos: file.jpg|alt text ; file2.jpg|alt text` to the post's front matter and drop the files in `assets/img/photos/`. Nothing renders when the line is absent.

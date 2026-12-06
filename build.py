@@ -27,6 +27,33 @@ CATEGORIES = [
 ]
 CAT = {c[0]: c for c in CATEGORIES}
 
+HOME_IMG = ("hero-home", "Illustration of a tidy garage workbench with a 3D printer, filament spools, cordless tools and work boots, with a lake and a vintage ski boat in the window")
+IMAGES = {
+    "511-atac-2-0-8-side-zip": ("511-atac-boots", "Illustration of a pair of tan side-zip work boots on gravel beside an asphalt road with heavy equipment at sunrise"),
+    "best-bambu-printer-accessories": ("bambu-accessories", "Illustration of an enclosed 3D printer on a workbench with a spool holder, build plate, scraper and printed parts"),
+    "best-filament-dryers": ("filament-dryers", "Illustration of a clear storage box filament dryer holding an orange spool, next to a stack of spools"),
+    "best-pla-petg-filament-functional-parts": ("pla-petg-filament", "Illustration of a rack of colorful filament spools above a bench of functional 3D printed brackets, a gear and a hook"),
+    "best-wire-strippers": ("wire-strippers", "Illustration of five wire strippers laid out on a wooden board beside coils of red, black, white and green wire"),
+    "best-work-boots-asphalt-paving": ("asphalt-work-boots", "Illustration of a pair of rugged work boots on fresh asphalt with a road roller and traffic cones in the distance"),
+    "best-work-socks-for-long-shifts": ("work-socks", "Illustration of a stack of folded work socks beside a pair of leather work boots on a wooden bench"),
+    "dewalt-20v-max-work-lights": ("work-lights", "Illustration of a cordless LED work light on a tripod lighting up a dim garage at dusk"),
+    "dewalt-vs-milwaukee-impact-driver": ("impact-drivers", "Illustration of two cordless impact drivers on a workbench with a socket set and a bag of screws"),
+    "restore-oxidized-gelcoat-older-ski-boat": ("gelcoat-restore", "Illustration of a hand polishing a white fiberglass boat hull with an orbital polisher at a dock"),
+    "ski-rope-and-dock-lines-small-boat": ("ski-rope-dock-lines", "Illustration of a vintage wooden-trim ski boat at a dock on a calm lake with coiled dock lines and a ski rope"),
+}
+IMG_NOTE = "Illustration by Gear Bench, not a photo of the product."
+
+def img_tag(name, alt, depth, small=False, eager=False, cls=""):
+    r = rel(depth)
+    if small:
+        src, w, h = f"{r}assets/img/{name}-sm.webp", 512, 288
+        extra = f' srcset="{r}assets/img/{name}-sm.webp 512w, {r}assets/img/{name}.webp 1280w" sizes="(max-width:700px) 92vw, 360px"'
+    else:
+        src, w, h = f"{r}assets/img/{name}.webp", 1280, 720
+        extra = f' srcset="{r}assets/img/{name}-sm.webp 512w, {r}assets/img/{name}.webp 1280w" sizes="(max-width:820px) 100vw, 820px"'
+    load = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
+    return f'<img{" class=%s" % chr(34)+cls+chr(34) if cls else ""} src="{src}"{extra} width="{w}" height="{h}" alt="{html.escape(alt, quote=True)}" {load}>'
+
 def rel(depth):
     return "../" * depth if depth else "./"
 
@@ -53,7 +80,7 @@ def render_body(md_text, asins):
     md_text = re.sub(r"\[([^\]]+)\]\(amz:([A-Z0-9]{10})\)", sub, md_text)
     return markdown.markdown(md_text, extensions=["tables", "sane_lists"], output_format="html5")
 
-def page(depth, title, desc, body, canonical_path, og_type="website", extra_head=""):
+def page(depth, title, desc, body, canonical_path, og_type="website", extra_head="", og_image=None, main_cls="wrap"):
     r = rel(depth)
     canon = f"{SITE_URL}/{canonical_path}" if canonical_path else SITE_URL + "/"
     nav_cats = "".join(f'<a href="{r}category/{c[0]}/">{html.escape(c[1])}</a>' for c in CATEGORIES)
@@ -71,7 +98,8 @@ def page(depth, title, desc, body, canonical_path, og_type="website", extra_head
 <meta property="og:type" content="{og_type}">
 <meta property="og:url" content="{canon}">
 <meta property="og:site_name" content="{SITE_NAME}">
-<meta name="twitter:card" content="summary">
+{f'<meta property="og:image" content="{og_image}">' if og_image else ''}
+<meta name="twitter:card" content="{'summary_large_image' if og_image else 'summary'}">
 <meta name="theme-color" content="#1f2a33">
 <link rel="icon" href="{r}assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{r}assets/style.css">
@@ -79,15 +107,15 @@ def page(depth, title, desc, body, canonical_path, og_type="website", extra_head
 </head>
 <body>
 <header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="{r}">{SITE_NAME}<span class="tag">{TAGLINE}</span></a>
+  <div class="wrap wide">
+    <a class="brand" href="{r}"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#b8460e"/><path d="M9 21l7-11 7 11z" fill="#fff"/><circle cx="16" cy="19" r="2" fill="#b8460e"/></svg><span class="brand-text">{SITE_NAME}<span class="tag">{TAGLINE}</span></span></a>
     <nav class="nav" aria-label="Main">
       {nav_cats}
       <a href="{r}about/">About</a>
     </nav>
   </div>
 </header>
-<main class="wrap">
+<main class="{main_cls}">
 {body}
 </main>
 <footer class="site-footer">
@@ -105,14 +133,58 @@ def page(depth, title, desc, body, canonical_path, og_type="website", extra_head
 def is_hands_on(p):
     return p.get("type", "research") == "hands-on"
 
-def card_list(posts, depth):
+def card_list(posts, depth, cls=""):
     r = rel(depth)
-    out = ['<ul class="posts">']
+    out = [f'<ul class="posts cards {cls}">']
     for p in posts:
         badge = '<span class="hands-on-badge">Hands-on: I own this</span>' if is_hands_on(p) else ""
-        out.append(f'<li>{badge}<a href="{r}posts/{p["slug"]}/">{html.escape(p["title"])}</a><span class="meta">{html.escape(p["description"])}</span></li>')
+        name, alt = IMAGES[p["slug"]]
+        catname = CAT[p["category"]][1]
+        out.append(
+            f'<li class="card">'
+            f'<div class="thumb">{img_tag(name, alt, depth, small=True)}</div>'
+            f'<div class="card-body"><span class="chip">{html.escape(catname)}</span>{badge}'
+            f'<a class="card-title" href="{r}posts/{p["slug"]}/">{html.escape(p["title"])}</a>'
+            f'<span class="meta">{html.escape(p["description"])}</span></div></li>')
     out.append("</ul>")
     return "\n".join(out)
+
+AMZ_A = re.compile(r'<a href="(https://www\.amazon\.com/dp/[A-Z0-9]{10}\?tag=[^"]+)" rel="sponsored noopener" target="_blank">')
+
+def decorate(body_html):
+    """Turn lone-link paragraphs into CTA buttons and give each ### pick a card with a CTA."""
+    # paragraphs that are only one Amazon link -> button style
+    body_html = re.sub(
+        r'<p>(<a href="https://www\.amazon\.com/dp/[A-Z0-9]{10}\?tag=[^"]+" rel="sponsored noopener" target="_blank">[^<]+</a>)</p>',
+        lambda m: '<p class="cta">' + m.group(1).replace('<a ', '<a class="btn" ', 1) + ' <span class="cta-note">amazon.com</span></p>',
+        body_html)
+    parts = re.split(r'(?=<h[23]>)', body_html)
+    out = []
+    for part in parts:
+        links = AMZ_A.findall(part)
+        asins = {re.search(r"/dp/([A-Z0-9]{10})", u).group(1) for u in links}
+        # a product section = heading followed by text about exactly one product
+        if part.startswith(('<h3>', '<h2>')) and len(asins) == 1 and '<table' not in part:
+            if 'class="cta"' in part:
+                part = f'<div class="pick">{part.rstrip()}</div>\n'
+            else:
+                btn = f'<p class="cta"><a class="btn" href="{links[0]}" rel="sponsored noopener" target="_blank">Check price on Amazon</a> <span class="cta-note">amazon.com</span></p>'
+                part = f'<div class="pick">{part.rstrip()}{btn}</div>\n'
+        out.append(part)
+    return "".join(out)
+
+def photo_slot(p, depth):
+    """Optional photos for hands-on reviews. Front matter:  photos: file.jpg|alt text ; file2.jpg|alt text
+    Files go in assets/img/photos/. With no photos listed, nothing shows."""
+    raw = p.get("photos", "").strip()
+    if not raw:
+        return "<!-- photo slot: add 'photos: name.jpg|alt text' to this post's front matter, files in assets/img/photos/ -->"
+    r = rel(depth)
+    figs = []
+    for item in raw.split(";"):
+        fn, _, alt = item.strip().partition("|")
+        figs.append(f'<figure><img src="{r}assets/img/photos/{fn.strip()}" alt="{html.escape(alt.strip() or "Photo from my own gear", quote=True)}" loading="lazy" decoding="async"></figure>')
+    return '<section class="own-photos"><h2>My photos</h2><div class="photo-grid">' + "".join(figs) + '</div></section>'
 
 def write(path, content):
     full = os.path.join(ROOT, path)
@@ -128,7 +200,7 @@ def main():
     # posts
     for p in posts:
         asins = []
-        body_html = render_body(p["body_md"], asins)
+        body_html = decorate(render_body(p["body_md"], asins))
         link_report[p["slug"]] = asins
         cat = CAT[p["category"]]
         related = [q for q in posts if q["category"] == p["category"] and q["slug"] != p["slug"]][:3]
@@ -149,8 +221,10 @@ def main():
 <p class="crumbs"><a href="../../">Home</a> &rsaquo; <a href="../../category/{cat[0]}/">{html.escape(cat[1])}</a></p>
 <h1>{html.escape(p['title'])}</h1>
 <p class="byline">by {AUTHOR} &middot; {kind} &middot; Updated {datetime.date.fromisoformat(p.get('updated', TODAY)).strftime('%b %-d, %Y')}</p>
+<figure class="post-hero">{img_tag(IMAGES[p['slug']][0], IMAGES[p['slug']][1], 2, eager=True)}<figcaption>{IMG_NOTE}</figcaption></figure>
 <p class="disclosure-top"><strong>{DISCLOSURE}</strong> Links to Amazon on this page are affiliate links. <a href="../../disclosure/">Details</a>.</p>
 {flag}
+{photo_slot(p, 2) if hands else ""}
 {body_html}
 <aside class="how-we">
 <h2>How we research</h2>
@@ -165,7 +239,7 @@ def main():
             "datePublished": p.get("date", TODAY), "description": desc,
         }
         extra = f'<script type="application/ld+json">{json.dumps(ld)}</script>'
-        write(f"posts/{p['slug']}/index.html", page(2, f"{p['title']} | {SITE_NAME}", desc, body, f"posts/{p['slug']}/", "article", extra))
+        write(f"posts/{p['slug']}/index.html", page(2, f"{p['title']} | {SITE_NAME}", desc, body, f"posts/{p['slug']}/", "article", extra, og_image=f"{SITE_URL}/assets/img/{IMAGES[p['slug']][0]}.webp"))
         urls.append((f"posts/{p['slug']}/", p.get("updated", TODAY)))
         p["words"] = words
 
@@ -178,24 +252,35 @@ def main():
             '<p class="blurb">Products I own and use. If I have not used it, it is not in this list.</p>'
             + card_list(owned, 0) + "</section>"
         )
+    tiles = []
+    for slug, name, blurb in CATEGORIES:
+        cp = [p for p in posts if p["category"] == slug]
+        n_img, n_alt = IMAGES[cp[0]["slug"]]
+        tiles.append(f'<a class="tile" href="category/{slug}/"><img src="assets/img/{n_img}-sm.webp" srcset="assets/img/{n_img}-sm.webp 512w, assets/img/{n_img}.webp 1280w" sizes="(max-width:700px) 46vw, 260px" width="512" height="288" alt="" loading="lazy" decoding="async"><span class="tile-label">{html.escape(name)}<small>{len(cp)} guide{"s" if len(cp)!=1 else ""}</small></span></a>')
     for slug, name, blurb in CATEGORIES:
         cp = [p for p in posts if p["category"] == slug]
         sections.append(f'<section class="cat"><h2><a href="category/{slug}/">{html.escape(name)}</a></h2><p class="blurb">{html.escape(blurb)}</p>{card_list(cp, 0)}</section>')
-    home = f"""<section class="hero">
+    hn, ha = HOME_IMG
+    home = f"""<section class="hero-banner">
+<img class="hero-img" src="assets/img/{hn}.webp" srcset="assets/img/{hn}-sm.webp 512w, assets/img/{hn}.webp 1280w" sizes="100vw" width="1280" height="720" alt="{html.escape(ha, quote=True)}" fetchpriority="high">
+<div class="hero-copy">
 <h1>{SITE_NAME}</h1>
 <p class="lead">{TAGLINE}.</p>
-<p>Buying guides and comparisons for 3D printing, tools, boat and lake gear, and work boots. Written by {AUTHOR}, a heavy equipment foreman from Greer, SC. First-person reviews of gear I own are labeled Hands-on: I own this and sit at the top. The rest are researched picks: I go through specs, current prices and what buyers say.</p>
-<p class="disclosure-top"><strong>{DISCLOSURE}</strong> <a href="disclosure/">Details</a>.</p>
+<p>Buying guides and comparisons for 3D printing, tools, boat and lake gear, and work boots. Written by {AUTHOR}, a heavy equipment foreman from Greer, SC. Gear I own gets a first-person review and the label <em>Hands-on: I own this</em>. The rest are researched picks: specs, current prices and what buyers say.</p>
+<p class="hero-disc"><strong>{DISCLOSURE}</strong> <a href="disclosure/">Details</a></p>
+</div>
 </section>
+<nav class="tiles" aria-label="Categories">{''.join(tiles)}</nav>
+<p class="img-note">Pictures on this site are illustrations, not photos of the products. My own photos go on the hands-on reviews as I add them.</p>
 {''.join(sections)}"""
-    write("index.html", page(0, f"{SITE_NAME} | {TAGLINE}", "Buying guides and comparisons for 3D printing gear, tools, boat and lake gear, and work boots, by Will Causey.", home, ""))
+    write("index.html", page(0, f"{SITE_NAME} | {TAGLINE}", "Buying guides and comparisons for 3D printing gear, tools, boat and lake gear, and work boots, by Will Causey.", home, "", og_image=f"{SITE_URL}/assets/img/{hn}.webp", main_cls="wrap wide"))
     urls.append(("", TODAY))
 
     # category pages
     for slug, name, blurb in CATEGORIES:
         cp = [p for p in posts if p["category"] == slug]
-        body = f'<p class="crumbs"><a href="../../">Home</a> &rsaquo; {html.escape(name)}</p><h1>{html.escape(name)}</h1><p class="lead">{html.escape(blurb)}</p><p class="disclosure-top"><strong>{DISCLOSURE}</strong></p>{card_list(cp, 2)}'
-        write(f"category/{slug}/index.html", page(2, f"{name} | {SITE_NAME}", blurb, body, f"category/{slug}/"))
+        body = f'<div class="cat-page"><p class="crumbs"><a href="../../">Home</a> &rsaquo; {html.escape(name)}</p><h1>{html.escape(name)}</h1><p class="lead">{html.escape(blurb)}</p><p class="disclosure-top"><strong>{DISCLOSURE}</strong></p>{card_list(cp, 2)}</div>'
+        write(f"category/{slug}/index.html", page(2, f"{name} | {SITE_NAME}", blurb, body, f"category/{slug}/", main_cls="wrap wide"))
         urls.append((f"category/{slug}/", TODAY))
 
     # static pages from src/pages/*.html  (fragments; first line "title: ..." then "desc: ...")
