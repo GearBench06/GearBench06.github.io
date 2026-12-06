@@ -1,6 +1,6 @@
 # Gear Bench
 
-Static review site by Will Causey. Plain HTML/CSS, no JavaScript, no trackers.
+Static review site by Will 3D Prints It. Plain HTML/CSS, no JavaScript, no trackers.
 Live address (once published): https://gearbench06.github.io/
 
 ## Publish on GitHub Pages (user site)

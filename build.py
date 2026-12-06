@@ -14,7 +14,7 @@ SITE_URL = "https://gearbench06.github.io"   # GitHub user site (repo GearBench0
 AMAZON_TAG = "gearbench03-20"
 SITE_NAME = "Gear Bench"
 TAGLINE = "Honest gear research from a working foreman"
-AUTHOR = "Will Causey"
+AUTHOR = "Will 3D Prints It"
 DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
 CONTACT_PLACEHOLDER = '<a href="mailto:gearbench06@gmail.com">gearbench06@gmail.com</a>'
 TODAY = "2026-12-06"
@@ -40,7 +40,12 @@ IMAGES = {
     "dewalt-vs-milwaukee-impact-driver": ("impact-drivers", "Illustration of two cordless impact drivers on a workbench with a socket set and a bag of screws"),
     "restore-oxidized-gelcoat-older-ski-boat": ("gelcoat-restore", "Illustration of a hand polishing a white fiberglass boat hull with an orbital polisher at a dock"),
     "ski-rope-and-dock-lines-small-boat": ("ski-rope-dock-lines", "Illustration of a vintage wooden-trim ski boat at a dock on a calm lake with coiled dock lines and a ski rope"),
+    "viking-3400-peak-amp-jump-starter": ("hero-viking-3400", "Will's red Viking 3400 peak amp 12 volt / 24 volt jump starter with its clamps and charge cord"),
+    "bosch-live-data-plus-obd-scanner": ("hero-bosch-obd", "Will's blue Bosch Live Data Plus OBD II scan tool held in his hand"),
+    "honda-eu3000is-inverter-generator": ("hero-honda-eu3000is", "Will's red Honda EU3000is inverter generator strapped down on a trailer"),
+    "bambu-lab-x2d-and-ams-2-pro": ("hero-x2d-ams", "Will's Bambu Lab AMS 2 Pro loaded with four spools of filament on top of his X2D"),
 }
+PHOTO_HEROES = {"viking-3400-peak-amp-jump-starter", "bosch-live-data-plus-obd-scanner", "honda-eu3000is-inverter-generator", "bambu-lab-x2d-and-ams-2-pro"}
 IMG_NOTE = "Illustration by Gear Bench, not a photo of the product."
 
 def img_tag(name, alt, depth, small=False, eager=False, cls=""):
@@ -186,7 +191,7 @@ def photo_slot(p, depth):
         fn, _, alt = item.strip().partition("|")
         figs.append(
             f'<figure><img src="{r}assets/img/photos/{fn.strip()}" alt="{html.escape(alt.strip() or "Photo from my own gear", quote=True)}" decoding="async">'
-            f'<figcaption>Photo: Will Causey</figcaption></figure>'
+            f'<figcaption>Photo: {AUTHOR}</figcaption></figure>'
         )
     return '<section class="own-photos"><h2>My photos</h2><div class="photo-grid">' + "".join(figs) + '</div></section>'
 
@@ -225,7 +230,7 @@ def main():
 <p class="crumbs"><a href="../../">Home</a> &rsaquo; <a href="../../category/{cat[0]}/">{html.escape(cat[1])}</a></p>
 <h1>{html.escape(p['title'])}</h1>
 <p class="byline">by {AUTHOR} &middot; {kind} &middot; Updated {datetime.date.fromisoformat(p.get('updated', TODAY)).strftime('%b %-d, %Y')}</p>
-<figure class="post-hero">{img_tag(IMAGES[p['slug']][0], IMAGES[p['slug']][1], 2, eager=True)}<figcaption>{IMG_NOTE}</figcaption></figure>
+<figure class="post-hero">{img_tag(IMAGES[p['slug']][0], IMAGES[p['slug']][1], 2, eager=True)}<figcaption>{('Photo: ' + AUTHOR) if p['slug'] in PHOTO_HEROES else IMG_NOTE}</figcaption></figure>
 <p class="disclosure-top"><strong>{DISCLOSURE}</strong> Links to Amazon on this page are affiliate links. <a href="../../disclosure/">Details</a>.</p>
 {flag}
 {photo_slot(p, 2) if hands else ""}
@@ -275,9 +280,9 @@ def main():
 </div>
 </section>
 <nav class="tiles" aria-label="Categories">{''.join(tiles)}</nav>
-<p class="img-note">Pictures on this site are illustrations, not photos of the products. My own photos go on the hands-on reviews as I add them.</p>
+<p class="img-note">Pictures on the researched guides are illustrations, not photos of the products. Photos credited to Will 3D Prints It are my own, from gear I own.</p>
 {''.join(sections)}"""
-    write("index.html", page(0, f"{SITE_NAME} | {TAGLINE}", "Buying guides and comparisons for 3D printing gear, tools, boat and lake gear, and work boots, by Will Causey.", home, "", og_image=f"{SITE_URL}/assets/img/{hn}.webp", main_cls="wrap wide"))
+    write("index.html", page(0, f"{SITE_NAME} | {TAGLINE}", "Buying guides and comparisons for 3D printing gear, tools, boat and lake gear, and work boots, by Will 3D Prints It.", home, "", og_image=f"{SITE_URL}/assets/img/{hn}.webp", main_cls="wrap wide"))
     urls.append(("", TODAY))
 
     # category pages
