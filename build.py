@@ -17,7 +17,7 @@ TAGLINE = "Honest gear research from a working foreman"
 AUTHOR = "Will Causey"
 DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
 CONTACT_PLACEHOLDER = '<a href="mailto:gearbench06@gmail.com">gearbench06@gmail.com</a>'
-TODAY = "2026-12-05"
+TODAY = "2026-12-06"
 
 CATEGORIES = [
     ("3d-printing", "3D printing gear & filament", "Filament, dryers and add-ons for Bambu-style printers. Will runs a Bambu Lab X2D."),
@@ -102,11 +102,15 @@ def page(depth, title, desc, body, canonical_path, og_type="website", extra_head
 </html>
 """
 
+def is_hands_on(p):
+    return p.get("type", "research") == "hands-on"
+
 def card_list(posts, depth):
     r = rel(depth)
     out = ['<ul class="posts">']
     for p in posts:
-        out.append(f'<li><a href="{r}posts/{p["slug"]}/">{html.escape(p["title"])}</a><span class="meta">{html.escape(p["description"])}</span></li>')
+        badge = '<span class="hands-on-badge">Hands-on: I own this</span>' if is_hands_on(p) else ""
+        out.append(f'<li>{badge}<a href="{r}posts/{p["slug"]}/">{html.escape(p["title"])}</a><span class="meta">{html.escape(p["description"])}</span></li>')
     out.append("</ul>")
     return "\n".join(out)
 
@@ -130,18 +134,27 @@ def main():
         related = [q for q in posts if q["category"] == p["category"] and q["slug"] != p["slug"]][:3]
         if len(related) < 3:
             related += [q for q in posts if q["category"] != p["category"] and q["slug"] != p["slug"]][: 3 - len(related)]
-        rel_html = "<h2>More research</h2>" + card_list(related, 2)
+        hands = is_hands_on(p)
+        rel_heading = "More from Gear Bench" if hands else "More research"
+        rel_html = f"<h2>{rel_heading}</h2>" + card_list(related, 2)
         words = len(re.sub(r"<[^>]+>", " ", body_html).split())
+        kind = "Hands-on review" if hands else "Research guide"
+        if hands:
+            flag = '<p class="hands-on-flag"><span class="hands-on-badge">Hands-on: I own this</span> This is a first-person review of a product I own. Specs and prices in the research section come from the maker and current listings, not from measurements I took myself.</p>'
+            how_we_p = "The take above is mine. Specs, variants and prices are from the manufacturer's page and the current listing. I only state numbers I actually found, and I don't invent ratings, quotes or test results. Full version on the <a href=\"../../how-we-research/\">How we research</a> page."
+        else:
+            flag = '<p class="research-flag">These are researched picks: I go through specs, current prices and what buyers say. When I own something, I say so. Prices are at time of writing (Dec 2026) and can change.</p>'
+            how_we_p = "I read manufacturer spec sheets, independent test write-ups and a lot of buyer feedback, then check current Amazon listings for price and star rating. I only state numbers I actually found and I name the source type. I don't invent ratings, quotes or test results. When I own something, I say so. Full version on the <a href=\"../../how-we-research/\">How we research</a> page."
         body = f"""<article class="post">
 <p class="crumbs"><a href="../../">Home</a> &rsaquo; <a href="../../category/{cat[0]}/">{html.escape(cat[1])}</a></p>
 <h1>{html.escape(p['title'])}</h1>
-<p class="byline">by {AUTHOR} &middot; Research guide &middot; Updated {datetime.date.fromisoformat(p.get('updated', TODAY)).strftime('%b %-d, %Y')}</p>
+<p class="byline">by {AUTHOR} &middot; {kind} &middot; Updated {datetime.date.fromisoformat(p.get('updated', TODAY)).strftime('%b %-d, %Y')}</p>
 <p class="disclosure-top"><strong>{DISCLOSURE}</strong> Links to Amazon on this page are affiliate links. <a href="../../disclosure/">Details</a>.</p>
-<p class="research-flag">These are researched picks: I go through specs, current prices and what buyers say. When I own something, I say so. Prices are at time of writing (Dec 2026) and can change.</p>
+{flag}
 {body_html}
 <aside class="how-we">
 <h2>How we research</h2>
-<p>I read manufacturer spec sheets, independent test write-ups and a lot of buyer feedback, then check current Amazon listings for price and star rating. I only state numbers I actually found and I name the source type. I don't invent ratings, quotes or test results. When I own something, I say so. Full version on the <a href="../../how-we-research/">How we research</a> page.</p>
+<p>{how_we_p}</p>
 </aside>
 {rel_html}
 </article>"""
@@ -156,15 +169,22 @@ def main():
         urls.append((f"posts/{p['slug']}/", p.get("updated", TODAY)))
         p["words"] = words
 
-    # home
+    # home: hands-on reviews first, then researched posts by category
     sections = []
+    owned = [p for p in posts if is_hands_on(p)]
+    if owned:
+        sections.append(
+            '<section class="cat featured-hands-on"><h2>Hands-on reviews</h2>'
+            '<p class="blurb">Products I own and use. If I have not used it, it is not in this list.</p>'
+            + card_list(owned, 0) + "</section>"
+        )
     for slug, name, blurb in CATEGORIES:
         cp = [p for p in posts if p["category"] == slug]
         sections.append(f'<section class="cat"><h2><a href="category/{slug}/">{html.escape(name)}</a></h2><p class="blurb">{html.escape(blurb)}</p>{card_list(cp, 0)}</section>')
     home = f"""<section class="hero">
 <h1>{SITE_NAME}</h1>
 <p class="lead">{TAGLINE}.</p>
-<p>Buying guides and comparisons for 3D printing, tools, boat and lake gear, and work boots. Written by {AUTHOR}, a heavy equipment foreman from Greer, SC. These are researched picks: I go through specs, current prices and what buyers say. When I own something, I say so.</p>
+<p>Buying guides and comparisons for 3D printing, tools, boat and lake gear, and work boots. Written by {AUTHOR}, a heavy equipment foreman from Greer, SC. First-person reviews of gear I own are labeled Hands-on: I own this and sit at the top. The rest are researched picks: I go through specs, current prices and what buyers say.</p>
 <p class="disclosure-top"><strong>{DISCLOSURE}</strong> <a href="disclosure/">Details</a>.</p>
 </section>
 {''.join(sections)}"""

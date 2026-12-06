@@ -43,3 +43,9 @@ blockquote{border-left:4px solid var(--line);margin:1em 0;padding:2px 14px;color
 .aff-line{color:#fff;font-size:.95rem}
 .small{font-size:.78rem;color:#a7b2b9}
 @media (max-width:520px){body{font-size:17px}h1{font-size:1.65rem}}
+
+.hands-on-badge{display:inline-block;background:var(--dark);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.02em;padding:3px 8px;border-radius:4px;margin:0 8px 6px 0;vertical-align:middle}
+ul.posts li .hands-on-badge{display:block;width:fit-content;margin:0 0 8px}
+.hands-on-flag{background:#eef3e8;border:1px solid #c3d0b4;padding:10px 14px;font-size:.92rem;border-radius:6px}
+.hands-on-flag .hands-on-badge{margin:0 8px 0 0}
+.featured-hands-on h2{border-bottom-color:var(--accent)}
