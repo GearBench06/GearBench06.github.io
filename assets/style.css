@@ -133,8 +133,10 @@ a.btn:hover{background:var(--accent-dark);color:#fff;transform:translateY(-1px)}
 a.btn:focus-visible{outline:3px solid #f0c9b0;outline-offset:2px}
 .cta-note{font-size:.8rem;color:var(--muted)}
 .own-photos{margin:1.4em 0}
-.photo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.photo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.photo-grid figure{margin:0}
 .photo-grid img{width:100%;height:auto;border-radius:8px;display:block}
+.photo-grid figcaption{font-size:.76rem;color:var(--muted);margin-top:6px}
 .post .hands-on-flag,.post .research-flag{border-radius:var(--radius)}
 @media (max-width:520px){.post h1{font-size:1.7rem}.pick{padding:2px 14px 12px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}

@@ -184,7 +184,10 @@ def photo_slot(p, depth):
     figs = []
     for item in raw.split(";"):
         fn, _, alt = item.strip().partition("|")
-        figs.append(f'<figure><img src="{r}assets/img/photos/{fn.strip()}" alt="{html.escape(alt.strip() or "Photo from my own gear", quote=True)}" loading="lazy" decoding="async"></figure>')
+        figs.append(
+            f'<figure><img src="{r}assets/img/photos/{fn.strip()}" alt="{html.escape(alt.strip() or "Photo from my own gear", quote=True)}" decoding="async">'
+            f'<figcaption>Photo: Will Causey</figcaption></figure>'
+        )
     return '<section class="own-photos"><h2>My photos</h2><div class="photo-grid">' + "".join(figs) + '</div></section>'
 
 def write(path, content):

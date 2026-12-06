@@ -5,6 +5,7 @@ order: 00
 description: I've had four pairs of the 5.11 ATAC 2.0 8" Side Zip and I keep going back to them. My take on the size 11 Dark Coyote I wear, plus official specs and the current Amazon price.
 date: 2026-12-06
 updated: 2026-12-06
+photos: 511-atac-tag.jpg|Will's 5.11 ATAC 2.0 8-inch boots, tongue tag ; 511-atac-sole.jpg|Will's 5.11 ATAC 2.0 8-inch boots, outsole ; 511-atac-earlier-pair.jpg|Will's 5.11 ATAC boots, earlier pair, with a tape measure ; 511-atac-earlier-pair-2.jpg|Will's 5.11 ATAC boots, earlier pair, with a tape measure, second angle
 ---
 I've had four pairs of the [5.11 ATAC 2.0 8" Side Zip](amz:B0CT4J6S2Z), and I keep going back to them. The pair I have now is a size 11 in Dark Coyote, style 12393.
 
