@@ -3,7 +3,7 @@ category: 3d-printing
 order: 02
 description: Wet filament ruins prints. Here's what a filament dryer does, how hot it needs to get, and how the SUNLU S2 and S4, Creality Space Pi, Polymaker PolyDryer and eSUN eBOX compare, with current prices.
 date: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 If your PETG is stringing like a spider web and your PLA pops and crackles in the nozzle, the plastic is probably wet, not bad. Filament soaks up moisture from the air, and the usual fix is a dedicated dryer.
 
@@ -44,7 +44,7 @@ If you only print PLA out of fresh vacuum-sealed bags and finish the spool in a 
 | [SUNLU S1 Plus](amz:B09HJL95RH) | 1 | see listing | about $32 | 4.6 (2,933 ratings) |
 | [eSUN eBOX Lite](amz:B0969L64TT) | 1 | see listing | about $36 | 4.4 (1,759 ratings) |
 | [Creality Space Pi SE](amz:B0GHTWQNR7) | 1 | 65 °C (listing) | about $40 | 4.7 (647 ratings) |
-| [Polymaker PolyDryer](amz:B0CK1BX9G2) | 1 (plus storage box) | see listing | about $70 | 4.6 (137 ratings) |
+| [Polymaker PolyDryer](amz:B0CK1BX9G2) ([direct from Polymaker](poly)) | 1 (plus storage box) | see listing | about $70 | 4.6 (137 ratings) |
 | [Creality Space Pi Plus](amz:B0D22D1L46) | 2 | 70 °C | about $89 | 4.6 (137 ratings) |
 | [SUNLU S4](amz:B0CQJMV71Z) | 4 | 70 °C | about $117 | 4.6 |
 | [Creality Space Pi X4](amz:B0F7LTR3N7) | 4 (two chambers) | 85 °C | about $159 | 4.6 (87 ratings) |
@@ -71,7 +71,7 @@ If you're not sure you'll stick with 3D printing, either of these is a low-risk 
 
 ### Dry and store in one: Polymaker PolyDryer
 
-[The Polymaker PolyDryer](amz:B0CK1BX9G2) is a drying unit plus sealed storage box. A roundup lists drying and airtight storage in one as the selling point, and extra boxes cost more per spool. About $70, 4.6 stars. If you're the type to leave filament sitting on a shelf for months, the sealed box is the point.
+[The Polymaker PolyDryer](amz:B0CK1BX9G2) is a drying unit plus sealed storage box. A roundup lists drying and airtight storage in one as the selling point, and extra boxes cost more per spool. About $70, 4.6 stars. If you're the type to leave filament sitting on a shelf for months, the sealed box is the point. You can also shop [direct from Polymaker](poly). First-time orders there get 15% off with this site's code WILL3DPRINTSIT.
 
 ### Best two-spool dryer: Creality Space Pi Plus
 

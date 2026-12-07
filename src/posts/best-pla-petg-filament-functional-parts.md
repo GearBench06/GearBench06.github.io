@@ -3,7 +3,7 @@ category: 3d-printing
 order: 01
 description: PLA or PETG for brackets, clips and shop parts? A research guide to Bambu PLA Basic, eSUN, SUNLU, Bambu PETG, Polymaker, Elegoo and carbon-fiber PETG, with current prices.
 date: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-07
 ---
 Most of what you print for the house and the shop isn't a figurine. It's a bracket, a clip, a drawer organizer, a tool holder or a mount that has to live in a hot garage or a truck. For parts like that, the filament matters more than the printer does.
 
@@ -12,7 +12,7 @@ This guide covers what to pick, what the published numbers say, and what buyers 
 ## The short answer
 
 - **Indoor, stiff, doesn't get hot:** PLA. [Bambu Lab PLA Basic](amz:B0CGQYRSNT) is the zero-fuss pick if you're on a Bambu printer. [eSUN PLA Basic](amz:B0F8V19RQN) and [SUNLU PLA+](amz:B0FFGN7MNV) are the cheaper ones.
-- **Tough, warm, outdoors, damp:** PETG. [Polymaker PETG](amz:B0FG3HMCVY) and [Bambu Lab PETG](amz:B0GS568LQ1) are the two we'd start with. [Elegoo PETG](amz:B0D41Y3WWZ) and [SUNLU PETG](amz:B0DJS3PJVX) are the budget options.
+- **Tough, warm, outdoors, damp:** PETG. [Polymaker PETG](amz:B0FG3HMCVY) ([direct from Polymaker](poly)) and [Bambu Lab PETG](amz:B0GS568LQ1) are the two we'd start with. [Elegoo PETG](amz:B0D41Y3WWZ) and [SUNLU PETG](amz:B0DJS3PJVX) are the budget options.
 - **Stiffer PETG for brackets and housings:** [Elegoo PETG-CF](amz:B0F37YCK6K), but only with a hardened nozzle.
 - **Dashboard, in direct sun all summer, near an engine:** none of these. Look at ASA, covered in the last section.
 
@@ -60,7 +60,7 @@ PETG changed in 2026. Bambu discontinued PETG HF, and Bambu PETG Basic was refor
 
 ### Polymaker PETG
 
-[Polymaker PETG](amz:B0FG3HMCVY) is the pick several roundups land on for people comfortable running one calibration. Polymaker publishes speeds up to 300 mm/s on standard setups and a heat deflection around 70 °C. Those are manufacturer claims. FilamentPicks' comparison calls it the better value of the two.
+[Polymaker PETG](amz:B0FG3HMCVY) is the pick several roundups land on for people comfortable running one calibration. Polymaker publishes speeds up to 300 mm/s on standard setups and a heat deflection around 70 °C. Those are manufacturer claims. FilamentPicks' comparison calls it the better value of the two. It's also sold [direct from Polymaker](poly). First-time orders there get 15% off with this site's code WILL3DPRINTSIT.
 
 ### Bambu Lab PETG
 
@@ -83,7 +83,7 @@ Owner threads on the Bambu forum keep returning to one theme: PETG color matters
 | [Bambu PLA Basic](amz:B0CGQYRSNT) | PLA | about $20 | 4.6 | Easiest Bambu setup |
 | [eSUN PLA Basic](amz:B0F8V19RQN) | PLA | about $18 | 4.2 (7,277 ratings) | Budget default |
 | [SUNLU PLA+](amz:B0FFGN7MNV) | PLA+ | about $15-19 | 4.8 | Cheapest, if you can dry it |
-| [Polymaker PETG](amz:B0FG3HMCVY) | PETG | about $15 | see listing | Value and speed |
+| [Polymaker PETG](amz:B0FG3HMCVY) ([direct from Polymaker](poly)) | PETG | about $15 | see listing | Value and speed |
 | [Bambu PETG](amz:B0GS568LQ1) | PETG | about $21 | 4.6 (1,629 ratings) | RFID and profiles |
 | [Elegoo PETG](amz:B0D41Y3WWZ) | PETG | about $13 | 4.6 (588 ratings) | Budget PETG |
 | [SUNLU PETG](amz:B0DJS3PJVX) | PETG | about $14 | see listing | Cheapest PETG |

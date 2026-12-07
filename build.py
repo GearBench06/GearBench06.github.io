@@ -12,12 +12,14 @@ import markdown
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE_URL = "https://gearbench06.github.io"   # GitHub user site (repo GearBench06.github.io)
 AMAZON_TAG = "gearbench03-20"
+POLYMAKER_URL = "https://shop.polymaker.com/WILL3DPRINTSIT"
 SITE_NAME = "Gear Bench"
 TAGLINE = "Honest gear research from a working foreman"
 AUTHOR = "Will 3D Prints It"
 DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
+OTHER_AFFILIATES = "This site also earns commissions from other affiliate programs, such as Polymaker, Awin and Impact partners."
 CONTACT_PLACEHOLDER = '<a href="mailto:gearbench06@gmail.com">gearbench06@gmail.com</a>'
-TODAY = "2026-12-06"
+TODAY = "2026-12-07"
 
 CATEGORIES = [
     ("3d-printing", "3D printing gear & filament", "Filament, dryers and add-ons for Bambu-style printers. Will runs a Bambu Lab X2D."),
@@ -83,7 +85,17 @@ def render_body(md_text, asins):
         asins.append(asin)
         return f'<a href="{amz_url(asin)}" rel="sponsored noopener" target="_blank">{text}</a>'
     md_text = re.sub(r"\[([^\]]+)\]\(amz:([A-Z0-9]{10})\)", sub, md_text)
-    return markdown.markdown(md_text, extensions=["tables", "sane_lists"], output_format="html5")
+    # [text](poly) -> Polymaker affiliate shop link
+    def sub_poly(m):
+        return f'<a href="{POLYMAKER_URL}" rel="sponsored noopener" target="_blank">{m.group(1)}</a>'
+    md_text = re.sub(r"\[([^\]]+)\]\(poly\)", sub_poly, md_text)
+    html_out = markdown.markdown(md_text, extensions=["tables", "sane_lists"], output_format="html5")
+    def fix_poly(m):
+        tag = m.group(0)
+        if "rel=" not in tag:
+            return tag[:-1] + ' rel="sponsored noopener" target="_blank">'
+        return tag
+    return re.sub(r'<a href="https://shop\.polymaker\.com/WILL3DPRINTSIT"[^>]*>', fix_poly, html_out)
 
 def page(depth, title, desc, body, canonical_path, og_type="website", extra_head="", og_image=None, main_cls="wrap"):
     r = rel(depth)
@@ -126,7 +138,7 @@ def page(depth, title, desc, body, canonical_path, og_type="website", extra_head
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <p class="aff-line"><strong>{DISCLOSURE}</strong></p>
+    <p class="aff-line"><strong>{DISCLOSURE}</strong> {OTHER_AFFILIATES}</p>
     <p>{SITE_NAME} &middot; by {AUTHOR} &middot; Greer, SC</p>
     <p class="fnav"><a href="{r}about/">About</a> &middot; <a href="{r}how-we-research/">How we research</a> &middot; <a href="{r}disclosure/">Affiliate disclosure</a> &middot; <a href="{r}privacy/">Privacy</a></p>
     <p class="small">Prices and availability change. Anything priced here was checked in December 2026 and may be different when you click through.</p>
@@ -231,7 +243,7 @@ def main():
 <h1>{html.escape(p['title'])}</h1>
 <p class="byline">by {AUTHOR} &middot; {kind} &middot; Updated {datetime.date.fromisoformat(p.get('updated', TODAY)).strftime('%b %-d, %Y')}</p>
 <figure class="post-hero">{img_tag(IMAGES[p['slug']][0], IMAGES[p['slug']][1], 2, eager=True)}<figcaption>{('Photo: ' + AUTHOR) if p['slug'] in PHOTO_HEROES else IMG_NOTE}</figcaption></figure>
-<p class="disclosure-top"><strong>{DISCLOSURE}</strong> Links to Amazon on this page are affiliate links. <a href="../../disclosure/">Details</a>.</p>
+<p class="disclosure-top"><strong>{DISCLOSURE}</strong> {OTHER_AFFILIATES} Links to Amazon and other partners on this page are affiliate links. <a href="../../disclosure/">Details</a>.</p>
 {flag}
 {photo_slot(p, 2) if hands else ""}
 {body_html}
@@ -276,7 +288,7 @@ def main():
 <h1>{SITE_NAME}</h1>
 <p class="lead">{TAGLINE}.</p>
 <p>Buying guides and comparisons for 3D printing, tools, boat and lake gear, and work boots. Written by {AUTHOR}, a heavy equipment foreman from Greer, SC. Gear I own gets a first-person review and the label <em>Hands-on: I own this</em>. The rest are researched picks: specs, current prices and what buyers say.</p>
-<p class="hero-disc"><strong>{DISCLOSURE}</strong> <a href="disclosure/">Details</a></p>
+<p class="hero-disc"><strong>{DISCLOSURE}</strong> {OTHER_AFFILIATES} <a href="disclosure/">Details</a></p>
 </div>
 </section>
 <nav class="tiles" aria-label="Categories">{''.join(tiles)}</nav>
@@ -288,7 +300,7 @@ def main():
     # category pages
     for slug, name, blurb in CATEGORIES:
         cp = [p for p in posts if p["category"] == slug]
-        body = f'<div class="cat-page"><p class="crumbs"><a href="../../">Home</a> &rsaquo; {html.escape(name)}</p><h1>{html.escape(name)}</h1><p class="lead">{html.escape(blurb)}</p><p class="disclosure-top"><strong>{DISCLOSURE}</strong></p>{card_list(cp, 2)}</div>'
+        body = f'<div class="cat-page"><p class="crumbs"><a href="../../">Home</a> &rsaquo; {html.escape(name)}</p><h1>{html.escape(name)}</h1><p class="lead">{html.escape(blurb)}</p><p class="disclosure-top"><strong>{DISCLOSURE}</strong> {OTHER_AFFILIATES}</p>{card_list(cp, 2)}</div>'
         write(f"category/{slug}/index.html", page(2, f"{name} | {SITE_NAME}", blurb, body, f"category/{slug}/", main_cls="wrap wide"))
         urls.append((f"category/{slug}/", TODAY))
 
@@ -300,7 +312,7 @@ def main():
         raw = open(os.path.join(ROOT, "src/pages", f), encoding="utf8").read()
         m = re.match(r"title: (.*)\ndesc: (.*)\n---\n(.*)", raw, re.S)
         title, desc, body = m.group(1), m.group(2), m.group(3)
-        body = body.replace("{{DISCLOSURE}}", DISCLOSURE).replace("{{CONTACT}}", CONTACT_PLACEHOLDER).replace("{{SITE}}", SITE_NAME).replace("{{AUTHOR}}", AUTHOR)
+        body = body.replace("{{DISCLOSURE}}", DISCLOSURE).replace("{{OTHER_AFFILIATES}}", OTHER_AFFILIATES).replace("{{CONTACT}}", CONTACT_PLACEHOLDER).replace("{{SITE}}", SITE_NAME).replace("{{AUTHOR}}", AUTHOR)
         write(f"{slug}/index.html", page(1, f"{title} | {SITE_NAME}", desc, body, f"{slug}/"))
         urls.append((f"{slug}/", TODAY))
 

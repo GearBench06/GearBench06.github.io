@@ -4,7 +4,7 @@ type: hands-on
 order: 04
 description: I print on a Bambu Lab X2D with an AMS 2 Pro. My take on the printer, its heated chamber and multicolor printing, plus Bambu's specs and current prices.
 date: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-07
 photos: x2d-ams-2-pro.jpg|Will's Bambu Lab AMS 2 Pro loaded with four spools of filament on top of his X2D ; x2d-printing-chamber.jpg|Inside Will's Bambu Lab X2D during a tall blue print
 ---
 This is my Bambu Lab X2D 3D printer and the AMS 2 Pro that sits on top of it. I couldn't find an official Bambu Lab X2D listing on Amazon. The X2D listings I checked there looked like third-party resellers, and they showed as unavailable. So the printer links go to Bambu's own store, and the AMS 2 Pro links to Amazon, where Bambu Lab's store sells it.
@@ -14,6 +14,10 @@ This is my Bambu Lab X2D 3D printer and the AMS 2 Pro that sits on top of it. I 
 **The X2D:** It's been a great machine. I've had great luck with all kinds of different filament types, and the heated chamber is awesome.
 
 **The AMS 2 Pro:** It's been great. It makes multicolor prints possible, and it works great.
+
+## Filament to pair with it
+
+I've had great luck with all kinds of different filament types on this machine, including Bambu's own, which I use. If you're shopping for filament to go with an X2D, this site has a first-order discount at Polymaker: 15% off with code WILL3DPRINTSIT at [Polymaker's shop](poly).
 
 ## Specs (from the manufacturer)
 
