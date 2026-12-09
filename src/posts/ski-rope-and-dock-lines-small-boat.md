@@ -3,7 +3,7 @@ category: boat-lake
 order: 09
 description: Research on two cheap bits of lake gear that matter: a 75-foot ski rope (Airhead vs Proline) and a set of 3/8-inch nylon dock lines (Better Boat vs AUTOWN), with sizing rules from West Marine and what the Amazon listings actually say.
 date: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-09
 ---
 Rope is the least exciting thing on a boat and the thing you notice most when it's wrong. Here's a spec check on two basics for a small ski boat: a ski rope and a set of dock lines. Prices are what we saw at time of writing (Dec 2026).
 
@@ -30,13 +30,13 @@ So for a ski boat in the 19 to 22 foot range, 3/8 inch line in 15 foot lengths i
 
 ### Better Boat
 
-[This pack](amz:B085YBFSBH) has by far the most feedback: 1,757 ratings at 4.8 stars, with 86% five-star and 1% one-star. The listing says double braided nylon, a 12 inch whipped and sewn eye at one end, a heat-treated other end and four lines per pack. It claims an 820 lb working load. One oddity: the specs table on the same page lists a load capacity of 4,000 pounds. Those two numbers don't match, so treat both as manufacturer claims and don't rely on either for a heavy boat. We couldn't capture a clean USD price (our fetch showed pounds), so check the listing.
+[This pack](amz:B085YBFSBH) has by far the most feedback: 1,757 ratings at 4.8 stars, with 86% five-star and 1% one-star. The listing says double braided nylon, a 12 inch whipped and sewn eye at one end, a heat-treated other end and four lines per pack. It claims an 820 lb working load. One oddity: the specs table on the same page lists a load capacity of 4,000 pounds. Those two numbers don't match, so treat both as manufacturer claims and don't rely on either for a heavy boat. Price refresh (Dec 9, 2026): the listing showed **$32.99** for the 4-pack. Ratings were unchanged at 4.8 stars and 1,757 ratings.
 
 Buyer feedback from Amazon's summary: quality, strength and durability get praise. Of 86 people who mention quality, 85 are positive. Of 39 who mention durability, 32 are positive and 7 negative. Value for money got 31 positive out of 33. Reviewers mention using them on boats from a 21 foot boat to a 26 foot cuddy cabin, a pontoon and a PWC. One reviewer said the line is good value for the modest cost on a boat that's not large.
 
 ### AUTOWN
 
-[This one](amz:B0GWQ2XCJT) is nearly identical on paper: 3/8 by 15 foot, four-pack, 12 inch eye, heat-treated ends, listed at 820 lb load capacity and 4,100 lb tensile strength. It has 24 ratings (96% five-star), which is too few to say much. With that few ratings there's no real track record yet. We'd pick the one with the bigger review base unless the price difference is real. We couldn't confirm a price for this exact pack.
+[This one](amz:B0GWQ2XCJT) is nearly identical on paper: 3/8 by 15 foot, four-pack, 12 inch eye, heat-treated ends, listed at 820 lb load capacity and 4,100 lb tensile strength. It has 24 ratings (96% five-star), which is too few to say much. With that few ratings there's no real track record yet. We'd pick the one with the bigger review base unless the price difference is real. Price refresh (Dec 9, 2026): **$34.99** for the 4-pack, still 5.0 stars on 24 ratings. That's about $2 more than the Better Boat pack with a fraction of the feedback.
 
 **What we can't tell you:** how either holds up after a few seasons of UV. A listing saying "UV resistant" is a claim, not a test.
 
@@ -44,14 +44,14 @@ Buyer feedback from Amazon's summary: quality, strength and durability get prais
 
 | Product | Spec on listing | Price seen |
 |---|---|---|
-| [Airhead 75 ft rubber-handle ski rope](amz:B0CDFWKZM5) | 16-strand, 1,000 lb break strength, UV-treated, pre-stretched, floating handle, rope keeper | about $22.99 (varies) |
-| [Proline Trainer 75 ft Easy-Up rope, 13" EVA handle](amz:B0999LR7NJ) | Polypropylene, pre-stretched, length indicators, floating handle and mainline | about $76.82 |
+| [Airhead 75 ft rubber-handle ski rope](amz:B0CDFWKZM5) | 16-strand, 1,000 lb break strength, UV-treated, pre-stretched, floating handle, rope keeper | $36.58 on the default option (Dec 9, 2026). A plain-rope listing from the same maker showed $23.99 |
+| [Proline Trainer 75 ft Easy-Up rope, 13" EVA handle](amz:B0999LR7NJ) | Polypropylene, pre-stretched, length indicators, floating handle and mainline | $80.99 (Dec 9, 2026), up from $76.82 |
 
 We weren't able to capture the star ratings for either rope listing, so we aren't going to quote any.
 
 ### Airhead 75 ft
 
-[The Airhead rope](amz:B0CDFWKZM5) is a one-section rope with a 75 foot, 16-strand line. Airhead says it has a 1,000 lb break strength, a UV treatment and a pre-stretched build, and that the handle floats and has molded end caps. Two parts of the listing don't line up: one section says the grip is 13 inches, another says 12 inches. The title also mentions a Kwik-Connect tow rope connector, which is a tube-towing add-on. That's not what you'd use for skiing. If you only want the rope, read the listing options carefully before buying. At around $23 we saw it as the cheap choice.
+[The Airhead rope](amz:B0CDFWKZM5) is a one-section rope with a 75 foot, 16-strand line. Airhead says it has a 1,000 lb break strength, a UV treatment and a pre-stretched build, and that the handle floats and has molded end caps. Two parts of the listing don't line up: one section says the grip is 13 inches, another says 12 inches. The title also mentions a Kwik-Connect tow rope connector, which is a tube-towing add-on. That's not what you'd use for skiing. If you only want the rope, read the listing options carefully before buying. On Dec 9 the page we linked opened on the bundle that includes the Kwik-Connect connector at $36.58, while the plain one-section Airhead rubber-handle rope listing was [$23.99](amz:B000OF3IU0). If you only want the rope, the plain listing is the cheap choice.
 
 ### Proline Trainer 75 ft
 

@@ -19,7 +19,7 @@ AUTHOR = "Will 3D Prints It"
 DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
 OTHER_AFFILIATES = "This site also earns commissions from other affiliate programs, such as Polymaker, Awin and Impact partners."
 CONTACT_PLACEHOLDER = '<a href="mailto:gearbench06@gmail.com">gearbench06@gmail.com</a>'
-TODAY = "2026-12-07"
+TODAY = "2026-12-09"
 
 CATEGORIES = [
     ("3d-printing", "3D printing gear & filament", "Filament, dryers and add-ons for Bambu-style printers. Will runs a Bambu Lab X2D."),
@@ -41,6 +41,7 @@ IMAGES = {
     "dewalt-20v-max-work-lights": ("work-lights", "Illustration of a cordless LED work light on a tripod lighting up a dim garage at dusk"),
     "dewalt-vs-milwaukee-impact-driver": ("impact-drivers", "Illustration of two cordless impact drivers on a workbench with a socket set and a bag of screws"),
     "restore-oxidized-gelcoat-older-ski-boat": ("gelcoat-restore", "Illustration of a hand polishing a white fiberglass boat hull with an orbital polisher at a dock"),
+    "boat-winterizing-supplies-inboard-ski-boat": ("boat-winterizing", "Illustration of a garage workbench with pink antifreeze, fuel stabilizer, fogging oil, an oil extractor pump and a battery maintainer, with a covered ski boat on a trailer in the snow outside"),
     "ski-rope-and-dock-lines-small-boat": ("ski-rope-dock-lines", "Illustration of a vintage wooden-trim ski boat at a dock on a calm lake with coiled dock lines and a ski rope"),
     "viking-3400-peak-amp-jump-starter": ("hero-viking-3400", "Will's red Viking 3400 peak amp 12 volt / 24 volt jump starter with its clamps and charge cord"),
     "bosch-live-data-plus-obd-scanner": ("hero-bosch-obd", "Will's blue Bosch Live Data Plus OBD II scan tool held in his hand"),
