@@ -113,6 +113,7 @@ def page(depth, title, desc, body, canonical_path, og_type="website", extra_head
 <link rel="canonical" href="{canon}">
 <meta name="author" content="{AUTHOR}">
 <meta name="impact-site-verification" value="56e615c1-5d4c-46a5-99a0-c6942d29aa09">
+<meta name="google-site-verification" content="QH7-cRwH-8MdXuvIMNxbW-GZProKkpScE0noOS6ppc4">
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:type" content="{og_type}">
