@@ -3,11 +3,11 @@ category: 3d-printing
 order: 05
 description: A short, honest list of 3D printer add-ons worth buying for a Bambu Lab printer like the X2D: flush cutters, a caliper, a deburring tool, CA glue, hygrometers and heat-set inserts, plus what to skip.
 date: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-15
 ---
 A new Bambu printer comes with enough to start printing. What it doesn't come with is everything you reach for in the first month. This guide covers the add-ons that come up again and again, what each one is for, and what you can skip.
 
-I run a Bambu Lab X2D, so the X2D notes are in here, but almost everything applies to any Bambu printer (and most other FDM printers). These are researched picks, built from Bambu's own wiki and packing lists, a roundup of the tools owners keep next to their printers, forum threads and Amazon listings. Prices are at time of writing (Dec 2026) and can change.
+I run a Bambu Lab X2D, so the X2D notes are in here, but almost everything applies to any Bambu printer (and most other FDM printers). These are researched picks, built from Bambu's own wiki and packing lists, a roundup of the tools owners keep next to their printers, forum threads and Amazon listings. Prices were last checked on Dec 15, 2026 and can change.
 
 ## What's in the box
 
@@ -26,7 +26,7 @@ If you buy nothing else, buy these three first (BambuHub's day-one list): **flus
 | [Deburring tool](amz:B01L2XR4P2) | Clean edges and elephant foot | Finishing |
 | [Thin CA glue](amz:B00C32ME6G) | Gluing PLA parts | Finishing |
 | [Glue stick](amz:B003ULCZ7M) | Release agent / adhesion for PETG | PETG |
-| [Mini hygrometers](amz:B0H9QY5T7C) | Check humidity in dry boxes | If you store filament in boxes |
+| [Mini hygrometers](amz:B0CXHS6CYS) | Check humidity in dry boxes | If you store filament in boxes |
 | [Heat-set insert kit](amz:B0D7M3LJDL) | Threaded metal inserts in printed parts | When you make functional parts |
 
 ## The tools, one by one
@@ -47,15 +47,15 @@ For cleaning the sharp edge off a printed hole, the ridge at the bottom of a par
 
 ### CA (super) glue
 
-For PLA, Bambu's wiki calls super glue an ideal choice, per BambuHub. For PETG or ABS it recommends two-part epoxy, and it warns that super glue loses strength over time and in the cold. [Starbond Super Fast Thin CA glue](amz:B00C32ME6G) is the thin formula BambuHub linked. About $15 for 2 oz.
+For PLA, Bambu's wiki calls super glue an ideal choice, per BambuHub. For PETG or ABS it recommends two-part epoxy, and it warns that super glue loses strength over time and in the cold. [Starbond Super Fast Thin CA glue](amz:B00C32ME6G) is the thin formula BambuHub linked. About $14 for 2 oz.
 
 ### A glue stick
 
-This one sounds silly, but it comes up constantly. In an October 2026 Bambu forum thread about PETG sticking too hard to a textured PEI plate, replies suggested a thin layer of glue stick acts as a release agent as much as an adhesive, and that letting the plate cool first helps too. [An Elmer's washable purple glue stick](amz:B003ULCZ7M) is about $4 for a 12-pack. Any basic water-soluble glue stick works.
+This one sounds silly, but it comes up constantly. In an October 2026 Bambu forum thread about PETG sticking too hard to a textured PEI plate, replies suggested a thin layer of glue stick acts as a release agent as much as an adhesive, and that letting the plate cool first helps too. [An Elmer's washable purple glue stick](amz:B003ULCZ7M) was about $7 for a 12-pack on Dec 15, 2026. Any basic water-soluble glue stick works.
 
 ### Mini hygrometers for dry boxes
 
-If you store spools in sealed boxes, a cheap hygrometer tells you if the desiccant is giving up. A [6-pack of mini hygrometers sold for filament boxes](amz:B0H9QY5T7C) was about $14. We haven't found tests of their accuracy. Treat the number as a rough guide. If you want a drying solution rather than just a reading, see our [filament dryer guide](../best-filament-dryers/).
+If you store spools in sealed boxes, a cheap hygrometer tells you if the desiccant is giving up. A [6-pack of mini hygrometers](amz:B0CXHS6CYS) was about $10 on Dec 15, 2026. Amazon's review summary says most buyers find them easy to read and good for the price, but accuracy is mixed: some say the readings are very accurate, others say they aren't consistent. Treat the number as a rough guide. If you want a drying solution rather than just a reading, see our [filament dryer guide](../best-filament-dryers/).
 
 ### Heat-set inserts
 
