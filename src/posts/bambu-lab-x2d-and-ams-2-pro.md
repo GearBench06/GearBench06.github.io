@@ -56,6 +56,8 @@ Bambu's prices move with sales, so check before you buy. Plain link to [the X2D 
 
 Going by the specs, not by my testing: it's for someone who wants an enclosed printer that handles engineering filaments like ABS, ASA and nylon, and who wants multicolor or multi-material prints through an AMS. The 65 °C chamber and 300 °C nozzle are what make the engineering filaments possible, according to Bambu. If you only print PLA in one color, you're paying for features you won't use.
 
+If you want an alternative to Bambu for engineering filaments, QIDI makes enclosed printers with heated chambers too. Per QIDI's own listings, the Plus4 has a 305 x 305 x 280 mm build volume and second-generation active chamber heating up to 65 °C, and the Q2 has a 270 x 270 x 256 mm build volume, a nozzle rated up to 370 °C and the same 65 °C chamber heating. QIDI's US store listed the Plus4 at $649 and the Q2 at $449 in Dec 2026. See <a href="https://www.awin1.com/cread.php?awinmid=33397&amp;awinaffid=3178543&amp;ued=https%3A%2F%2Fus.qidi3d.com%2F" rel="sponsored noopener" target="_blank">QIDI's US store</a>. That's from QIDI's published specs and prices, not hands-on testing.
+
 ## Things to know (from the specs)
 
 - Bambu says the auxiliary nozzle prints slightly lower quality than the main nozzle, and recommends Bambu's own filament on it.

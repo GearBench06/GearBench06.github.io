@@ -103,6 +103,8 @@ Prices and star ratings are what we saw on the listings in Dec 2026. They change
 
 **Look at ASA for sun.** Published comparisons put ASA's heat deflection near 93 to 100 °C and say it's the better choice in direct sun, but it warps more and needs an enclosed printer and ventilation. The X2D is an enclosed printer with an active heated chamber (up to 65 °C per Bambu), so it's the kind of machine that can handle it. We haven't covered ASA picks here yet.
 
+If you're still choosing a printer for ASA and other engineering filaments and want an alternative to Bambu, QIDI is another brand with enclosed, heated-chamber machines. QIDI lists second-generation active chamber heating up to 65 °C on both the Plus4 and the Q2, and a nozzle rated up to 370 °C on the Q2 and the Plus4. See <a href="https://www.awin1.com/cread.php?awinmid=33397&amp;awinaffid=3178543&amp;ued=https%3A%2F%2Fus.qidi3d.com%2F" rel="sponsored noopener" target="_blank">QIDI's US store</a>. That's from QIDI's published specs, not hands-on testing.
+
 ## Bottom line
 
 If you just want parts that work: **Polymaker PETG or Bambu PETG for anything that gets warm or knocked around, and Bambu PLA Basic or eSUN PLA for indoor stuff.** Buy a dryer before you buy a fifth brand of filament. And keep your PLA out of the truck.
