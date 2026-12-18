@@ -3,11 +3,11 @@ category: tools
 order: 04
 description: Klein 11055 vs Klein Katapult 11063W vs IRWIN Vise-Grip vs Knipex: gauge ranges, weight, self-adjusting vs fixed-hole strippers, and what real owners and reviewers say.
 date: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-18
 ---
 A wire stripper is one of those tools that looks the same from ten feet away and feels completely different in your hand after an hour of pulling insulation. The wrong gauge range, a lazy spring or a nicked conductor will cost you more than the $20 you saved.
 
-I carry Klein strippers in my own tool collection. This guide isn't a review of my pair though. These are researched picks, built from manufacturer spec pages, an independent electrician-tools comparison and an owner video review, plus current Amazon listings. Prices are at time of writing (Dec 2026) and can change.
+I carry Klein strippers in my own tool collection. This guide isn't a review of my pair though. These are researched picks, built from manufacturer spec pages, an independent electrician-tools comparison and an owner video review, plus current Amazon listings. Prices and Amazon ratings were refreshed on Dec 18, 2026 and can change.
 
 ## Safety first
 
@@ -34,30 +34,30 @@ Two lines straight off the manufacturer's page for the Klein 11063W: "Never use 
 
 The gauge ranges are written as two separate ranges, which trips people up. SparkShift points out that it covers 10 AWG *solid* and 20 AWG *stranded*, but it doesn't cover 10 AWG stranded or 20 AWG solid. If your work includes 10 AWG stranded, you need a different tool. They list the IDEAL 45-615 as one that includes 10 AWG stranded and strips 8 to 16 AWG solid.
 
-The Amazon listing (titled "11055EP" on Amazon) was about $19 and showed 4.8 stars at time of writing. It's the cheapest of the good ones, and a decent first pair.
+The Amazon listing (titled "11055EP" on Amazon) was $20.99 and showed 4.8 stars from about 8,400 ratings on Dec 18, 2026. It's the cheapest of the good ones, and a decent first pair.
 
 ### Klein Katapult 11063W: one-squeeze automatic
 
-[The Klein 11063W](amz:B00BC39YFQ) is the self-adjusting model. Per Klein's own page: it strips 8 to 20 AWG solid and 10 to 22 AWG stranded, cuts up to 8 AWG solid wire, removes up to 1 inch of insulation in one step, has an internal spring that opens the jaws, a cast alloy body, and weighs 12 oz. The Amazon listing was about $31 and showed 4.8 stars from about 2,667 ratings.
+[The Klein 11063W](amz:B00BC39YFQ) is the self-adjusting model. Per Klein's own page: it strips 8 to 20 AWG solid and 10 to 22 AWG stranded, cuts up to 8 AWG solid wire, removes up to 1 inch of insulation in one step, has an internal spring that opens the jaws, a cast alloy body, and weighs 12 oz. The Amazon listing was $30.97 and showed 4.8 stars from about 11,200 ratings on Dec 18, 2026.
 
 A DIY Apprentice video review from 2022, from someone who had used it for about six months on car wiring, rated it 4.5 out of 5. He liked that it was quicker than a regular stripper and that the built-in clamp that holds the wire means less pull on the wire's other end, such as a harness connector. He noted two downsides. It didn't grip slick NM (Romex-style) jacketed conductors well unless the wire was fixed in place. And it's right-hand biased and could be hard to use with smaller hands. He also noted his packaging said made in Taiwan, in contrast to the Klein 11055's USA listing, so if where it's made matters to you, check the box.
 
 ### IRWIN Vise-Grip 2078300: the budget self-adjusting pick
 
-[The IRWIN Vise-Grip 2078300](amz:B000OQ21CA) is described on the listing as having a 2-inch jaw and stripping 10 to 24 AWG, with comfort grips. It's about $22 and had 4.6 stars from more than 5,000 ratings at time of writing. That's the largest ratings pool of anything in this guide. We didn't find independent testing of it in the sources we read, so this one is a listing-only pick. For the money, it's the simple way to try an automatic stripper.
+[The IRWIN Vise-Grip 2078300](amz:B000OQ21CA) is described on the listing as having a 2-inch jaw and stripping 10 to 24 AWG, with comfort grips. It was $21.99 and showed 4.6 stars from about 18,100 ratings on Dec 18, 2026. That's the largest ratings pool of anything in this guide. We didn't find independent testing of it in the sources we read, so this one is a listing-only pick. For the money, it's the simple way to try an automatic stripper.
 
 ### Knipex automatic wire stripper: the premium option
 
-[The Knipex automatic stripper](amz:B003B8WB5U) (listed as 10 to 24 AWG, 7.25 inches) was about $52 with 4.4 stars at time of writing. We only have listing data on this one, no independent test, so we can't tell you it's worth the extra over the Klein. If you already like Knipex pliers, this is the matching stripper.
+[The Knipex automatic stripper](amz:B003B8WB5U) (listed as 10 to 24 AWG, 7.25 inches) was $49.99 with 4.4 stars from about 1,900 ratings on Dec 18, 2026. We only have listing data on this one, no independent test, so we can't tell you it's worth the extra over the Klein. If you already like Knipex pliers, this is the matching stripper.
 
 ## Comparison table
 
 | Tool | Type | Range (maker/listing) | Weight | Price seen | Stars seen |
 |---|---|---|---|---|---|
-| [Klein 11055](amz:B00080DPNQ) | Fixed-hole | 10-18 AWG solid, 12-20 stranded | 5.4 oz | about $19 | 4.8 |
-| [Klein 11063W](amz:B00BC39YFQ) | Self-adjusting | 8-20 solid, 10-22 stranded | 12 oz | about $31 | 4.8 (2,667) |
-| [IRWIN Vise-Grip 2078300](amz:B000OQ21CA) | Self-adjusting | 10-24 AWG (listing) | see listing | about $22 | 4.6 (5,126) |
-| [Knipex automatic](amz:B003B8WB5U) | Self-adjusting | 10-24 AWG (listing) | see listing | about $52 | 4.4 |
+| [Klein 11055](amz:B00080DPNQ) | Fixed-hole | 10-18 AWG solid, 12-20 stranded | 5.4 oz | about $21 | 4.8 (8,400) |
+| [Klein 11063W](amz:B00BC39YFQ) | Self-adjusting | 8-20 solid, 10-22 stranded | 12 oz | about $31 | 4.8 (11,200) |
+| [IRWIN Vise-Grip 2078300](amz:B000OQ21CA) | Self-adjusting | 10-24 AWG (listing) | see listing | about $22 | 4.6 (18,100) |
+| [Knipex automatic](amz:B003B8WB5U) | Self-adjusting | 10-24 AWG (listing) | see listing | about $50 | 4.4 (1,900) |
 
 ## Fixed-hole or self-adjusting?
 
