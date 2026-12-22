@@ -19,7 +19,7 @@ AUTHOR = "Will 3D Prints It"
 DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
 OTHER_AFFILIATES = "This site also earns commissions from other affiliate programs, such as Polymaker, Awin and Impact partners."
 CONTACT_PLACEHOLDER = '<a href="mailto:gearbench06@gmail.com">gearbench06@gmail.com</a>'
-TODAY = "2026-12-18"
+TODAY = "2026-12-22"
 
 CATEGORIES = [
     ("3d-printing", "3D printing gear & filament", "Filament, dryers and add-ons for Bambu-style printers. Will runs a Bambu Lab X2D."),
@@ -50,8 +50,9 @@ IMAGES = {
     "honda-eu3000is-accessories": ("hero-honda-eu3000is", "Will's red Honda EU3000is inverter generator strapped down on a trailer"),
     "honda-eu3000is-inverter-generator": ("hero-honda-eu3000is", "Will's red Honda EU3000is inverter generator strapped down on a trailer"),
     "bambu-lab-x2d-and-ams-2-pro": ("hero-x2d-ams", "Will's Bambu Lab AMS 2 Pro loaded with four spools of filament on top of his X2D"),
+    "best-abs-asa-engineering-filament-bambu-x2d": ("hero-x2d-ams", "Will's Bambu Lab AMS 2 Pro loaded with four spools of filament on top of his X2D"),
 }
-PHOTO_HEROES = {"viking-3400-peak-amp-jump-starter", "best-heavy-duty-jump-starters", "bosch-live-data-plus-obd-scanner", "honda-eu3000is-inverter-generator", "honda-eu3000is-accessories", "bambu-lab-x2d-and-ams-2-pro"}
+PHOTO_HEROES = {"viking-3400-peak-amp-jump-starter", "best-heavy-duty-jump-starters", "bosch-live-data-plus-obd-scanner", "honda-eu3000is-inverter-generator", "honda-eu3000is-accessories", "bambu-lab-x2d-and-ams-2-pro", "best-abs-asa-engineering-filament-bambu-x2d"}
 IMG_NOTE = "Illustration by Gear Bench, not a photo of the product."
 
 def img_tag(name, alt, depth, small=False, eager=False, cls=""):
