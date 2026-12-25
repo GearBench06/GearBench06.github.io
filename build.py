@@ -19,7 +19,7 @@ AUTHOR = "Will 3D Prints It"
 DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
 OTHER_AFFILIATES = "This site also earns commissions from other affiliate programs, such as Polymaker, Awin and Impact partners."
 CONTACT_PLACEHOLDER = '<a href="mailto:gearbench06@gmail.com">gearbench06@gmail.com</a>'
-TODAY = "2026-12-22"
+TODAY = "2026-12-25"
 
 CATEGORIES = [
     ("3d-printing", "3D printing gear & filament", "Filament, dryers and add-ons for Bambu-style printers. Will runs a Bambu Lab X2D."),
@@ -48,11 +48,12 @@ IMAGES = {
     "best-heavy-duty-jump-starters": ("hero-viking-3400", "Will's red Viking 3400 peak amp 12 volt / 24 volt jump starter with its clamps and charge cord"),
     "bosch-live-data-plus-obd-scanner": ("hero-bosch-obd", "Will's blue Bosch Live Data Plus OBD II scan tool held in his hand"),
     "honda-eu3000is-accessories": ("hero-honda-eu3000is", "Will's red Honda EU3000is inverter generator strapped down on a trailer"),
+    "best-3000w-inverter-generators-vs-honda-eu3000is": ("hero-honda-eu3000is", "Will's red Honda EU3000is inverter generator strapped down on a trailer"),
     "honda-eu3000is-inverter-generator": ("hero-honda-eu3000is", "Will's red Honda EU3000is inverter generator strapped down on a trailer"),
     "bambu-lab-x2d-and-ams-2-pro": ("hero-x2d-ams", "Will's Bambu Lab AMS 2 Pro loaded with four spools of filament on top of his X2D"),
     "best-abs-asa-engineering-filament-bambu-x2d": ("hero-x2d-ams", "Will's Bambu Lab AMS 2 Pro loaded with four spools of filament on top of his X2D"),
 }
-PHOTO_HEROES = {"viking-3400-peak-amp-jump-starter", "best-heavy-duty-jump-starters", "bosch-live-data-plus-obd-scanner", "honda-eu3000is-inverter-generator", "honda-eu3000is-accessories", "bambu-lab-x2d-and-ams-2-pro", "best-abs-asa-engineering-filament-bambu-x2d"}
+PHOTO_HEROES = {"viking-3400-peak-amp-jump-starter", "best-heavy-duty-jump-starters", "bosch-live-data-plus-obd-scanner", "honda-eu3000is-inverter-generator", "honda-eu3000is-accessories", "bambu-lab-x2d-and-ams-2-pro", "best-abs-asa-engineering-filament-bambu-x2d", "best-3000w-inverter-generators-vs-honda-eu3000is"}
 IMG_NOTE = "Illustration by Gear Bench, not a photo of the product."
 
 def img_tag(name, alt, depth, small=False, eager=False, cls=""):
