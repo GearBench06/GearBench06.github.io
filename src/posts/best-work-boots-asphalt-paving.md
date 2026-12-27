@@ -3,7 +3,7 @@ category: work-boots-gear
 order: 06
 description: Researching boots for hot-mix asphalt work: what a heat-resistant outsole does and doesn't mean, and how the Timberland PRO Pit Boss, KEEN Cincinnati, Thorogood American Heritage and Timberland PRO wedge compare on published specs.
 date: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-27
 ---
 Will is a heavy equipment foreman who mills asphalt, so he knows what hot mix does to a pair of boots. This guide is the research version: what the published specs say, what the common wisdom is on paving crews, and where the marketing runs ahead of the evidence.
 
@@ -18,6 +18,8 @@ Maisano Brothers, a paving contractor, published a spec-only comparison of aspha
 - **Slip and oil resistance.** Tack coat, diesel and wet stone are everyday hazards.
 - **The right toe protection.** If your job requires a safety toe, look for ASTM F2413 on the boot. Follow your employer's PPE rules.
 - **Comfort.** A supportive footbed. Rotating two pairs lets each dry out.
+
+If rotating pairs isn't enough to get boots dry between shifts, a boot dryer is one option. SOTHING's US store sells the <a href="https://www.awin1.com/cread.php?awinmid=131820&amp;awinaffid=3178543" rel="sponsored noopener" target="_blank">SOTHING Ultra Shoe &amp; Boot Dryer</a>, which SOTHING describes as warm-air drying for everyday shoes and boots, with extendable ducts and adjustable heat and timer controls. The US store listed the standard Grey at $49.99 on Dec 27, 2026. That's from SOTHING's own listing, not hands-on testing.
 
 ### What "HRO" means
 

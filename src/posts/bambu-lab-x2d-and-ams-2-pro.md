@@ -4,7 +4,7 @@ type: hands-on
 order: 04
 description: I print on a Bambu Lab X2D with an AMS 2 Pro. My take on the printer, its heated chamber and multicolor printing, plus Bambu's specs and current prices.
 date: 2026-12-06
-updated: 2026-12-07
+updated: 2026-12-27
 photos: x2d-ams-2-pro.jpg|Will's Bambu Lab AMS 2 Pro loaded with four spools of filament on top of his X2D ; x2d-printing-chamber.jpg|Inside Will's Bambu Lab X2D during a tall blue print
 ---
 This is my Bambu Lab X2D 3D printer and the AMS 2 Pro that sits on top of it. I couldn't find an official Bambu Lab X2D listing on Amazon. The X2D listings I checked there looked like third-party resellers, and they showed as unavailable. So the printer links go to Bambu's own store, and the AMS 2 Pro links to Amazon, where Bambu Lab's store sells it.
@@ -57,6 +57,8 @@ Bambu's prices move with sales, so check before you buy. Plain link to [the X2D 
 Going by the specs, not by my testing: it's for someone who wants an enclosed printer that handles engineering filaments like ABS, ASA and nylon, and who wants multicolor or multi-material prints through an AMS. The 65 °C chamber and 300 °C nozzle are what make the engineering filaments possible, according to Bambu. If you only print PLA in one color, you're paying for features you won't use.
 
 If you want an alternative to Bambu for engineering filaments, QIDI makes enclosed printers with heated chambers too. Per QIDI's own listings, the Plus4 has a 305 x 305 x 280 mm build volume and second-generation active chamber heating up to 65 °C, and the Q2 has a 270 x 270 x 256 mm build volume, a nozzle rated up to 370 °C and the same 65 °C chamber heating. QIDI's US store listed the Plus4 at $649 and the Q2 at $449 in Dec 2026. See <a href="https://www.awin1.com/cread.php?awinmid=33397&amp;awinaffid=3178543&amp;ued=https%3A%2F%2Fus.qidi3d.com%2F" rel="sponsored noopener" target="_blank">QIDI's US store</a>. That's from QIDI's published specs and prices, not hands-on testing.
+
+Anycubic is another option in enclosed printers. Anycubic describes the Kobra S1 as a fully enclosed CoreXY printer with a 250 x 250 x 250 mm print size and a 320 °C hotend, and <a href="https://www.awin1.com/cread.php?awinmid=129417&amp;awinaffid=3178543" rel="sponsored noopener" target="_blank">Anycubic's US store</a> listed the Kobra S1 at $349 in Dec 2026. That's from Anycubic's published specs and price, not hands-on testing.
 
 ## Things to know (from the specs)
 

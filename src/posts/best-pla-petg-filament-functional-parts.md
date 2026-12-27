@@ -3,7 +3,7 @@ category: 3d-printing
 order: 01
 description: PLA or PETG for brackets, clips and shop parts? A research guide to Bambu PLA Basic, eSUN, SUNLU, Bambu PETG, Polymaker, Elegoo and carbon-fiber PETG, with current prices.
 date: 2026-12-05
-updated: 2026-12-07
+updated: 2026-12-27
 ---
 Most of what you print for the house and the shop isn't a figurine. It's a bracket, a clip, a drawer organizer, a tool holder or a mount that has to live in a hot garage or a truck. For parts like that, the filament matters more than the printer does.
 
@@ -71,6 +71,8 @@ Owner threads on the Bambu forum keep returning to one theme: PETG color matters
 ### Elegoo PETG and SUNLU PETG: budget options
 
 [Elegoo PETG](amz:B0D41Y3WWZ) listed around $13 with 4.6 stars from about 588 ratings. [SUNLU PETG](amz:B0DJS3PJVX) listed around $14. Community write-ups rate Elegoo as the more consistent brand of the budget group, and SUNLU's PETG lines as more likely to string. The one universal Elegoo complaint is cardboard spools that warp with humidity and shed dust into an AMS. People print adapter rings to fix it.
+
+Geeetech is another budget filament brand worth a look if you buy straight from the maker. On Dec 27, 2026, <a href="https://www.awin1.com/cread.php?awinmid=132216&amp;awinaffid=3195337" rel="sponsored noopener" target="_blank">Geeetech's US store</a> listed its 1 kg PLA at $9.79 to $10.79 and its 1 kg PETG at $9.49 to $10.49, depending on color, and Geeetech lists a diameter tolerance of ±0.02 mm for the PLA and ±0.03 mm for the PETG. That's from Geeetech's own listings, not hands-on testing.
 
 ### Elegoo PETG-CF: when you need it stiffer
 
