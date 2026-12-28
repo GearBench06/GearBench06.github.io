@@ -50,6 +50,8 @@ The catch is price. You're paying a premium for the convenience. And some third-
 
 What buyers say: print quality is usually fine, but "arrived damp" and loose winding after the spool is partly used come up a lot. One SpoolHound roundup of community feedback calls "wet from the factory" the most repeated complaint on eSUN and says it's fixed by drying. A Reddit poster in the Bambu community describes one eSUN PLA+ roll as badly bent and weaving. That's one post, not a statistic. It's the kind of complaint you see across every budget brand.
 
+eSUN also sells PLA-Basic direct from <a href="https://www.awin1.com/cread.php?awinmid=99267&amp;awinaffid=3178543" rel="sponsored noopener" target="_blank">eSUN's own store</a>, which on Dec 28, 2026 listed it at a regular price of $18.99, or as low as $13.99.
+
 ### SUNLU PLA+: cheap, a bit of a lottery
 
 [SUNLU PLA+](amz:B0FFGN7MNV) is usually the cheapest of the three. Listing prices ranged from roughly $11 to $19 depending on color and pack, and the Klein Blue listing showed 4.8 stars. Community write-ups describe SUNLU as hit or miss: mostly good, with the occasional batch that has diameter variation or has soaked up moisture because the packaging is a plain bag rather than vacuum sealed. The advice you see over and over is to buy SUNLU if you own a dryer.

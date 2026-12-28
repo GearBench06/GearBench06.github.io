@@ -63,6 +63,8 @@ The Amazon listing was $44.99 and showed 4.4 stars from 595 ratings on Dec 25, 2
 
 [eSUN eBOX Lite](amz:B0969L64TT) is a simple spool holder with a heater, $35.99 and 4.4 stars from 263 ratings on Dec 25, 2026. It was in stock. FilamentFinders describes it as best for keeping an already-dry spool warm while it prints. Another roundup lists the basic controls as the main con.
 
+eSUN also sells the eBOX Lite direct from <a href="https://www.awin1.com/cread.php?awinmid=99267&amp;awinaffid=3178543" rel="sponsored noopener" target="_blank">eSUN's own store</a>, where it was listed at $52.99 on Dec 28, 2026.
+
 If you're not sure you'll stick with 3D printing, either of these is a low-risk way to find out whether drying fixes your problems.
 
 ### Budget with good ratings: Creality Space Pi SE
