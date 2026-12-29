@@ -31,6 +31,7 @@ CAT = {c[0]: c for c in CATEGORIES}
 
 HOME_IMG = ("hero-home", "Illustration of a tidy garage workbench with a 3D printer, filament spools, cordless tools and work boots, with a lake and a vintage ski boat in the window")
 IMAGES = {
+    "bambu-lab-x2d-nozzle-hotend-build-plate-guide": ("bambu-accessories", "Illustration of an enclosed 3D printer on a workbench with a spool holder, build plate, scraper and printed parts"),
     "511-atac-2-0-8-side-zip": ("511-atac-boots", "Illustration of a pair of tan side-zip work boots on gravel beside an asphalt road with heavy equipment at sunrise"),
     "best-bambu-printer-accessories": ("bambu-accessories", "Illustration of an enclosed 3D printer on a workbench with a spool holder, build plate, scraper and printed parts"),
     "best-filament-dryers": ("filament-dryers", "Illustration of a clear storage box filament dryer holding an orange spool, next to a stack of spools"),
