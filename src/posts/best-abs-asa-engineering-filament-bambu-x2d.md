@@ -45,8 +45,6 @@ Polymaker's wiki specs put PolyLite ABS at **245–265 °C nozzle**, **90–100 
 
 If you want a lower-cost 1 kg ABS spool for shop jigs and prototypes, SUNLU's standard black ABS was $14.39 (list $15.99) on December 22, 2026, with 4.4 stars across 1,914 ratings. Like any ABS, keep the enclosure closed, let the chamber warm up, and vent the room if odor bothers you.
 
-<a href="https://iiidmax.com/?ref=willcausey" rel="sponsored noopener" target="_blank">IIID MAX</a> also sells ABS direct. On Dec 29, 2026 its store listed IIID Max ABS at $23.90 for a 1 kg spool, with black, orange and emerald available, and code WILLCAUSEY takes 5% off. IIID MAX lists 230-250 °C nozzle and 90-110 °C bed temperatures and says it works with enclosed FDM printers. That's from IIID MAX's own listing, not hands-on testing.
-
 ## ASA: ABS-like strength for outdoor, boat and truck parts
 
 ASA prints very similarly to ABS, with one big upgrade: **UV and weather resistance**. If a part is going to sit in the sun on a boat, a trailer, a truck bed or outside on equipment, ASA holds up much better than PLA, PETG or plain ABS.

@@ -82,8 +82,6 @@ Geeetech is another budget filament brand worth a look if you buy straight from 
 
 Another direct option is <a href="https://overture3d.com/products/overture-high-speed-petg?aff=357" rel="sponsored noopener" target="_blank">Overture High Speed PETG from Overture's own store</a>, which listed a 1 kg spool of black 1.75 mm filament at $14.99 on Dec 29, 2026. Overture says this PETG is suited to functional prototypes and mechanical parts; that's the maker's claim, not hands-on testing.
 
-<a href="https://iiidmax.com/?ref=willcausey" rel="sponsored noopener" target="_blank">IIID MAX</a> also sells PLA+ and PETG direct. On Dec 29, 2026 its store listed IIID Max Classic PLA+ at $19.90, IIID Max High Speed PLA+ at $21.99 and IIID Max Classic PETG at $21.99 for a 1 kg spool, and code WILLCAUSEY takes 5% off. That's from IIID MAX's own listings, not hands-on testing.
-
 ### Elegoo PETG-CF: when you need it stiffer
 
 [Elegoo PETG-CF](amz:B0F37YCK6K) is PETG with chopped carbon fiber. Carbon fiber filaments are stiffer and hold shape better under heat, but they lose some impact resistance and layer adhesion, and they are abrasive. Every maker says to run a hardened steel nozzle. The Bambu Lab X2D ships with hardened steel nozzles and gears (per third-party spec write-ups of Bambu's sheet), which is a nice fit. Carbon-fiber printing on a brass nozzle will wear it out fast. Listing: about $18 and 4.7 stars from about 4,567 ratings.
