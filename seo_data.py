@@ -11,7 +11,7 @@ SEO = {
         "Best cordless tire inflators: DeWalt 20V MAX, Milwaukee M18 and M12, and Ryobi 18V compared on battery platform, max PSI, auto shutoff and Amazon price."),
     "best-battery-maintainers-boats-trucks-winter": (
         "Best Battery Maintainers for Boats and Trucks",
-        "Best battery chargers and maintainers for boats and trucks over winter: NOCO GENIUS1, GENIUS2, GENIUS5, Battery Tender Plus and NOCO onboard marine chargers."),
+        "Best battery maintainers for boats and trucks over winter: NOCO GENIUS1, GENIUS2 and GENIUS5, Battery Tender Plus, and NOCO onboard marine chargers."),
     "511-atac-2-0-8-side-zip": (
         "5.11 ATAC 2.0 8\" Side Zip Boots: Hands-On Review",
         "Hands-on review of the 5.11 ATAC 2.0 8\" Side Zip boots I keep going back to: my size 11 take, 5.11's specs and the current Amazon price."),
