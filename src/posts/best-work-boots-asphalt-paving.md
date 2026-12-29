@@ -3,11 +3,13 @@ category: work-boots-gear
 order: 06
 description: Researching boots for hot-mix asphalt work: what a heat-resistant outsole does and doesn't mean, and how the Timberland PRO Pit Boss, KEEN Cincinnati, Thorogood American Heritage and Timberland PRO wedge compare on published specs.
 date: 2026-12-05
-updated: 2026-12-27
+updated: 2026-12-29
 ---
 Will is a heavy equipment foreman who mills asphalt, so he knows what hot mix does to a pair of boots. This guide is the research version: what the published specs say, what the common wisdom is on paving crews, and where the marketing runs ahead of the evidence.
 
 **Read this first:** these are researched picks based on published specs. Boots are PPE. Your employer's and your site's requirements come first, and a heat-resistant outsole rating isn't a promise your foot is safe on hot mix. Prices are at time of writing (Dec 2026) and vary a lot by size and color.
+
+Price refresh (Dec 29, 2026): we rechecked all four Amazon listings, and each still opens the intended boot and was in stock. Boot prices vary by size, so these are the prices on the size and color each listing opened on. The Timberland PRO Pit Boss was $111.97 (size 11, list $160.00), the KEEN Utility Cincinnati $200.00 (size 8.5), the Thorogood American Heritage moc toe $264.95 (size 10, list $278.95) and the Timberland PRO Gridworks Wedge $118.83 (size 11, list $180.00). The KEEN listing we linked now shows "Carbon Fiber Toe" in its title.
 
 ## What actually matters for hot mix
 
@@ -80,4 +82,4 @@ We went looking for real feedback from paving crews and didn't find enough indep
 
 Nobody gets to say a boot is safe on hot mix based on a blog post. Pick a safety toe your employer approves, a wedge sole with a stated heat rating, and size it with the socks you'll actually wear. We'd start with the Pit Boss for price and the KEEN for the published heat number, then check the exact listing for your size. On socks, see [our guide to work socks](../best-work-socks-for-long-shifts/). For cold-weather shifts, see [insulated work gloves](../best-insulated-work-gloves-cold-weather/), and for the side-zip boots I wear myself, my [5.11 ATAC 2.0 review](../511-atac-2-0-8-side-zip/).
 
-For wet shifts, see [best high-vis rain jackets for road crews](../best-high-vis-rain-jackets-road-crews/).
+For wet shifts, see [best high-vis rain jackets for road crews](../best-high-vis-rain-jackets-road-crews/). For pants, see [best work pants for construction and road work](../best-work-pants-construction-road-work/).

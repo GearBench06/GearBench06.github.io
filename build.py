@@ -72,6 +72,9 @@ IMAGES = {
     "best-dewalt-milwaukee-combo-kits": ("impact-drivers", "Illustration of two cordless impact drivers on a workbench with a socket set and a bag of screws"),
     "best-high-vis-rain-jackets-road-crews": ("asphalt-work-boots", "Illustration of a pair of rugged work boots on fresh asphalt with a road roller and traffic cones in the distance"),
     "best-tpu-filament-flexible-prints": ("pla-petg-filament", "Illustration of a rack of colorful filament spools above a bench of functional 3D printed brackets, a gear and a hook"),
+    "best-half-inch-drive-impact-socket-sets": ("impact-drivers", "Illustration of two cordless impact drivers on a workbench with a socket set and a bag of screws"),
+    "best-boat-fenders-dock-bumpers-ski-boat": ("ski-rope-dock-lines", "Illustration of a vintage wooden-trim ski boat at a dock on a calm lake with coiled dock lines and a ski rope"),
+    "best-work-pants-construction-road-work": ("asphalt-work-boots", "Illustration of a pair of rugged work boots on fresh asphalt with a road roller and traffic cones in the distance"),
     "best-abs-asa-engineering-filament-bambu-x2d": ("hero-x2d-ams", "Will's Bambu Lab AMS 2 Pro loaded with four spools of filament on top of his X2D"),
 }
 PHOTO_HEROES = {"viking-3400-peak-amp-jump-starter", "best-heavy-duty-jump-starters", "bosch-live-data-plus-obd-scanner", "honda-eu3000is-inverter-generator", "honda-eu3000is-accessories", "bambu-lab-x2d-and-ams-2-pro", "best-abs-asa-engineering-filament-bambu-x2d", "best-3000w-inverter-generators-vs-honda-eu3000is"}

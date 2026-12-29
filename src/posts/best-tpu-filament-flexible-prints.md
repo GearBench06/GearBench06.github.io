@@ -68,4 +68,6 @@ Amazon's summary of the reviews says customers consider it one of the best TPU f
 - **Most ratings:** [OVERTURE TPU 95A](amz:B07VDP2S3P), $23.99 on Amazon, or $22.99 for matte black from Overture's store.
 - **Impact resistance claims:** [ELEGOO TPU 95A](amz:B0DWSDWTW5), $20.89.
 
+<a href="https://iiidmax.com/?ref=willcausey" rel="sponsored noopener" target="_blank">IIID MAX</a> also sells a 95A TPU direct. On Dec 29, 2026 its store listed IIID Max High Speed TPU 95A at $22.99 for a 1 kg spool, and code WILLCAUSEY takes 5% off. That's from IIID MAX's own listing, not hands-on testing.
+
 If you're choosing between rigid filaments instead, see [best PLA and PETG filament for functional parts](../best-pla-petg-filament-functional-parts/) or [best cheap PLA filament for beginners](../best-cheap-pla-filament-for-beginners/).

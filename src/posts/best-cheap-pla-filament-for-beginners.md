@@ -68,6 +68,8 @@ Amazon's summary of the reviews says customers consider it a great filament with
 
 eSUN is another budget brand, covered in our [PLA and PETG guide](../best-pla-petg-filament-functional-parts/), which links <a href="https://www.awin1.com/cread.php?awinmid=99267&amp;awinaffid=3178543" rel="sponsored noopener" target="_blank">eSUN's own store</a>. Polymaker sells direct too: [Polymaker's shop](poly) takes this site's code WILL3DPRINTSIT for 15% off a first order.
 
+<a href="https://iiidmax.com/?ref=willcausey" rel="sponsored noopener" target="_blank">IIID MAX</a> is another direct option for PLA+. On Dec 29, 2026 its store listed IIID Max Classic PLA+ at $19.90 and IIID Max High Speed PLA+ at $21.99 for a 1 kg spool, and code WILLCAUSEY takes 5% off. That's from IIID MAX's own listings, not hands-on testing.
+
 ## Keeping cheap filament dry
 
 Budget filament comes vacuum sealed, and every listing above says to keep it dry after opening. A damp spool can cause popping and stringing. See [best filament dryers](../best-filament-dryers/) for drying a wet spool and [best filament storage](../best-filament-storage-boxes-vacuum-bags/) for keeping dry spools dry.

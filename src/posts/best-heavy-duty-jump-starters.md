@@ -3,13 +3,15 @@ category: tools
 order: 10
 description: Looking for a heavy-duty jump starter on Amazon? Here is how the Clore Jump-N-Carry JNC1224, JNC660, NOCO Boost Pro GB150, GBX155, GB70 and DeWalt jump starters compare to the Viking 3400A on specs, weight, 12V/24V support and current prices.
 date: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-29
 ---
 I own a Harbor Freight Viking 3400A jump starter and use it to jump mowers, tractors, trucks and buses. You can read my take in the [hands-on Viking 3400A review](../viking-3400-peak-amp-jump-starter/). I also still have a DeWalt jump starter in my gear. The catch with the Viking is that it's a Harbor Freight house brand, so you can't buy it on Amazon.
 
 If you're shopping on Amazon for a jump starter that can handle trucks, farm equipment, boats or a work fleet, here is how the main heavy-duty lead-acid and lithium options stack up against the Viking's specs.
 
 **Read this first:** the six picks below are researched from manufacturer spec pages (Clore Automotive, NOCO and Baccus Global/DEWALT) and current Amazon listings, not units I've personally tested. Prices and Amazon ratings are what we saw on **Dec 18, 2026** and will move.
+
+Price refresh (Dec 29, 2026): we rechecked every Amazon listing on this page, and all seven still open the intended jump starter and were in stock. The Clore JNC1224 was $349.07, the Clore JNC660 $122.66, the NOCO GB150 $299.95, the NOCO GBX155 $369.95, the NOCO GB70 $189.72, the DEWALT DXAEPS14 $208.65 and the DEWALT DXAEJ14 $169.00.
 
 ## Quick comparison
 

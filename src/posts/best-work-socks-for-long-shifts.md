@@ -66,4 +66,4 @@ Thorlo's WLST steel toe sock gets a similar mention. Thorlo lists it at $17.99, 
 
 For boots to put these in, see [our guide to boots for paving crews](../best-work-boots-asphalt-paving/).
 
-For battery-powered warmth in cold weather, see [best heated socks for work](../best-heated-socks-for-work/).
+For battery-powered warmth in cold weather, see [best heated socks for work](../best-heated-socks-for-work/). For pants to wear with them, see [best work pants for construction and road work](../best-work-pants-construction-road-work/).

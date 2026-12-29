@@ -3,11 +3,13 @@ category: 3d-printing
 order: 01
 description: PLA or PETG for brackets, clips and shop parts? A research guide to Bambu PLA Basic, eSUN, SUNLU, Bambu PETG, Polymaker, Elegoo and carbon-fiber PETG, with current prices.
 date: 2026-12-05
-updated: 2026-12-27
+updated: 2026-12-29
 ---
 Most of what you print for the house and the shop isn't a figurine. It's a bracket, a clip, a drawer organizer, a tool holder or a mount that has to live in a hot garage or a truck. For parts like that, the filament matters more than the printer does.
 
 This guide covers what to pick, what the published numbers say, and what buyers keep complaining about. I run a [Bambu Lab X2D](../bambu-lab-x2d-and-ams-2-pro/) and I own Bambu PLA and PETG filament, so Bambu-printer notes are in here, but none of this is specific to one machine. These are researched picks from spec sheets, independent write-ups and listings. When I own something, I say so. Prices are at time of writing (Dec 2026) and can change.
+
+Price refresh (Dec 29, 2026): we rechecked every Amazon listing on this page, and each still opens the intended filament. Bambu Lab PLA Basic was $20.99, eSUN PLA Basic $18.99, SUNLU PLA+ $17.12, Polymaker PETG $13.67, ELEGOO PETG $11.69, SUNLU PETG $13.29 and ELEGOO PETG-CF $18.99, all in stock. The Bambu Lab PETG listing (black) had no featured offer; the page showed 1 option from $55.00.
 
 ## The short answer
 
@@ -79,6 +81,8 @@ Owner threads on the Bambu forum keep returning to one theme: PETG color matters
 Geeetech is another budget filament brand worth a look if you buy straight from the maker. On Dec 27, 2026, <a href="https://www.awin1.com/cread.php?awinmid=132216&amp;awinaffid=3195337" rel="sponsored noopener" target="_blank">Geeetech's US store</a> listed its 1 kg PLA at $9.79 to $10.79 and its 1 kg PETG at $9.49 to $10.49, depending on color, and Geeetech lists a diameter tolerance of ±0.02 mm for the PLA and ±0.03 mm for the PETG. That's from Geeetech's own listings, not hands-on testing.
 
 Another direct option is <a href="https://overture3d.com/products/overture-high-speed-petg?aff=357" rel="sponsored noopener" target="_blank">Overture High Speed PETG from Overture's own store</a>, which listed a 1 kg spool of black 1.75 mm filament at $14.99 on Dec 29, 2026. Overture says this PETG is suited to functional prototypes and mechanical parts; that's the maker's claim, not hands-on testing.
+
+<a href="https://iiidmax.com/?ref=willcausey" rel="sponsored noopener" target="_blank">IIID MAX</a> also sells PLA+ and PETG direct. On Dec 29, 2026 its store listed IIID Max Classic PLA+ at $19.90, IIID Max High Speed PLA+ at $21.99 and IIID Max Classic PETG at $21.99 for a 1 kg spool, and code WILLCAUSEY takes 5% off. That's from IIID MAX's own listings, not hands-on testing.
 
 ### Elegoo PETG-CF: when you need it stiffer
 

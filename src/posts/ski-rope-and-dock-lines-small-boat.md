@@ -74,4 +74,4 @@ Both listings use different ASINs in the product details than in the web address
 - **If you want the length markers and a one-year warranty on the rope:** Proline.
 - **Longer boat or exposed slip:** go up a size on dock lines per the West Marine rule.
 
-Related: [restoring oxidized gelcoat on an older ski boat](../restore-oxidized-gelcoat-older-ski-boat/).
+Related: [restoring oxidized gelcoat on an older ski boat](../restore-oxidized-gelcoat-older-ski-boat/). To keep the hull off the dock, see [best boat fenders and dock bumpers for a ski boat](../best-boat-fenders-dock-bumpers-ski-boat/).

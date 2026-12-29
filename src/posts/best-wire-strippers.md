@@ -3,11 +3,13 @@ category: tools
 order: 04
 description: Klein 11055 vs Klein Katapult 11063W vs IRWIN Vise-Grip vs Knipex: gauge ranges, weight, self-adjusting vs fixed-hole strippers, and what real owners and reviewers say.
 date: 2026-12-05
-updated: 2026-12-18
+updated: 2026-12-29
 ---
 A wire stripper is one of those tools that looks the same from ten feet away and feels completely different in your hand after an hour of pulling insulation. The wrong gauge range, a lazy spring or a nicked conductor will cost you more than the $20 you saved.
 
 I carry Klein strippers in my own tool collection. This guide isn't a review of my pair though. These are researched picks, built from manufacturer spec pages, an independent electrician-tools comparison and an owner video review, plus current Amazon listings. Prices and Amazon ratings were refreshed on Dec 18, 2026 and can change.
+
+Price refresh (Dec 29, 2026): we rechecked all four Amazon listings, and each still opens the intended stripper and was in stock. The Klein 11055 was $20.99, the Klein 11063W $30.97, the IRWIN Vise-Grip 2078300 $21.99 and the Knipex automatic stripper $52.10.
 
 ## Safety first
 
