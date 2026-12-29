@@ -8,6 +8,7 @@ Amazon tag: every Amazon link is built from AMAZON_TAG. Change it here and rebui
 """
 import re, os, json, html, datetime, shutil, sys
 import markdown
+from seo_data import SEO, RELATED, START_HERE_GUIDES, ITEMLIST_OVERRIDES
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE_URL = "https://gearbench06.github.io"   # GitHub user site (repo GearBench06.github.io)
@@ -20,6 +21,7 @@ DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
 OTHER_AFFILIATES = "This site also earns commissions from other affiliate programs, such as Polymaker, Awin and Impact partners."
 CONTACT_PLACEHOLDER = '<a href="mailto:gearbench06@gmail.com">gearbench06@gmail.com</a>'
 TODAY = "2026-12-25"
+BUILD_DATE = "2026-12-29"   # date of the last site-wide change (used for sitemap lastmod of hub and static pages)
 
 CATEGORIES = [
     ("3d-printing", "3D printing gear & filament", "Filament, dryers and add-ons for Bambu-style printers. Will runs a Bambu Lab X2D."),
@@ -28,6 +30,12 @@ CATEGORIES = [
     ("work-boots-gear", "Work boots & gear", "Boots, socks and gear for people who work outside on their feet."),
 ]
 CAT = {c[0]: c for c in CATEGORIES}
+CAT_INTROS = {
+    "3d-printing": "Filament, dryers, storage and add-ons for Bambu-style printers. I print on a Bambu Lab X2D with an AMS 2 Pro, so that setup gets a hands-on review, and the rest are buying guides built from maker specs, current prices and buyer feedback: PLA and PETG, ABS and ASA, filament dryers, filament storage, nozzles, hotends, build plates and printer accessories.",
+    "tools": "Cordless tools, hand tools and job-site power, researched from specs, independent tests and buyer feedback. You'll find my hands-on review of the Viking jump starter I own, plus guides to heavy-duty jump starters, DeWalt vs Milwaukee impact drivers, DeWalt work lights and wire strippers.",
+    "boat-lake": "Care and gear for older fiberglass ski boats and a day at the lake. This section has my hands-on review of the Honda EU3000iS inverter generator I own, plus guides to generator alternatives and accessories, boat winterizing supplies, restoring oxidized gelcoat, and ski ropes and dock lines.",
+    "work-boots-gear": "Boots, socks and gear for people who work outside on their feet. Start with my hands-on review of the 5.11 ATAC boots I wear, then see guides to asphalt and paving boots, work socks, insulated work gloves, heated jackets, and headlamps for night-shift road work.",
+}
 
 HOME_IMG = ("hero-home", "Illustration of a tidy garage workbench with a 3D printer, filament spools, cordless tools and work boots, with a lake and a vintage ski boat in the window")
 IMAGES = {
@@ -129,6 +137,9 @@ def page(depth, title, desc, body, canonical_path, og_type="website", extra_head
 <meta property="og:site_name" content="{SITE_NAME}">
 {f'<meta property="og:image" content="{og_image}">' if og_image else ''}
 <meta name="twitter:card" content="{'summary_large_image' if og_image else 'summary'}">
+<meta name="twitter:title" content="{html.escape(title)}">
+<meta name="twitter:description" content="{html.escape(desc)}">
+{f'<meta name="twitter:image" content="{og_image}">' if og_image else ''}
 <meta name="theme-color" content="#1f2a33">
 <link rel="icon" href="{r}assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{r}assets/style.css">
@@ -212,8 +223,15 @@ def photo_slot(p, depth):
     figs = []
     for item in raw.split(";"):
         fn, _, alt = item.strip().partition("|")
+        try:
+            from PIL import Image
+            with Image.open(os.path.join(ROOT, "assets/img/photos", fn.strip())) as im:
+                w, h = im.size
+        except Exception:
+            w, h = None, None
+        dims = f' width="{w}" height="{h}"' if w else ""
         figs.append(
-            f'<figure><img src="{r}assets/img/photos/{fn.strip()}" alt="{html.escape(alt.strip() or "Photo from my own gear", quote=True)}" decoding="async">'
+            f'<figure><img src="{r}assets/img/photos/{fn.strip()}"{dims} alt="{html.escape(alt.strip() or "Photo from my own gear", quote=True)}" loading="lazy" decoding="async">'
             f'<figcaption>Photo: {AUTHOR}</figcaption></figure>'
         )
     return '<section class="own-photos"><h2>My photos</h2><div class="photo-grid">' + "".join(figs) + '</div></section>'
@@ -222,6 +240,63 @@ def write(path, content):
     full = os.path.join(ROOT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
     open(full, "w", encoding="utf8").write(content)
+
+def ld_json(obj):
+    return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + '</script>'
+
+def seo_title(p):
+    return SEO.get(p["slug"], (p["title"], None))[0]
+
+def seo_desc(p):
+    return SEO.get(p["slug"], (None, p["description"]))[1]
+
+def md_tables(md_text):
+    tables, cur = [], []
+    for line in md_text.split("\n"):
+        if line.startswith("|"):
+            cur.append(line)
+        elif cur:
+            tables.append(cur); cur = []
+    if cur:
+        tables.append(cur)
+    return tables
+
+def itemlist_names(p):
+    """Product names, in the order the post lists them, for roundup ItemList schema.
+    Uses the post's comparison table(s) of Amazon-linked products; falls back to product headings."""
+    if p["slug"] in ITEMLIST_OVERRIDES:
+        return list(ITEMLIST_OVERRIDES[p["slug"]])
+    if is_hands_on(p):
+        return []
+    names, seen = [], set()
+    for t in md_tables(p["body_md"]):
+        rows = []
+        for line in t[2:]:
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            links = re.findall(r"\[([^\]]+)\]\(amz:([A-Z0-9]{10})\)", line)
+            if not links or "Reference:" in line:
+                continue
+            first = cells[0]
+            m = re.match(r"\[([^\]]+)\]\(amz:", first)
+            rows.append([(m.group(1) if m else links[0][0], a) for _, a in links] if not m else [(m.group(1), links[0][1])] + [(n, a) for n, a in links[1:]])
+        if len(rows) >= 2:
+            for row in rows:
+                for n, a in row:
+                    if a not in seen:
+                        seen.add(a); names.append(n.strip())
+    if names:
+        return names
+    # fallback: product headings that carry one Amazon link
+    lines = p["body_md"].split("\n")
+    heads = [(i, l) for i, l in enumerate(lines) if re.match(r"#{2,3} ", l)]
+    for k, (i, l) in enumerate(heads):
+        end = heads[k + 1][0] if k + 1 < len(heads) else len(lines)
+        chunk = "\n".join(lines[i:end])
+        if len(set(re.findall(r"\(amz:([A-Z0-9]{10})\)", chunk))) >= 1 and not l.startswith("## Quick") :
+            txt = re.sub(r"^#+ ", "", l)
+            txt = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", txt)
+            names.append(txt.strip())
+    return names
 
 def main():
     posts = [parse_post(os.path.join(ROOT, "src/posts", f)) for f in sorted(os.listdir(os.path.join(ROOT, "src/posts"))) if f.endswith(".md")]
@@ -235,12 +310,16 @@ def main():
         body_html = decorate(render_body(p["body_md"], asins))
         link_report[p["slug"]] = asins
         cat = CAT[p["category"]]
-        related = [q for q in posts if q["category"] == p["category"] and q["slug"] != p["slug"]][:3]
-        if len(related) < 3:
-            related += [q for q in posts if q["category"] != p["category"] and q["slug"] != p["slug"]][: 3 - len(related)]
+        by_slug = {q["slug"]: q for q in posts}
+        if p["slug"] in RELATED:
+            related = [by_slug[x] for x in RELATED[p["slug"]] if x in by_slug and x != p["slug"]]
+        else:
+            related = [q for q in posts if q["category"] == p["category"] and q["slug"] != p["slug"]][:3]
+            if len(related) < 3:
+                related += [q for q in posts if q["category"] != p["category"] and q["slug"] != p["slug"]][: 3 - len(related)]
         hands = is_hands_on(p)
-        rel_heading = "More from Gear Bench" if hands else "More research"
-        rel_html = f"<h2>{rel_heading}</h2>" + card_list(related, 2)
+        rel_html = '<nav class="related-guides" aria-label="Related guides"><h2>Related guides</h2><ul>' + "".join(
+            f'<li><a href="../{q["slug"]}/">{html.escape(q["title"])}</a></li>' for q in related) + "</ul></nav>"
         words = len(re.sub(r"<[^>]+>", " ", body_html).split())
         kind = "Hands-on review" if hands else "Research guide"
         if hands:
@@ -264,18 +343,50 @@ def main():
 </aside>
 {rel_html}
 </article>"""
-        desc = p["description"]
-        ld = {
-            "@context": "https://schema.org", "@type": "Article", "headline": p["title"],
-            "author": {"@type": "Person", "name": AUTHOR}, "dateModified": p.get("updated", TODAY),
-            "datePublished": p.get("date", TODAY), "description": desc,
-        }
-        extra = f'<script type="application/ld+json">{json.dumps(ld)}</script>'
-        write(f"posts/{p['slug']}/index.html", page(2, f"{p['title']} | {SITE_NAME}", desc, body, f"posts/{p['slug']}/", "article", extra, og_image=f"{SITE_URL}/assets/img/{IMAGES[p['slug']][0]}.webp"))
-        urls.append((f"posts/{p['slug']}/", p.get("updated", TODAY)))
+        desc = seo_desc(p)
+        post_url = f"{SITE_URL}/posts/{p['slug']}/"
+        img_url = f"{SITE_URL}/assets/img/{IMAGES[p['slug']][0]}.webp"
+        graph = [
+            {
+                "@type": "BlogPosting",
+                "@id": post_url + "#article",
+                "headline": p["title"],
+                "description": desc,
+                "url": post_url,
+                "mainEntityOfPage": {"@type": "WebPage", "@id": post_url},
+                "image": img_url,
+                "datePublished": p.get("date", TODAY),
+                "dateModified": p.get("updated", TODAY),
+                "author": {"@type": "Person", "name": AUTHOR},
+                "publisher": {"@type": "Organization", "@id": SITE_URL + "/#organization", "name": SITE_NAME, "url": SITE_URL + "/"},
+                "articleSection": cat[1],
+                "inLanguage": "en-US",
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + "/"},
+                    {"@type": "ListItem", "position": 2, "name": cat[1], "item": f"{SITE_URL}/category/{cat[0]}/"},
+                    {"@type": "ListItem", "position": 3, "name": p["title"], "item": post_url},
+                ],
+            },
+        ]
+        items = itemlist_names(p)
+        if len(items) >= 2:
+            graph.append({
+                "@type": "ItemList",
+                "name": p["title"],
+                "itemListOrder": "https://schema.org/ItemListOrderAscending",
+                "numberOfItems": len(items),
+                "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n} for i, n in enumerate(items)],
+            })
+        extra = ld_json({"@context": "https://schema.org", "@graph": graph})
+        write(f"posts/{p['slug']}/index.html", page(2, seo_title(p), desc, body, f"posts/{p['slug']}/", "article", extra, og_image=img_url))
+        urls.append((f"posts/{p['slug']}/", max(p.get("updated", TODAY), BUILD_DATE)))
         p["words"] = words
 
     # home: hands-on reviews first, then researched posts by category
+    by_slug = {q["slug"]: q for q in posts}
     sections = []
     owned = [p for p in posts if is_hands_on(p)]
     if owned:
@@ -288,10 +399,17 @@ def main():
     for slug, name, blurb in CATEGORIES:
         cp = [p for p in posts if p["category"] == slug]
         n_img, n_alt = IMAGES[cp[0]["slug"]]
-        tiles.append(f'<a class="tile" href="category/{slug}/"><img src="assets/img/{n_img}-sm.webp" srcset="assets/img/{n_img}-sm.webp 512w, assets/img/{n_img}.webp 1280w" sizes="(max-width:700px) 46vw, 260px" width="512" height="288" alt="" loading="lazy" decoding="async"><span class="tile-label">{html.escape(name)}<small>{len(cp)} guide{"s" if len(cp)!=1 else ""}</small></span></a>')
+        tiles.append(f'<a class="tile" href="category/{slug}/"><img src="assets/img/{n_img}-sm.webp" srcset="assets/img/{n_img}-sm.webp 512w, assets/img/{n_img}.webp 1280w" sizes="(max-width:700px) 46vw, 260px" width="512" height="288" alt="{html.escape(n_alt, quote=True)}" loading="lazy" decoding="async"><span class="tile-label">{html.escape(name)}<small>{len(cp)} guide{"s" if len(cp)!=1 else ""}</small></span></a>')
     for slug, name, blurb in CATEGORIES:
         cp = [p for p in posts if p["category"] == slug]
         sections.append(f'<section class="cat"><h2><a href="category/{slug}/">{html.escape(name)}</a></h2><p class="blurb">{html.escape(blurb)}</p>{card_list(cp, 0)}</section>')
+    start_items = owned + [by_slug[x] for x in START_HERE_GUIDES if x in by_slug and not is_hands_on(by_slug[x])]
+    start_html = ('<section class="cat start-here"><h2>Start here / Best of Gear Bench</h2>'
+                  '<p class="blurb">New here? Start with the gear I own and review myself, then the buying guides readers look for most.</p><ol class="start-list">'
+                  + "".join(f'<li><a href="posts/{q["slug"]}/">{html.escape(q["title"])}</a>'
+                            + (' <span class="hands-on-badge">Hands-on: I own this</span>' if is_hands_on(q) else ' <span class="chip">Buying guide</span>')
+                            + '</li>' for q in start_items)
+                  + '</ol></section>')
     hn, ha = HOME_IMG
     home = f"""<section class="hero-banner">
 <img class="hero-img" src="assets/img/{hn}.webp" srcset="assets/img/{hn}-sm.webp 512w, assets/img/{hn}.webp 1280w" sizes="100vw" width="1280" height="720" alt="{html.escape(ha, quote=True)}" fetchpriority="high">
@@ -303,17 +421,36 @@ def main():
 </div>
 </section>
 <nav class="tiles" aria-label="Categories">{''.join(tiles)}</nav>
+{start_html}
 <p class="img-note">Pictures on the researched guides are illustrations, not photos of the products. Photos credited to Will 3D Prints It are my own, from gear I own.</p>
 {''.join(sections)}"""
-    write("index.html", page(0, f"{SITE_NAME} | {TAGLINE}", "Buying guides and comparisons for 3D printing gear, tools, boat and lake gear, and work boots, by Will 3D Prints It.", home, "", og_image=f"{SITE_URL}/assets/img/{hn}.webp", main_cls="wrap wide"))
-    urls.append(("", TODAY))
+    home_ld = ld_json({"@context": "https://schema.org", "@graph": [
+        {"@type": "WebSite", "@id": SITE_URL + "/#website", "name": SITE_NAME, "url": SITE_URL + "/", "description": TAGLINE,
+         "inLanguage": "en-US", "publisher": {"@id": SITE_URL + "/#organization"}},
+        {"@type": "Organization", "@id": SITE_URL + "/#organization", "name": SITE_NAME, "url": SITE_URL + "/",
+         "logo": SITE_URL + "/assets/favicon.svg", "founder": {"@type": "Person", "name": AUTHOR}},
+    ]})
+    write("index.html", page(0, f"{SITE_NAME} | {TAGLINE}", "Buying guides and comparisons for 3D printing gear, tools, boat and lake gear, and work boots, by Will 3D Prints It.", home, "", "website", home_ld, og_image=f"{SITE_URL}/assets/img/{hn}.webp", main_cls="wrap wide"))
+    urls.append(("", max([BUILD_DATE] + [q.get("updated", TODAY) for q in posts])))
 
     # category pages
     for slug, name, blurb in CATEGORIES:
         cp = [p for p in posts if p["category"] == slug]
-        body = f'<div class="cat-page"><p class="crumbs"><a href="../../">Home</a> &rsaquo; {html.escape(name)}</p><h1>{html.escape(name)}</h1><p class="lead">{html.escape(blurb)}</p><p class="disclosure-top"><strong>{DISCLOSURE}</strong> {OTHER_AFFILIATES}</p>{card_list(cp, 2)}</div>'
-        write(f"category/{slug}/index.html", page(2, f"{name} | {SITE_NAME}", blurb, body, f"category/{slug}/", main_cls="wrap wide"))
-        urls.append((f"category/{slug}/", TODAY))
+        intro = CAT_INTROS.get(slug, blurb)
+        n_hands = sum(1 for q in cp if is_hands_on(q))
+        count_line = f"{len(cp)} post{'s' if len(cp) != 1 else ''} in this section" + (f", including {n_hands} hands-on review{'s' if n_hands != 1 else ''} of gear I own." if n_hands else ".")
+        body = f'<div class="cat-page"><p class="crumbs"><a href="../../">Home</a> &rsaquo; {html.escape(name)}</p><h1>{html.escape(name)}</h1><p class="lead">{html.escape(intro)}</p><p>{count_line}</p><p class="disclosure-top"><strong>{DISCLOSURE}</strong> {OTHER_AFFILIATES}</p>{card_list(cp, 2)}</div>'
+        cat_url = f"{SITE_URL}/category/{slug}/"
+        cat_ld = ld_json({"@context": "https://schema.org", "@graph": [
+            {"@type": "CollectionPage", "name": name, "description": intro, "url": cat_url,
+             "mainEntity": {"@type": "ItemList", "numberOfItems": len(cp), "itemListElement": [
+                 {"@type": "ListItem", "position": i + 1, "name": q["title"], "url": f"{SITE_URL}/posts/{q['slug']}/"} for i, q in enumerate(cp)]}},
+            {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE_URL + "/"},
+                {"@type": "ListItem", "position": 2, "name": name, "item": cat_url}]},
+        ]})
+        write(f"category/{slug}/index.html", page(2, f"{name} | {SITE_NAME}", blurb, body, f"category/{slug}/", "website", cat_ld, og_image=f"{SITE_URL}/assets/img/{IMAGES[cp[0]['slug']][0]}.webp", main_cls="wrap wide"))
+        urls.append((f"category/{slug}/", max([BUILD_DATE] + [q.get("updated", TODAY) for q in cp])))
 
     # static pages from src/pages/*.html  (fragments; first line "title: ..." then "desc: ...")
     for f in sorted(os.listdir(os.path.join(ROOT, "src/pages"))):
@@ -325,7 +462,7 @@ def main():
         title, desc, body = m.group(1), m.group(2), m.group(3)
         body = body.replace("{{DISCLOSURE}}", DISCLOSURE).replace("{{OTHER_AFFILIATES}}", OTHER_AFFILIATES).replace("{{CONTACT}}", CONTACT_PLACEHOLDER).replace("{{SITE}}", SITE_NAME).replace("{{AUTHOR}}", AUTHOR)
         write(f"{slug}/index.html", page(1, f"{title} | {SITE_NAME}", desc, body, f"{slug}/"))
-        urls.append((f"{slug}/", TODAY))
+        urls.append((f"{slug}/", BUILD_DATE))
 
     # 404
     write("404.html", page(0, f"Page not found | {SITE_NAME}", "Page not found.", '<h1>Page not found</h1><p>That page moved or never existed. <a href="./">Back to the home page</a>.</p>', "404.html"))

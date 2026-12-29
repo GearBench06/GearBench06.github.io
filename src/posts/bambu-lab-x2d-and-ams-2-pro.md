@@ -17,7 +17,7 @@ This is my Bambu Lab X2D 3D printer and the AMS 2 Pro that sits on top of it. I 
 
 ## Filament to pair with it
 
-I've had great luck with all kinds of different filament types on this machine, including Bambu's own, which I use. If you're shopping for filament to go with an X2D, this site has a first-order discount at Polymaker: 15% off with code WILL3DPRINTSIT at [Polymaker's shop](poly).
+I've had great luck with all kinds of different filament types on this machine, including Bambu's own, which I use. If you're shopping for [filament](../best-pla-petg-filament-functional-parts/) to go with an X2D, this site has a first-order discount at Polymaker: 15% off with code WILL3DPRINTSIT at [Polymaker's shop](poly).
 
 ## Specs (from the manufacturer)
 
@@ -29,7 +29,7 @@ This section is research, not something I measured. It comes from [Bambu Lab's X
 - Build volume: 256 x 256 x 260 mm with the main nozzle, 235.5 x 256 x 256 mm when the auxiliary or both nozzles print
 - Nozzle up to 300 °C, bed up to 120 °C, active chamber heating up to 65 °C
 - Top toolhead speed of 1000 mm/s
-- Hardened steel nozzles, 0.4 mm included
+- Hardened steel [nozzles](../bambu-lab-x2d-nozzle-hotend-build-plate-guide/), 0.4 mm included
 - Three-stage air filter (G3 pre-filter, H12 HEPA, activated carbon)
 - Built-in live view camera and toolhead camera, 5-inch touchscreen, Wi-Fi (no Ethernet)
 - Size 392 x 406 x 478 mm, net weight 16.25 kg
@@ -38,7 +38,7 @@ This section is research, not something I measured. It comes from [Bambu Lab's X
 
 **AMS 2 Pro**
 
-- Four filament slots with sealed storage
+- Four filament slots with [sealed storage](../best-filament-storage-boxes-vacuum-bags/)
 - Active drying up to 65 °C, with spools that rotate while drying
 - RFID sync for Bambu filament
 - Brushless servo feed motor (Bambu says 60% faster feeding)
@@ -56,7 +56,7 @@ Bambu's prices move with sales, so check before you buy. Plain link to [the X2D 
 
 ## Who it's for
 
-Going by the specs, not by my testing: it's for someone who wants an enclosed printer that handles engineering filaments like ABS, ASA and nylon, and who wants multicolor or multi-material prints through an AMS. The 65 °C chamber and 300 °C nozzle are what make the engineering filaments possible, according to Bambu. If you only print PLA in one color, you're paying for features you won't use.
+Going by the specs, not by my testing: it's for someone who wants an enclosed printer that handles [engineering filaments like ABS, ASA and nylon](../best-abs-asa-engineering-filament-bambu-x2d/), and who wants multicolor or multi-material prints through an AMS. The 65 °C chamber and 300 °C nozzle are what make the engineering filaments possible, according to Bambu. If you only print PLA in one color, you're paying for features you won't use.
 
 If you want an alternative to Bambu for engineering filaments, QIDI makes enclosed printers with heated chambers too. Per QIDI's own listings, the Plus4 has a 305 x 305 x 280 mm build volume and second-generation active chamber heating up to 65 °C, and the Q2 has a 270 x 270 x 256 mm build volume, a nozzle rated up to 370 °C and the same 65 °C chamber heating. QIDI's US store listed the Plus4 at $649 and the Q2 at $449 in Dec 2026. See <a href="https://www.awin1.com/cread.php?awinmid=33397&amp;awinaffid=3178543&amp;ued=https%3A%2F%2Fus.qidi3d.com%2F" rel="sponsored noopener" target="_blank">QIDI's US store</a>. That's from QIDI's published specs and prices, not hands-on testing.
 

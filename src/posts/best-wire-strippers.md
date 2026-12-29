@@ -74,3 +74,5 @@ SparkShift's advice is simple: replace them when the stripping holes start nicki
 ## Bottom line
 
 If you only buy one, make it the [Klein 11055](amz:B00080DPNQ). It's cheap, light and does 90% of residential wiring. If you strip all day and want it faster, upgrade to the [Klein 11063W](amz:B00BC39YFQ). If you want to try the automatic style without spending much, the [IRWIN](amz:B000OQ21CA) is the low-risk way in.
+
+More tool guides: [DeWalt vs Milwaukee impact driver](../dewalt-vs-milwaukee-impact-driver/) and [DeWalt 20V MAX work lights](../dewalt-20v-max-work-lights/).

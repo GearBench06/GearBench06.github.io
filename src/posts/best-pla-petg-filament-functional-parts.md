@@ -7,7 +7,7 @@ updated: 2026-12-27
 ---
 Most of what you print for the house and the shop isn't a figurine. It's a bracket, a clip, a drawer organizer, a tool holder or a mount that has to live in a hot garage or a truck. For parts like that, the filament matters more than the printer does.
 
-This guide covers what to pick, what the published numbers say, and what buyers keep complaining about. I run a Bambu Lab X2D and I own Bambu PLA and PETG filament, so Bambu-printer notes are in here, but none of this is specific to one machine. These are researched picks from spec sheets, independent write-ups and listings. When I own something, I say so. Prices are at time of writing (Dec 2026) and can change.
+This guide covers what to pick, what the published numbers say, and what buyers keep complaining about. I run a [Bambu Lab X2D](../bambu-lab-x2d-and-ams-2-pro/) and I own Bambu PLA and PETG filament, so Bambu-printer notes are in here, but none of this is specific to one machine. These are researched picks from spec sheets, independent write-ups and listings. When I own something, I say so. Prices are at time of writing (Dec 2026) and can change.
 
 ## The short answer
 
@@ -111,4 +111,4 @@ If you're still choosing a printer for ASA and other engineering filaments and w
 
 ## Bottom line
 
-If you just want parts that work: **Polymaker PETG or Bambu PETG for anything that gets warm or knocked around, and Bambu PLA Basic or eSUN PLA for indoor stuff.** Buy a dryer before you buy a fifth brand of filament. And keep your PLA out of the truck.
+If you just want parts that work: **Polymaker PETG or Bambu PETG for anything that gets warm or knocked around, and Bambu PLA Basic or eSUN PLA for indoor stuff.** Buy a dryer before you buy a fifth brand of filament. For keeping spools dry between prints, see [filament storage](../best-filament-storage-boxes-vacuum-bags/). And keep your PLA out of the truck.

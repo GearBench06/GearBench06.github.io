@@ -15,6 +15,8 @@ I like the side zip. They're comfortable and pretty durable, and they fit pretty
 
 If you're trying to match a pair, I'd start with your usual size.
 
+Shopping for the rest of the kit? See our guides to [work socks for long shifts](../best-work-socks-for-long-shifts/), [work boots for asphalt and paving](../best-work-boots-asphalt-paving/) and [insulated work gloves](../best-insulated-work-gloves-cold-weather/).
+
 ## Specs
 
 This section is research, not something I measured myself. It comes from [5.11's product page](https://www.511tactical.com/atac-2-0-8-desert-boot.html) for the A.T.A.C. 2.0 8" Side Zip Desert Boot (style 12393) and from the Amazon listing linked here.

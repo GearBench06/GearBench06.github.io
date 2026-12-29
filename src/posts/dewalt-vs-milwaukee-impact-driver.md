@@ -79,3 +79,5 @@ We don't copy individual reviews, but the star ratings on the listings are worth
 ## Bottom line
 
 Milwaukee wins the numbers. DeWalt wins the "I already have the batteries" argument for most people. Don't buy a second battery system for a small price difference in the driver.
+
+Same battery question, different gear: [DeWalt vs Milwaukee heated jackets](../dewalt-vs-milwaukee-heated-jackets/). Also see [DeWalt 20V MAX work lights](../dewalt-20v-max-work-lights/) and [best wire strippers](../best-wire-strippers/).

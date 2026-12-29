@@ -5,7 +5,7 @@ description: Got a 3D printer over the holidays, or a pile of new spools? Here's
 date: 2026-12-28
 updated: 2026-12-28
 ---
-A new printer usually comes with a few spools, and holiday filament deals tend to add more. Filament left out in the open picks up moisture from the air, and wet filament is a common cause of stringing, popping and rough surfaces. A dryer fixes filament that's already wet. Storage is about keeping dry filament dry. I print on a Bambu Lab X2D with an AMS 2 Pro, and I've had great luck with all kinds of different filament types on that machine, including Bambu's own, which I use.
+A new printer usually comes with a few spools, and holiday filament deals tend to add more. Filament left out in the open picks up moisture from the air, and wet filament is a common cause of stringing, popping and rough surfaces. A dryer fixes filament that's already wet. Storage is about keeping dry filament dry. I print on a [Bambu Lab X2D with an AMS 2 Pro](../bambu-lab-x2d-and-ams-2-pro/), and I've had great luck with all kinds of different filament types on that machine, including Bambu's own, which I use.
 
 **Read this first:** these are researched picks. Details come from the Amazon listings and from a 2026 filament storage roundup. I haven't tested these boxes or bags myself. Prices, stock and ratings are what we saw on Amazon on **Dec 28, 2026** and can change.
 

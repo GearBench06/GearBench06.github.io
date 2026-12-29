@@ -77,4 +77,4 @@ One thing worth stating plainly: durability is the number buyers care about, and
 - **You also have waterline stains:** add the TotalBoat remover first, and test it.
 - **You want the cheapest protection step:** the Meguiar's spray is cheap for 32 oz.
 
-See also: [our other boat and lake gear guides](../../category/boat-lake/).
+See also: [our other boat and lake gear guides](../../category/boat-lake/), including [boat winterizing supplies](../boat-winterizing-supplies-inboard-ski-boat/) and [ski rope and dock lines](../ski-rope-and-dock-lines-small-boat/).

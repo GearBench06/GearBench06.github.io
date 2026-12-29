@@ -141,3 +141,12 @@ a.btn:focus-visible{outline:3px solid #f0c9b0;outline-offset:2px}
 @media (max-width:520px){.post h1{font-size:1.7rem}.pick{padding:2px 14px 12px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 .pick h2{border-top:none;margin-top:.8em;font-size:1.25rem}
+
+/* Related guides + Start here (search traffic pass, Dec 29, 2026) */
+.related-guides{margin:2rem 0 1rem;padding:1rem 1.25rem;border:1px solid #e3d9cf;border-radius:10px;background:#fbf7f3}
+.related-guides h2{margin-top:0;font-size:1.2rem}
+.related-guides ul{margin:0;padding-left:1.2rem}
+.related-guides li{margin:.35rem 0}
+.start-list{margin:.5rem 0 0;padding-left:1.4rem;columns:2;column-gap:2rem}
+.start-list li{margin:.4rem 0;break-inside:avoid}
+@media (max-width:700px){.start-list{columns:1}}

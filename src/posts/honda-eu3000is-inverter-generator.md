@@ -15,6 +15,8 @@ The Honda generator is reliable and can be used for a ton of different things. I
 
 That's my take. I'm not going to put numbers on it that I don't have.
 
+For add-ons, see [Honda EU3000iS accessories worth buying](../honda-eu3000is-accessories/). For other options, see [3000W inverter generators vs the Honda EU3000iS](../best-3000w-inverter-generators-vs-honda-eu3000is/).
+
 ## Specs (from the manufacturer)
 
 This section is research, not something I measured. It comes from [Honda Power Equipment's EU3000iS page](https://powerequipment.honda.com/generators/models/eu3000is) (model EU3000IS1AN).

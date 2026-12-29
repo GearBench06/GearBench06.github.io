@@ -49,7 +49,7 @@ The [Honda EU3000 tune-up kit](amz:B00PHVP282) bundles a quart of Honda 10W-30, 
 
 Honda's storage table says that if the generator will sit for 1 to 2 months, you should fill it with fresh gas and add a gasoline stabilizer. For 2 months or longer, add stabilizer and also drain the carburetor float bowl and the sediment cup. The manual also says the warranty doesn't cover fuel system damage from skipped storage prep.
 
-[STA-BIL 360 Marine](amz:B001CAW2DK) is one stabilizer option, and it's a good fit if the generator rides on a boat like mine has. It has more than 8,000 ratings and a 4.8 average. Buyers mostly say it keeps fuel fresh over winter and equipment starts in the spring. Several say they use it in boats and small engines that run on ethanol gas.
+[STA-BIL 360 Marine](amz:B001CAW2DK) is one stabilizer option, and it's a good fit if the generator rides on a boat like mine has. It has more than 8,000 ratings and a 4.8 average. Buyers mostly say it keeps fuel fresh over winter and equipment starts in the spring. For the rest of a boat's off-season list, see [boat winterizing supplies for an inboard ski boat](../boat-winterizing-supplies-inboard-ski-boat/). Several say they use it in boats and small engines that run on ethanol gas.
 
 ## An RV adapter (the 30A outlet is a twist-lock)
 

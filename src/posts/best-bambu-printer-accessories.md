@@ -7,7 +7,7 @@ updated: 2026-12-15
 ---
 A new Bambu printer comes with enough to start printing. What it doesn't come with is everything you reach for in the first month. This guide covers the add-ons that come up again and again, what each one is for, and what you can skip.
 
-I run a Bambu Lab X2D, so the X2D notes are in here, but almost everything applies to any Bambu printer (and most other FDM printers). These are researched picks, built from Bambu's own wiki and packing lists, a roundup of the tools owners keep next to their printers, forum threads and Amazon listings. Prices were last checked on Dec 15, 2026 and can change.
+I run a [Bambu Lab X2D](../bambu-lab-x2d-and-ams-2-pro/), so the X2D notes are in here, but almost everything applies to any Bambu printer (and most other FDM printers). These are researched picks, built from Bambu's own wiki and packing lists, a roundup of the tools owners keep next to their printers, forum threads and Amazon listings. Prices were last checked on Dec 15, 2026 and can change.
 
 ## What's in the box
 
@@ -67,7 +67,7 @@ These are from Bambu's own store and spec pages, not Amazon.
 
 - **High-flow hotend.** The X2D's rated hotend flow is 40 mm³/s, or 65 mm³/s with Bambu's optional high-flow hotend, per a 3DPrinterLab spec write-up of Bambu's sheet. Bambu's store listed the hotend for H2, P2S and X2D at about $45 in Dec 2026. That upgrade matters if you print big parts fast. If you don't, skip it.
 - **Know the two nozzles aren't equal.** Per the same write-up, Bambu says the X2D's auxiliary nozzle prints slightly lower quality than the main nozzle and that official Bambu filaments are recommended on it.
-- **Hardened steel nozzles are already in the box.** The same write-up says the X2D comes with hardened steel nozzles and gears, so carbon fiber filaments like [Elegoo PETG-CF](amz:B0F37YCK6K) don't need a nozzle swap. See our [PLA and PETG guide](../best-pla-petg-filament-functional-parts/).
+- **Hardened steel [nozzles](../bambu-lab-x2d-nozzle-hotend-build-plate-guide/) are already in the box.** The same write-up says the X2D comes with hardened steel nozzles and gears, so carbon fiber filaments like [Elegoo PETG-CF](amz:B0F37YCK6K) don't need a nozzle swap. See our [PLA and PETG guide](../best-pla-petg-filament-functional-parts/).
 
 ## What to skip (for now)
 

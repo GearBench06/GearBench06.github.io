@@ -15,6 +15,8 @@ I use it to jump everything from mowers and tractors to trucks and buses.
 
 That's my whole take for now. I'm not going to pad it with stuff I haven't said. If I have more to add, I'll update this page.
 
+Looking at other options? See [heavy-duty jump starters compared with the Viking 3400A](../best-heavy-duty-jump-starters/).
+
 ## Specs (from the manufacturer)
 
 This section is research, not something I measured. It comes from [Harbor Freight's page for the Viking 3400 Peak Amp Jump Starter](https://www.harborfreight.com/3400-peak-amp-portable-battery-jump-starter-and-power-pack-with-12v24v-starting-power-for-cars-trucks-and-heavy-duty-equipment-57084.html) (item 57084) and its owner's manual. The label on mine matches that model.
@@ -23,7 +25,7 @@ This section is research, not something I measured. It comes from [Harbor Freigh
 - Starting current in the spec table and manual: 1000A at 12V, 560A at 24V. The feature bullets on the same page say 820A (12V) and 420A (24V) cranking, so the page doesn't agree with itself. Treat the numbers as approximate.
 - Two 12V, 22Ah sealed lead-acid batteries
 - 2 AWG, 34-inch cables with heavy-duty clamps
-- 12V DC outlet (up to 180 watts), 2.4A USB port, 5-mode LED work light
+- 12V DC outlet (up to 180 watts), 2.4A USB port, 5-mode LED [work light](../dewalt-20v-max-work-lights/)
 - Digital display and LED status indicators, with reverse-hookup and short-circuit protection
 - Rated IPX3 for water resistance
 - Size: about 16 x 7.4 x 14.75 inches

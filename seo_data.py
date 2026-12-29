@@ -1,0 +1,159 @@
+# SEO overrides for Gear Bench (search titles and meta descriptions).
+# seo_title becomes the <title> and og:title. seo_description becomes the meta description.
+# The visible H1 and the URL slug never change. Edit here, then run python3 build.py.
+
+SEO = {
+    "511-atac-2-0-8-side-zip": (
+        "5.11 ATAC 2.0 8\" Side Zip Boots: Hands-On Review",
+        "Hands-on review of the 5.11 ATAC 2.0 8\" Side Zip boots I keep going back to: my size 11 take, 5.11's specs and the current Amazon price."),
+    "bambu-lab-x2d-and-ams-2-pro": (
+        "Bambu Lab X2D and AMS 2 Pro: Hands-On Review",
+        "Hands-on review of the Bambu Lab X2D and AMS 2 Pro I print on: my take, Bambu's specs for the heated chamber and multicolor printing, and prices."),
+    "bambu-lab-x2d-nozzle-hotend-build-plate-guide": (
+        "Bambu Lab X2D Nozzles, Hotends and Build Plates Guide",
+        "Which Bambu Lab X2D nozzle size, hotend and build plate to buy: 0.2 to 0.8 mm, standard vs high flow, textured vs smooth PEI, with prices."),
+    "best-3000w-inverter-generators-vs-honda-eu3000is": (
+        "Best 3000W Inverter Generators vs Honda EU3000iS",
+        "Best 3000W inverter generators compared with the Honda EU3000iS: WEN 56380i, Champion 4500W and 4000W, and Westinghouse iGen5000 on watts and price."),
+    "best-abs-asa-engineering-filament-bambu-x2d": (
+        "Best ABS and ASA Filament for Bambu Lab X2D",
+        "Best ABS, ASA, PETG-CF and PA6-CF filament for a heated-chamber printer like the Bambu Lab X2D: print temps, AMS 2 Pro rules, drying and prices."),
+    "best-bambu-printer-accessories": (
+        "Best Bambu Lab Printer Accessories Worth Buying",
+        "Best accessories for a Bambu Lab printer like the X2D: flush cutters, caliper, deburring tool, CA glue, hygrometers and heat-set inserts, and what to skip."),
+    "best-filament-dryers": (
+        "Best Filament Dryers for PLA and PETG Compared",
+        "Best filament dryers for PLA and PETG: SUNLU S2 and S4, Creality Space Pi, Polymaker PolyDryer and eSUN eBOX compared on heat, capacity and price."),
+    "best-filament-storage-boxes-vacuum-bags": (
+        "Best Filament Storage: Dry Boxes and Vacuum Bags",
+        "Best filament storage for 3D printers: sealed dry boxes you can print from, single-spool containers and vacuum bags compared on specs and Amazon prices."),
+    "best-headlamps-flashlights-night-shift-road-work": (
+        "Best Headlamps and Flashlights for Night Road Work",
+        "Best headlamps and flashlights for night-shift road work: Milwaukee, Klein, Streamlight, Black Diamond and Guardian Angel on lumens, runtime and IP rating."),
+    "best-heavy-duty-jump-starters": (
+        "Best Heavy-Duty Jump Starters vs Viking 3400A",
+        "Best heavy-duty jump starters on Amazon compared with the Viking 3400A: Clore Jump-N-Carry, NOCO Boost and DeWalt on 12V/24V support, weight and price."),
+    "best-insulated-work-gloves-cold-weather": (
+        "Best Insulated Work Gloves Under $40 for Winter",
+        "Best insulated work gloves for cold weather under $40: Mechanix ColdWork, Carhartt waterproof insulated and Wells Lamont, compared on warmth and grip."),
+    "best-pla-petg-filament-functional-parts": (
+        "Best PLA and PETG Filament for Functional Parts",
+        "Best PLA and PETG filament for functional parts: Bambu, eSUN, SUNLU, Polymaker and Elegoo compared, plus when to pick PLA vs PETG for brackets and clips."),
+    "best-wire-strippers": (
+        "Best Wire Strippers: Klein vs Knipex vs IRWIN",
+        "Best wire strippers for electricians and DIYers: Klein 11055 vs Klein Katapult 11063W vs IRWIN Vise-Grip vs Knipex on gauge range, type and weight."),
+    "best-work-boots-asphalt-paving": (
+        "Best Work Boots for Asphalt and Paving Crews",
+        "Best work boots for asphalt and paving crews: Timberland PRO Pit Boss, KEEN Cincinnati and Thorogood wedge boots compared on heat-resistant soles."),
+    "best-work-socks-for-long-shifts": (
+        "Best Work Socks for Long Shifts in Work Boots",
+        "Best work socks for long shifts in boots: merino vs synthetic vs cotton, and two Carhartt sock packs compared on fiber, height and Amazon buyer ratings."),
+    "boat-winterizing-supplies-inboard-ski-boat": (
+        "Boat Winterizing Supplies for an Inboard Ski Boat",
+        "Boat winterizing supplies for an inboard ski boat: fuel stabilizer, RV/marine antifreeze, fogging oil, oil extractor and battery maintainer, with prices."),
+    "dewalt-20v-max-work-lights": (
+        "DeWalt 20V MAX Work Lights: DCL044 vs DCL077B vs DCL045B",
+        "DeWalt 20V MAX work lights compared: the DCL044 clip light, the 2,000-lumen DCL077B and the DCL045B hood light, with specs and what Amazon buyers say."),
+    "dewalt-vs-milwaukee-heated-jackets": (
+        "DeWalt vs Milwaukee Heated Jackets Compared",
+        "DeWalt vs Milwaukee heated jackets: 20V MAX and M12 heated jackets and hoodies compared on heating zones, what's in the kit, battery platform and price."),
+    "dewalt-vs-milwaukee-impact-driver": (
+        "DeWalt vs Milwaukee Impact Driver: Which to Buy",
+        "DeWalt vs Milwaukee impact driver: DCF887B and DCF845B vs M18 FUEL 2953-20 on published specs, an independent test, warranty and price, and how to choose."),
+    "honda-eu3000is-accessories": (
+        "Honda EU3000iS Accessories Worth Buying",
+        "Honda EU3000iS accessories worth buying: the right cover, 10W-30 oil, tune-up kit, fuel stabilizer, L5-30 to RV adapter, wheel kit and parallel kit part."),
+    "honda-eu3000is-inverter-generator": (
+        "Honda EU3000iS Inverter Generator: Hands-On Review",
+        "Hands-on review of the Honda EU3000iS inverter generator I own: my take from boat trips to storm backup, plus Honda's specs and the Amazon price."),
+    "restore-oxidized-gelcoat-older-ski-boat": (
+        "How to Restore Oxidized Gelcoat on an Older Ski Boat",
+        "How to restore oxidized gelcoat on an older fiberglass ski boat: the order to work in, when not to wet sand, and stain remover, compound and sealant picks."),
+    "ski-rope-and-dock-lines-small-boat": (
+        "Ski Rope and Dock Lines for a Small Ski Boat",
+        "Ski rope and dock lines for a small ski boat: Airhead vs Proline 75 ft ski ropes and Better Boat vs AUTOWN 3/8\" dock lines, plus sizing rules to check."),
+    "viking-3400-peak-amp-jump-starter": (
+        "Viking 3400 Jump Starter 12V/24V: Hands-On Review",
+        "Hands-on review of the Viking 3400 peak amp 12V/24V jump starter I own and use on mowers to buses, plus Harbor Freight's specs and where it's sold."),
+}
+
+# Related guides shown at the end of each post (3-4 links), matched by topic.
+RELATED = {
+    "511-atac-2-0-8-side-zip": ["best-work-boots-asphalt-paving", "best-work-socks-for-long-shifts", "best-insulated-work-gloves-cold-weather", "dewalt-vs-milwaukee-heated-jackets"],
+    "bambu-lab-x2d-and-ams-2-pro": ["bambu-lab-x2d-nozzle-hotend-build-plate-guide", "best-filament-storage-boxes-vacuum-bags", "best-abs-asa-engineering-filament-bambu-x2d", "best-pla-petg-filament-functional-parts"],
+    "bambu-lab-x2d-nozzle-hotend-build-plate-guide": ["bambu-lab-x2d-and-ams-2-pro", "best-abs-asa-engineering-filament-bambu-x2d", "best-bambu-printer-accessories", "best-pla-petg-filament-functional-parts"],
+    "best-3000w-inverter-generators-vs-honda-eu3000is": ["honda-eu3000is-inverter-generator", "honda-eu3000is-accessories", "boat-winterizing-supplies-inboard-ski-boat", "best-heavy-duty-jump-starters"],
+    "best-abs-asa-engineering-filament-bambu-x2d": ["bambu-lab-x2d-and-ams-2-pro", "best-filament-dryers", "best-filament-storage-boxes-vacuum-bags", "bambu-lab-x2d-nozzle-hotend-build-plate-guide"],
+    "best-bambu-printer-accessories": ["bambu-lab-x2d-and-ams-2-pro", "bambu-lab-x2d-nozzle-hotend-build-plate-guide", "best-filament-dryers", "best-filament-storage-boxes-vacuum-bags"],
+    "best-filament-dryers": ["best-filament-storage-boxes-vacuum-bags", "best-pla-petg-filament-functional-parts", "best-abs-asa-engineering-filament-bambu-x2d", "best-bambu-printer-accessories"],
+    "best-filament-storage-boxes-vacuum-bags": ["best-filament-dryers", "bambu-lab-x2d-and-ams-2-pro", "best-abs-asa-engineering-filament-bambu-x2d", "best-bambu-printer-accessories"],
+    "best-headlamps-flashlights-night-shift-road-work": ["dewalt-20v-max-work-lights", "best-work-boots-asphalt-paving", "best-insulated-work-gloves-cold-weather", "dewalt-vs-milwaukee-heated-jackets"],
+    "best-heavy-duty-jump-starters": ["viking-3400-peak-amp-jump-starter", "best-3000w-inverter-generators-vs-honda-eu3000is", "dewalt-20v-max-work-lights", "best-wire-strippers"],
+    "best-insulated-work-gloves-cold-weather": ["dewalt-vs-milwaukee-heated-jackets", "best-work-socks-for-long-shifts", "511-atac-2-0-8-side-zip", "best-work-boots-asphalt-paving"],
+    "best-pla-petg-filament-functional-parts": ["best-filament-dryers", "best-filament-storage-boxes-vacuum-bags", "best-abs-asa-engineering-filament-bambu-x2d", "bambu-lab-x2d-nozzle-hotend-build-plate-guide"],
+    "best-wire-strippers": ["dewalt-vs-milwaukee-impact-driver", "dewalt-20v-max-work-lights", "best-heavy-duty-jump-starters", "viking-3400-peak-amp-jump-starter"],
+    "best-work-boots-asphalt-paving": ["best-work-socks-for-long-shifts", "511-atac-2-0-8-side-zip", "best-insulated-work-gloves-cold-weather", "best-headlamps-flashlights-night-shift-road-work"],
+    "best-work-socks-for-long-shifts": ["best-work-boots-asphalt-paving", "511-atac-2-0-8-side-zip", "best-insulated-work-gloves-cold-weather", "dewalt-vs-milwaukee-heated-jackets"],
+    "boat-winterizing-supplies-inboard-ski-boat": ["restore-oxidized-gelcoat-older-ski-boat", "ski-rope-and-dock-lines-small-boat", "honda-eu3000is-inverter-generator", "honda-eu3000is-accessories"],
+    "dewalt-20v-max-work-lights": ["best-headlamps-flashlights-night-shift-road-work", "dewalt-vs-milwaukee-impact-driver", "best-wire-strippers", "dewalt-vs-milwaukee-heated-jackets"],
+    "dewalt-vs-milwaukee-heated-jackets": ["best-insulated-work-gloves-cold-weather", "dewalt-20v-max-work-lights", "best-work-socks-for-long-shifts", "dewalt-vs-milwaukee-impact-driver"],
+    "dewalt-vs-milwaukee-impact-driver": ["dewalt-20v-max-work-lights", "best-wire-strippers", "dewalt-vs-milwaukee-heated-jackets", "viking-3400-peak-amp-jump-starter"],
+    "honda-eu3000is-accessories": ["honda-eu3000is-inverter-generator", "best-3000w-inverter-generators-vs-honda-eu3000is", "boat-winterizing-supplies-inboard-ski-boat", "best-heavy-duty-jump-starters"],
+    "honda-eu3000is-inverter-generator": ["honda-eu3000is-accessories", "best-3000w-inverter-generators-vs-honda-eu3000is", "boat-winterizing-supplies-inboard-ski-boat", "ski-rope-and-dock-lines-small-boat"],
+    "restore-oxidized-gelcoat-older-ski-boat": ["boat-winterizing-supplies-inboard-ski-boat", "ski-rope-and-dock-lines-small-boat", "honda-eu3000is-inverter-generator", "best-3000w-inverter-generators-vs-honda-eu3000is"],
+    "ski-rope-and-dock-lines-small-boat": ["restore-oxidized-gelcoat-older-ski-boat", "boat-winterizing-supplies-inboard-ski-boat", "honda-eu3000is-inverter-generator", "best-3000w-inverter-generators-vs-honda-eu3000is"],
+    "viking-3400-peak-amp-jump-starter": ["best-heavy-duty-jump-starters", "dewalt-20v-max-work-lights", "best-wire-strippers", "honda-eu3000is-inverter-generator"],
+}
+
+# Top buying guides for the homepage "Start here" section (hands-on reviews are listed first, automatically).
+START_HERE_GUIDES = [
+    "best-pla-petg-filament-functional-parts",
+    "best-filament-dryers",
+    "best-work-boots-asphalt-paving",
+    "dewalt-vs-milwaukee-impact-driver",
+    "best-heavy-duty-jump-starters",
+    "best-3000w-inverter-generators-vs-honda-eu3000is",
+]
+
+# Explicit ItemList entries for roundups whose products aren't in one comparison table.
+ITEMLIST_OVERRIDES = {
+    "boat-winterizing-supplies-inboard-ski-boat": [
+        "Sta-Bil 360 Marine, 32 oz",
+        "Star Tron Enzyme Fuel Treatment, 32 oz",
+        "Sea Foam SF-16, 16 oz, 3-pack",
+        "Splash RV & Marine antifreeze, 1 gallon",
+        "Splash RV/Marine, 2 x 1 gallon",
+        "RecPro RV antifreeze, 2 x 1 gallon",
+        "Prime Guard -50°F RV & Marine, 6 gallons",
+        "Quicksilver Storage Seal fogging oil, 12 oz",
+        "Powerbuilt 6.3 qt extractor",
+        "WORKPRO 6.5L pneumatic/manual extractor",
+        "Battery Tender Plus 1.25 amp",
+    ],
+    "bambu-lab-x2d-nozzle-hotend-build-plate-guide": [
+        "Bambu Lab 0.4 mm standard flow hotend",
+        "Bambu Lab 0.2 mm standard flow hotend",
+        "Sahvaim 4-pack hotend set",
+        "HysiPrui double-sided textured PEI plate",
+        "SAHVAIM smooth and textured PEI plate",
+        "Bambu Lab liquid glue",
+    ],
+    "boat-winterizing-supplies-inboard-ski-boat": [
+        "Sta-Bil 360 Marine, 32 oz",
+        "Star Tron Enzyme Fuel Treatment, 32 oz",
+        "Sea Foam SF-16, 16 oz, 3-pack",
+        "Splash RV & Marine antifreeze, 1 gallon",
+        "Splash RV/Marine, 2 x 1 gallon",
+        "RecPro RV antifreeze, 2 x 1 gallon",
+        "Prime Guard -50°F RV & Marine, 6 gallons",
+        "Quicksilver Storage Seal fogging oil, 12 oz",
+        "Powerbuilt 6.3 qt extractor",
+        "WORKPRO 6.5L pneumatic/manual extractor",
+        "Battery Tender Plus 1.25 amp",
+    ],
+    "dewalt-vs-milwaukee-impact-driver": [
+        "DeWalt DCF887B",
+        "DeWalt DCF845B",
+        "Milwaukee 2953-20",
+    ],
+}
