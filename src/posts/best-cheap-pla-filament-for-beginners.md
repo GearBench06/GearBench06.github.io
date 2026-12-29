@@ -42,6 +42,8 @@ Amazon's summary of the reviews says customers like the color and shine, while s
 
 [OVERTURE High Speed PLA](amz:B07PGY2JP1) was **$13.98** on Dec 29, 2026, in stock, with 4.4 stars from 7,805 ratings and "6K+ bought in past month." The listing claims ±0.02 mm tolerance, says every spool is dried for 24 hours before packaging and vacuum sealed, and says the spools have a larger inside diameter for smoother feeding. It lists a 1-year shelf life for unopened spools with proper storage.
 
+OVERTURE High Speed PLA is also sold direct from <a href="https://overture3d.com/products/overture-pla?aff=357" rel="sponsored noopener" target="_blank">Overture's own store</a>, where a 1 kg spool of black 1.75 mm filament was **$13.99** and available on Dec 29, 2026; prices vary by color.
+
 Amazon's summary of the reviews says customers find it works well and is good value, and some call it easy to print. Others report very low quality and failed prints, and bed adhesion feedback is mixed.
 
 ### SUNLU PLA: the biggest rating base

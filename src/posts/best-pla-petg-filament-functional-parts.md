@@ -78,6 +78,8 @@ Owner threads on the Bambu forum keep returning to one theme: PETG color matters
 
 Geeetech is another budget filament brand worth a look if you buy straight from the maker. On Dec 27, 2026, <a href="https://www.awin1.com/cread.php?awinmid=132216&amp;awinaffid=3195337" rel="sponsored noopener" target="_blank">Geeetech's US store</a> listed its 1 kg PLA at $9.79 to $10.79 and its 1 kg PETG at $9.49 to $10.49, depending on color, and Geeetech lists a diameter tolerance of ±0.02 mm for the PLA and ±0.03 mm for the PETG. That's from Geeetech's own listings, not hands-on testing.
 
+Another direct option is <a href="https://overture3d.com/products/overture-high-speed-petg?aff=357" rel="sponsored noopener" target="_blank">Overture High Speed PETG from Overture's own store</a>, which listed a 1 kg spool of black 1.75 mm filament at $14.99 on Dec 29, 2026. Overture says this PETG is suited to functional prototypes and mechanical parts; that's the maker's claim, not hands-on testing.
+
 ### Elegoo PETG-CF: when you need it stiffer
 
 [Elegoo PETG-CF](amz:B0F37YCK6K) is PETG with chopped carbon fiber. Carbon fiber filaments are stiffer and hold shape better under heat, but they lose some impact resistance and layer adhesion, and they are abrasive. Every maker says to run a hardened steel nozzle. The Bambu Lab X2D ships with hardened steel nozzles and gears (per third-party spec write-ups of Bambu's sheet), which is a nice fit. Carbon-fiber printing on a brass nozzle will wear it out fast. Listing: about $18 and 4.7 stars from about 4,567 ratings.
