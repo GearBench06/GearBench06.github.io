@@ -56,6 +56,8 @@ eSUN also sells PLA-Basic direct from <a href="https://www.awin1.com/cread.php?a
 
 [SUNLU PLA+](amz:B0FFGN7MNV) is usually the cheapest of the three. Listing prices ranged from roughly $11 to $19 depending on color and pack, and the Klein Blue listing showed 4.8 stars. Community write-ups describe SUNLU as hit or miss: mostly good, with the occasional batch that has diameter variation or has soaked up moisture because the packaging is a plain bag rather than vacuum sealed. The advice you see over and over is to buy SUNLU if you own a dryer.
 
+If you want a PLA you can heat treat after printing, <a href="https://proto-pasta.com/products/premium-htpla-v3-black?aff=328" rel="sponsored noopener" target="_blank">Proto-pasta Black Opaque HTPLA</a> is another option: Proto-pasta says its HTPLA v3 prints like standard PLA and gets higher temperature stability than standard PLA after an oven bake at 110 °C (±10 °C), though parts can deform and shrink. Proto-pasta's store listed a 1 kg spool of 1.75 mm filament at $49.99 on Dec 29, 2026; that's from the maker's listing, not hands-on testing.
+
 ## PETG picks
 
 PETG changed in 2026. Bambu discontinued PETG HF, and Bambu PETG Basic was reformulated. Polymaker is also moving from PolyLite PETG to a new PETG formula, per a FilamentPicks comparison from August 2026. If you've got an old PETG HF profile saved, don't just reuse it.

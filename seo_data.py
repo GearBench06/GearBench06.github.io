@@ -83,7 +83,7 @@ SEO = {
         "Ski rope and dock lines for a small ski boat: Airhead vs Proline 75 ft ski ropes and Better Boat vs AUTOWN 3/8\" dock lines, plus sizing rules to check."),
     "viking-3400-peak-amp-jump-starter": (
         "Viking 3400 Jump Starter 12V/24V: Hands-On Review",
-        "Hands-on review of the Viking 3400 peak amp 12V/24V jump starter I own and use on mowers to buses, plus Harbor Freight's specs and where it's sold."),
+        "Hands-on review of the Viking 3400 peak amp 12V/24V jump starter I own and use on mowers to buses, plus Harbor Freight specs and where it is sold."),
 }
 
 # Related guides shown at the end of each post (3-4 links), matched by topic.

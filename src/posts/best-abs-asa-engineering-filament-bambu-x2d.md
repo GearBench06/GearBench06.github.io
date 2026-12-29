@@ -65,6 +65,8 @@ At $18.99 for a full 1 kg spool (sold by ELEGOO Official US, 4.7 stars across 39
 
 FLASHFORGE's black PETG-CF was $25.99 (sold by FLASHFORGE Official Store) with 4.7 stars across 784 ratings on December 22, 2026 — a well-established listing if you want a higher review count in the same material class.
 
+For rigid frames and supports, another specialty option is <a href="https://proto-pasta.com/products/high-temp-carbon-fiber-pla-composite?aff=328" rel="sponsored noopener" target="_blank">Proto-pasta Black Carbon Fiber Composite HTPLA</a>, a mix of milled carbon fibers and heat-treatable PLA; Proto-pasta says its parts can potentially be used up to 155 °C (310 °F) when heat treated and recommends a wear-resistant nozzle for extended use because the material is abrasive. Proto-pasta's store listed a 1 kg spool of 1.75 mm filament at $74.99 on Dec 29, 2026; that's from the maker's listing, not hands-on testing, and it costs considerably more than the PETG-CF picks above.
+
 ## PA6-CF20 (carbon-fiber nylon): maximum stiffness and heat resistance
 
 When a part needs serious stiffness and high heat resistance (under-hood brackets, heavy tooling fixtures, high-load mounts), 20% carbon-fiber Nylon 6 is a big step up from ABS and ASA. Two big gotchas from manufacturer docs:
