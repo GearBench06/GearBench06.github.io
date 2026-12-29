@@ -31,8 +31,8 @@ CATEGORIES = [
 ]
 CAT = {c[0]: c for c in CATEGORIES}
 CAT_INTROS = {
-    "3d-printing": "Printers, filament, dryers, storage and add-ons, especially for Bambu-style printers. I print on a Bambu Lab X2D with an AMS 2 Pro, so that setup gets a hands-on review. The rest are buying guides built from maker specs, current prices and buyer feedback, covering beginner 3D printers, PLA, PETG, ABS, ASA, TPU and matte filament, filament drying and storage, and printer parts and accessories.",
-    "tools": "Cordless tools, hand tools and vehicle and job-site power, researched from specs, independent tests and buyer feedback. You'll find my hands-on review of the Viking jump starter I own, plus guides to DeWalt and Milwaukee impact drivers and combo kits, impact socket sets, jump starters, tire inflators, work lights, wire strippers and roadside emergency kits.",
+    "3d-printing": "Printers, filament, dryers, storage and add-ons, especially for Bambu-style printers. I print on a Bambu Lab X2D with an AMS 2 Pro, so that setup gets a hands-on review. The rest are buying guides built from maker specs, current prices and buyer feedback, covering beginner 3D printers, PLA, PETG, ABS, ASA, TPU and matte filament, filament drying and storage, enclosures and air filters, and printer parts and accessories.",
+    "tools": "Cordless tools, hand tools and vehicle and job-site power, researched from specs, independent tests and buyer feedback. You'll find my hands-on review of the Viking jump starter I own, plus guides to DeWalt and Milwaukee impact drivers, combo kits, batteries and chargers, impact socket sets, jump starters, tire inflators, work lights, wire strippers and roadside emergency kits.",
     "boat-lake": "Care and gear for older fiberglass ski boats and a day at the lake. This section has my hands-on review of the Honda EU3000iS inverter generator I own, plus guides to life jackets, ski ropes and dock lines, boat fenders, trailer accessories, ski boat covers, winterizing, battery maintainers and restoring oxidized gelcoat.",
     "work-boots-gear": "Boots, socks and gear for people who work outside on their feet, in every season. Start with my hands-on review of the 5.11 ATAC boots I wear, then see guides to asphalt and paving boots, work pants, work socks, insulated gloves, heated socks and jackets, high-vis rain jackets, safety glasses, summer cooling gear and headlamps for night-shift road work.",
 }
@@ -41,6 +41,8 @@ CAT_FEATURED = {'3d-printing': [('best-beginner-3d-printers-under-500', 'best be
 
 HOME_IMG = ("hero-home", "Illustration of a tidy garage workbench with a 3D printer, filament spools, cordless tools and work boots, with a lake and a vintage ski boat in the window")
 IMAGES = {
+    "best-dewalt-milwaukee-batteries-chargers": ("impact-drivers", "Illustration of two cordless impact drivers on a workbench with a socket set and a bag of screws"),
+    "best-3d-printer-enclosures-air-filters-abs-asa": ("bambu-accessories", "Illustration of an enclosed 3D printer on a workbench with a spool holder, build plate, scraper and printed parts"),
     "best-beginner-3d-printers-under-500": ("bambu-accessories", "Illustration of an enclosed 3D printer on a workbench with a spool holder, build plate, scraper and printed parts"),
     "best-boat-trailer-accessories": ("ski-rope-dock-lines", "Illustration of a vintage wooden-trim ski boat at a dock on a calm lake with coiled dock lines and a ski rope"),
     "best-safety-glasses-road-construction-work": ("asphalt-work-boots", "Illustration of a pair of rugged work boots on fresh asphalt with a road roller and traffic cones in the distance"),

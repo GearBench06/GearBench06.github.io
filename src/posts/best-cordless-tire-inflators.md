@@ -67,3 +67,5 @@ If the problem is a dead battery rather than a low tire, see [best heavy-duty ju
 For a kit that pairs jumper cables with a 12V compressor and roadside safety gear, see [best truck roadside emergency kits](../best-truck-roadside-emergency-kits/). If you're buying into a battery platform for the first time, see [best DeWalt and Milwaukee combo kits](../best-dewalt-milwaukee-combo-kits/).
 
 If you need more power than a car or truck can give you at camp or on a job site, see [best 3000W–4000W inverter generators compared with the Honda EU3000iS](../best-3000w-inverter-generators-vs-honda-eu3000is/).
+
+Need a spare battery for a DeWalt or Milwaukee inflator? See [best DeWalt 20V MAX and Milwaukee M18 batteries and chargers](../best-dewalt-milwaukee-batteries-chargers/).

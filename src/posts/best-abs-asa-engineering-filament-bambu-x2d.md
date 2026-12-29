@@ -90,3 +90,5 @@ If you want a full 1 kg spool of 20% carbon-fiber PA6 for less than half the pri
 - **Outdoor, boat or truck parts exposed to sun:** step up to [Polymaker ASA](amz:B09DKPYYBP) ($24.48).
 - **Stiff matte brackets without nylon hassle:** [ELEGOO PETG-CF](amz:B0F37YCK6K) ($18.99) or [FLASHFORGE PETG-CF](amz:B0D7VXC38N) ($25.99) from the external spool.
 - **Maximum heat resistance and rigidity:** [Polymaker Fiberon PA6-CF20](amz:B0D4QDTHPQ) ($38.69 for 0.5 kg) or [SUNLU PA6-CF20](amz:B0D8745KF7) ($35.98 for 1 kg), printed straight out of a heated dryer with the X2D's chamber heater off.
+
+Printing ABS or ASA indoors on an open printer? See [best 3D printer enclosures and air filters](../best-3d-printer-enclosures-air-filters-abs-asa/).

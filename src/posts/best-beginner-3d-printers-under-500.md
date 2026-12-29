@@ -130,3 +130,5 @@ For that first filament, you can also buy direct: <a href="https://www.awin1.com
 **Can I print flexible filament?** Bambu lists TPU as ideal for both the A1 and P1S. Flexible filament has its own feeding requirements; see [best TPU filament for flexible prints](../best-tpu-filament-flexible-prints/).
 
 **Will accessories from one Bambu printer fit another?** Not always. The A1 and P1S take 256 x 256 mm build plates, while the A1 mini takes 180 x 180 mm plates. Check the printer name on any replacement part before ordering.
+
+If you already own an open printer and want to try ABS or ASA, see [best 3D printer enclosures and air filters](../best-3d-printer-enclosures-air-filters-abs-asa/).
