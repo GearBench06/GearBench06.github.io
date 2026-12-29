@@ -77,4 +77,4 @@ SWELL says to fully charge the batteries and then either disconnect them or keep
 - **If you change your own oil:** add an extractor pump, about $60.
 - **Don't skip:** fresh oil, a full charge on the battery, and draining the block and heater lines per your manual.
 
-Related: [ski rope and dock lines for a small ski boat](../ski-rope-and-dock-lines-small-boat/), [restoring oxidized gelcoat on an older ski boat](../restore-oxidized-gelcoat-older-ski-boat/), and [best battery maintainers for boats and trucks over winter](../best-battery-maintainers-boats-trucks-winter/).
+Related: [ski rope and dock lines for a small ski boat](../ski-rope-and-dock-lines-small-boat/), [restoring oxidized gelcoat on an older ski boat](../restore-oxidized-gelcoat-older-ski-boat/), and [best battery maintainers for boats and trucks over winter](../best-battery-maintainers-boats-trucks-winter/). For covering the boat while it sits, see [best ski boat covers for winter storage](../best-ski-boat-covers-winter-storage/).

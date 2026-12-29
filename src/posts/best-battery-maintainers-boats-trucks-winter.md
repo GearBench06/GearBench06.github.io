@@ -76,3 +76,5 @@ Amazon's summary of the reviews says customers find it great quality, well built
 - **Mounted in the boat:** [NOCO GEN5X1](amz:B08G3NVR1N), about $80, or [NOCO GEN5X2](amz:B08G3STB1N), about $140, for two batteries.
 
 A maintainer keeps a battery charged while it sits. For a battery that's already dead and needs a jump, see my [Viking 3400A jump starter review](../viking-3400-peak-amp-jump-starter/) and [best heavy-duty jump starters](../best-heavy-duty-jump-starters/). For the rest of the winterizing list, see [boat winterizing supplies for an inboard ski boat](../boat-winterizing-supplies-inboard-ski-boat/).
+
+If the boat sits outside or on a trailer for the winter, see [best ski boat covers for winter storage](../best-ski-boat-covers-winter-storage/).

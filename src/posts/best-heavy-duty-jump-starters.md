@@ -123,3 +123,5 @@ If you want a jump starter that also tops off truck, trailer or mower tires in t
 - **Want a jump box and a 120 PSI tire inflator in one unit:** [DEWALT DXAEJ14](amz:B0CL84PC2S) (about $169) or [DEWALT DXAEPS14](amz:B0CL8RYBKX) (about $201).
 
 Related: [best cordless tire inflators](../best-cordless-tire-inflators/) if you want a standalone inflator instead of a jump starter combo, and [best battery maintainers for boats and trucks over winter](../best-battery-maintainers-boats-trucks-winter/) for batteries that sit for weeks.
+
+For a bag that keeps cables, a compressor and visibility gear together, see [best truck roadside emergency kits](../best-truck-roadside-emergency-kits/).

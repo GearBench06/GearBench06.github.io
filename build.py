@@ -66,6 +66,9 @@ IMAGES = {
     "best-cheap-pla-filament-for-beginners": ("pla-petg-filament", "Illustration of a rack of colorful filament spools above a bench of functional 3D printed brackets, a gear and a hook"),
     "best-cordless-tire-inflators": ("impact-drivers", "Illustration of two cordless impact drivers on a workbench with a socket set and a bag of screws"),
     "best-battery-maintainers-boats-trucks-winter": ("boat-winterizing", "Illustration of a garage workbench with pink antifreeze, fuel stabilizer, fogging oil, an oil extractor pump and a battery maintainer, with a covered ski boat on a trailer in the snow outside"),
+    "best-heated-socks-for-work": ("work-socks", "Illustration of a stack of folded work socks beside a pair of leather work boots on a wooden bench"),
+    "best-truck-roadside-emergency-kits": ("impact-drivers", "Illustration of two cordless impact drivers on a workbench with a socket set and a bag of screws"),
+    "best-ski-boat-covers-winter-storage": ("boat-winterizing", "Illustration of a garage workbench with pink antifreeze, fuel stabilizer, fogging oil, an oil extractor pump and a battery maintainer, with a covered ski boat on a trailer in the snow outside"),
     "best-abs-asa-engineering-filament-bambu-x2d": ("hero-x2d-ams", "Will's Bambu Lab AMS 2 Pro loaded with four spools of filament on top of his X2D"),
 }
 PHOTO_HEROES = {"viking-3400-peak-amp-jump-starter", "best-heavy-duty-jump-starters", "bosch-live-data-plus-obd-scanner", "honda-eu3000is-inverter-generator", "honda-eu3000is-accessories", "bambu-lab-x2d-and-ams-2-pro", "best-abs-asa-engineering-filament-bambu-x2d", "best-3000w-inverter-generators-vs-honda-eu3000is"}

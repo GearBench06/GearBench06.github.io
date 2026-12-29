@@ -65,3 +65,5 @@ Thorlo's WLST steel toe sock gets a similar mention. Thorlo lists it at $17.99, 
 - **If you want to pay more and not think about it again:** a merino Steely from Darn Tough directly, per the lifetime guarantee.
 
 For boots to put these in, see [our guide to boots for paving crews](../best-work-boots-asphalt-paving/).
+
+For battery-powered warmth in cold weather, see [best heated socks for work](../best-heated-socks-for-work/).

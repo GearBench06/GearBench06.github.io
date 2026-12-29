@@ -3,6 +3,15 @@
 # The visible H1 and the URL slug never change. Edit here, then run python3 build.py.
 
 SEO = {
+    "best-heated-socks-for-work": (
+        "Best Heated Socks for Work: Rechargeable Picks",
+        "Best heated socks for work: Black Squid, PEKWZIZ and SNOW DEER rechargeable socks compared on battery claims, heat settings, sizes and Amazon prices."),
+    "best-truck-roadside-emergency-kits": (
+        "Best Truck Roadside Emergency Kits for Winter",
+        "Best truck roadside emergency kits: Armor All, VEIYIE, STDY and Everlit compared on jumper cables, air compressors, winter extras and Amazon prices."),
+    "best-ski-boat-covers-winter-storage": (
+        "Best Ski Boat Covers for Winter Storage",
+        "Best trailerable boat covers for ski boats in winter storage: iCOVER, Nukugula 1200D and a 900D cover compared on size, fabric and Amazon price."),
     "best-cheap-pla-filament-for-beginners": (
         "Best Cheap PLA Filament for Beginners",
         "Best cheap PLA filament for beginners: Geeetech, SUNLU, ELEGOO and OVERTURE 1 kg spools compared with Bambu Lab PLA Basic on price, AMS fit and reviews."),
@@ -88,9 +97,12 @@ SEO = {
 
 # Related guides shown at the end of each post (3-4 links), matched by topic.
 RELATED = {
+    "best-heated-socks-for-work": ["best-work-socks-for-long-shifts", "dewalt-vs-milwaukee-heated-jackets", "best-insulated-work-gloves-cold-weather", "best-work-boots-asphalt-paving"],
+    "best-truck-roadside-emergency-kits": ["best-heavy-duty-jump-starters", "viking-3400-peak-amp-jump-starter", "best-cordless-tire-inflators", "best-battery-maintainers-boats-trucks-winter"],
+    "best-ski-boat-covers-winter-storage": ["boat-winterizing-supplies-inboard-ski-boat", "best-battery-maintainers-boats-trucks-winter", "restore-oxidized-gelcoat-older-ski-boat", "ski-rope-and-dock-lines-small-boat"],
     "best-cheap-pla-filament-for-beginners": ["best-pla-petg-filament-functional-parts", "best-filament-dryers", "best-filament-storage-boxes-vacuum-bags", "bambu-lab-x2d-and-ams-2-pro"],
-    "best-cordless-tire-inflators": ["best-heavy-duty-jump-starters", "viking-3400-peak-amp-jump-starter", "best-battery-maintainers-boats-trucks-winter", "dewalt-vs-milwaukee-impact-driver"],
-    "best-battery-maintainers-boats-trucks-winter": ["boat-winterizing-supplies-inboard-ski-boat", "viking-3400-peak-amp-jump-starter", "best-heavy-duty-jump-starters", "best-cordless-tire-inflators"],
+    "best-cordless-tire-inflators": ["best-truck-roadside-emergency-kits", "best-heavy-duty-jump-starters", "viking-3400-peak-amp-jump-starter", "best-battery-maintainers-boats-trucks-winter", "dewalt-vs-milwaukee-impact-driver"],
+    "best-battery-maintainers-boats-trucks-winter": ["best-ski-boat-covers-winter-storage", "boat-winterizing-supplies-inboard-ski-boat", "viking-3400-peak-amp-jump-starter", "best-heavy-duty-jump-starters", "best-cordless-tire-inflators"],
     "511-atac-2-0-8-side-zip": ["best-work-boots-asphalt-paving", "best-work-socks-for-long-shifts", "best-insulated-work-gloves-cold-weather", "dewalt-vs-milwaukee-heated-jackets"],
     "bambu-lab-x2d-and-ams-2-pro": ["bambu-lab-x2d-nozzle-hotend-build-plate-guide", "best-filament-storage-boxes-vacuum-bags", "best-abs-asa-engineering-filament-bambu-x2d", "best-pla-petg-filament-functional-parts"],
     "bambu-lab-x2d-nozzle-hotend-build-plate-guide": ["bambu-lab-x2d-and-ams-2-pro", "best-abs-asa-engineering-filament-bambu-x2d", "best-bambu-printer-accessories", "best-pla-petg-filament-functional-parts"],
@@ -100,15 +112,15 @@ RELATED = {
     "best-filament-dryers": ["best-filament-storage-boxes-vacuum-bags", "best-pla-petg-filament-functional-parts", "best-abs-asa-engineering-filament-bambu-x2d", "best-bambu-printer-accessories"],
     "best-filament-storage-boxes-vacuum-bags": ["best-filament-dryers", "bambu-lab-x2d-and-ams-2-pro", "best-abs-asa-engineering-filament-bambu-x2d", "best-bambu-printer-accessories"],
     "best-headlamps-flashlights-night-shift-road-work": ["dewalt-20v-max-work-lights", "best-work-boots-asphalt-paving", "best-insulated-work-gloves-cold-weather", "dewalt-vs-milwaukee-heated-jackets"],
-    "best-heavy-duty-jump-starters": ["viking-3400-peak-amp-jump-starter", "best-cordless-tire-inflators", "best-battery-maintainers-boats-trucks-winter", "best-3000w-inverter-generators-vs-honda-eu3000is"],
+    "best-heavy-duty-jump-starters": ["best-truck-roadside-emergency-kits", "viking-3400-peak-amp-jump-starter", "best-cordless-tire-inflators", "best-battery-maintainers-boats-trucks-winter", "best-3000w-inverter-generators-vs-honda-eu3000is"],
     "best-insulated-work-gloves-cold-weather": ["dewalt-vs-milwaukee-heated-jackets", "best-work-socks-for-long-shifts", "511-atac-2-0-8-side-zip", "best-work-boots-asphalt-paving"],
     "best-pla-petg-filament-functional-parts": ["best-cheap-pla-filament-for-beginners", "best-filament-dryers", "best-filament-storage-boxes-vacuum-bags", "best-abs-asa-engineering-filament-bambu-x2d"],
     "best-wire-strippers": ["dewalt-vs-milwaukee-impact-driver", "dewalt-20v-max-work-lights", "best-heavy-duty-jump-starters", "viking-3400-peak-amp-jump-starter"],
     "best-work-boots-asphalt-paving": ["best-work-socks-for-long-shifts", "511-atac-2-0-8-side-zip", "best-insulated-work-gloves-cold-weather", "best-headlamps-flashlights-night-shift-road-work"],
-    "best-work-socks-for-long-shifts": ["best-work-boots-asphalt-paving", "511-atac-2-0-8-side-zip", "best-insulated-work-gloves-cold-weather", "dewalt-vs-milwaukee-heated-jackets"],
-    "boat-winterizing-supplies-inboard-ski-boat": ["best-battery-maintainers-boats-trucks-winter", "restore-oxidized-gelcoat-older-ski-boat", "ski-rope-and-dock-lines-small-boat", "honda-eu3000is-inverter-generator"],
+    "best-work-socks-for-long-shifts": ["best-heated-socks-for-work", "best-work-boots-asphalt-paving", "511-atac-2-0-8-side-zip", "best-insulated-work-gloves-cold-weather", "dewalt-vs-milwaukee-heated-jackets"],
+    "boat-winterizing-supplies-inboard-ski-boat": ["best-ski-boat-covers-winter-storage", "best-battery-maintainers-boats-trucks-winter", "restore-oxidized-gelcoat-older-ski-boat", "ski-rope-and-dock-lines-small-boat", "honda-eu3000is-inverter-generator"],
     "dewalt-20v-max-work-lights": ["best-headlamps-flashlights-night-shift-road-work", "dewalt-vs-milwaukee-impact-driver", "best-wire-strippers", "dewalt-vs-milwaukee-heated-jackets"],
-    "dewalt-vs-milwaukee-heated-jackets": ["best-insulated-work-gloves-cold-weather", "dewalt-20v-max-work-lights", "best-work-socks-for-long-shifts", "dewalt-vs-milwaukee-impact-driver"],
+    "dewalt-vs-milwaukee-heated-jackets": ["best-heated-socks-for-work", "best-insulated-work-gloves-cold-weather", "dewalt-20v-max-work-lights", "best-work-socks-for-long-shifts", "dewalt-vs-milwaukee-impact-driver"],
     "dewalt-vs-milwaukee-impact-driver": ["dewalt-20v-max-work-lights", "best-wire-strippers", "dewalt-vs-milwaukee-heated-jackets", "viking-3400-peak-amp-jump-starter"],
     "honda-eu3000is-accessories": ["honda-eu3000is-inverter-generator", "best-3000w-inverter-generators-vs-honda-eu3000is", "boat-winterizing-supplies-inboard-ski-boat", "best-heavy-duty-jump-starters"],
     "honda-eu3000is-inverter-generator": ["honda-eu3000is-accessories", "best-3000w-inverter-generators-vs-honda-eu3000is", "boat-winterizing-supplies-inboard-ski-boat", "ski-rope-and-dock-lines-small-boat"],

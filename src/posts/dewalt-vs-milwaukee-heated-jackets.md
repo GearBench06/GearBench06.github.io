@@ -85,3 +85,5 @@ Amazon's summary for the battery-not-included hoodie says buyers are happy with 
 - **You want a heated hoodie:** the [Milwaukee M12 heated hoodie kit](amz:B07HVM5KVN), about $219 for the Medium.
 
 For cold hands to go with a heated jacket, see [best insulated work gloves for cold weather](../best-insulated-work-gloves-cold-weather/). For lights on dark winter shifts, see [DeWalt 20V MAX work lights](../dewalt-20v-max-work-lights/).
+
+For cold feet, see [best heated socks for work](../best-heated-socks-for-work/).

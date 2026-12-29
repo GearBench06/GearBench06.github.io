@@ -63,3 +63,5 @@ Amazon's summary of the reviews says customers love it, say it pumps fast and is
 - **Milwaukee M18 batteries and light truck tires:** [Milwaukee M18 2848-20](amz:B0B1VHG484), about $145.
 
 If the problem is a dead battery rather than a low tire, see [best heavy-duty jump starters](../best-heavy-duty-jump-starters/) and my [Viking 3400A jump starter review](../viking-3400-peak-amp-jump-starter/). For keeping a stored vehicle's battery charged, see [best battery maintainers for boats and trucks](../best-battery-maintainers-boats-trucks-winter/).
+
+For a kit that pairs jumper cables with a 12V compressor and roadside safety gear, see [best truck roadside emergency kits](../best-truck-roadside-emergency-kits/).
