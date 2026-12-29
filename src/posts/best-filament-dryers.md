@@ -104,4 +104,4 @@ We didn't find one complaint that repeats across all of these dryers, so here ar
 - **Nylon, PC, carbon fiber nylon:** Creality Space Pi X4.
 - **Just testing the theory:** SUNLU S1 Plus or eSUN eBOX Lite.
 
-Dryers cost less than a couple of failed 8-hour prints' worth of filament. If you only buy one accessory for your printer this year, make it this one. Then see our [PLA and PETG guide](../best-pla-petg-filament-functional-parts/) for what to put in it.
+Dryers cost less than a couple of failed 8-hour prints' worth of filament. If you only buy one accessory for your printer this year, make it this one. Then see our [PLA and PETG guide](../best-pla-petg-filament-functional-parts/) for what to put in it. New printer owners shopping on price can also see [best cheap PLA filament for beginners](../best-cheap-pla-filament-for-beginners/).

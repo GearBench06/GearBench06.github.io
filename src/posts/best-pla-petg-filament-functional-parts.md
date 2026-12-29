@@ -111,4 +111,4 @@ If you're still choosing a printer for ASA and other engineering filaments and w
 
 ## Bottom line
 
-If you just want parts that work: **Polymaker PETG or Bambu PETG for anything that gets warm or knocked around, and Bambu PLA Basic or eSUN PLA for indoor stuff.** Buy a dryer before you buy a fifth brand of filament. For keeping spools dry between prints, see [filament storage](../best-filament-storage-boxes-vacuum-bags/). And keep your PLA out of the truck.
+If you just want parts that work: **Polymaker PETG or Bambu PETG for anything that gets warm or knocked around, and Bambu PLA Basic or eSUN PLA for indoor stuff.** Buy a dryer before you buy a fifth brand of filament. For keeping spools dry between prints, see [filament storage](../best-filament-storage-boxes-vacuum-bags/). And keep your PLA out of the truck. If you're new to printing and just want cheap PLA to learn on, see [best cheap PLA filament for beginners](../best-cheap-pla-filament-for-beginners/).

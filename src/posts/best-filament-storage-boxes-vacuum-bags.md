@@ -87,4 +87,4 @@ Buyer feedback is mixed. Amazon's summary says some find the bags seal well and 
 - **A shelf full of spools:** a 6-pack of single-spool containers. The [YOOPAI 6-pack](amz:B0F8B8C9Q6) is about $37, or the [YOOPAI Pro](amz:B0G6ZWQSVY) at about $45 if you want a humidity reading in each box.
 - **Spools going into storage for weeks or months:** [ELEGOO vacuum bags](amz:B0FQCMF8XV), keeping in mind the mixed feedback on seals.
 
-Related: [best filament dryers](../best-filament-dryers/), [best PLA and PETG for functional parts](../best-pla-petg-filament-functional-parts/), and [best accessories for a Bambu Lab printer](../best-bambu-printer-accessories/).
+Related: [best filament dryers](../best-filament-dryers/), [best PLA and PETG for functional parts](../best-pla-petg-filament-functional-parts/), [best accessories for a Bambu Lab printer](../best-bambu-printer-accessories/), and [best cheap PLA filament for beginners](../best-cheap-pla-filament-for-beginners/).

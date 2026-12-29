@@ -52,3 +52,5 @@ Going by the specs, not by my testing: it's a shop, farm or service-truck unit. 
 Amazon sells aftermarket charge cords that list the 57084 as compatible. I haven't bought or used one. The listing I'm linking is the SKKSource 6-foot cord, $12.98 as of Dec 6, 2026, and its listing says UL listed. It isn't Viking's own part, so check the plug against yours before you order. Price refresh (Dec 28, 2026): the SKKSource cord was **$9.98**, in stock, with 4.6 stars from 69 ratings.
 
 [Check price on the replacement charge cord on Amazon](amz:B0CCDJ852Z)
+
+Related: [best cordless tire inflators](../best-cordless-tire-inflators/) for topping off tires in the cold, and [best battery maintainers for boats and trucks over winter](../best-battery-maintainers-boats-trucks-winter/) for keeping a stored battery charged.

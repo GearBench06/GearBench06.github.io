@@ -121,3 +121,5 @@ If you want a jump starter that also tops off truck, trailer or mower tires in t
 - **Want a no-nonsense 12V lead-acid box for the shop or service truck:** [Clore Jump-N-Carry JNC660](amz:B000JFJLP6) (about $126).
 - **Want compact 12V lithium for behind the truck seat or on the boat:** [NOCO Boost HD GB70](amz:B016UG6PWE) (about $197) for most gas/diesel pickups, or step up to the [NOCO Boost Pro GB150](amz:B015TKSSB8) (about $300) for larger diesels.
 - **Want a jump box and a 120 PSI tire inflator in one unit:** [DEWALT DXAEJ14](amz:B0CL84PC2S) (about $169) or [DEWALT DXAEPS14](amz:B0CL8RYBKX) (about $201).
+
+Related: [best cordless tire inflators](../best-cordless-tire-inflators/) if you want a standalone inflator instead of a jump starter combo, and [best battery maintainers for boats and trucks over winter](../best-battery-maintainers-boats-trucks-winter/) for batteries that sit for weeks.
