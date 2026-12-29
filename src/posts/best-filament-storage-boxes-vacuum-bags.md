@@ -88,3 +88,5 @@ Buyer feedback is mixed. Amazon's summary says some find the bags seal well and 
 - **Spools going into storage for weeks or months:** [ELEGOO vacuum bags](amz:B0FQCMF8XV), keeping in mind the mixed feedback on seals.
 
 Related: [best filament dryers](../best-filament-dryers/), [best PLA and PETG for functional parts](../best-pla-petg-filament-functional-parts/), [best accessories for a Bambu Lab printer](../best-bambu-printer-accessories/), and [best cheap PLA filament for beginners](../best-cheap-pla-filament-for-beginners/).
+
+For another type of filament to store dry, see [best matte PLA filament](../best-matte-pla-filament/).

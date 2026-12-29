@@ -75,3 +75,5 @@ Both listings use different ASINs in the product details than in the web address
 - **Longer boat or exposed slip:** go up a size on dock lines per the West Marine rule.
 
 Related: [restoring oxidized gelcoat on an older ski boat](../restore-oxidized-gelcoat-older-ski-boat/). To keep the hull off the dock, see [best boat fenders and dock bumpers for a ski boat](../best-boat-fenders-dock-bumpers-ski-boat/).
+
+Whoever gets behind the boat needs a properly fitted life jacket too; see [best life jackets for a ski boat](../best-life-jackets-for-ski-boat/).

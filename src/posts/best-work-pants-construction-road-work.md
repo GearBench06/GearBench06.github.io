@@ -79,3 +79,5 @@ Amazon's summary of the reviews says customers find these pants good quality, co
 - **Stretch canvas with a phone pocket:** [Carhartt Rigby](amz:B01M68JUIT), $54.99.
 
 For wet days on the job, see [best high-vis rain jackets for road crews](../best-high-vis-rain-jackets-road-crews/).
+
+On hot summer days, see [best cooling towels and heat gear for summer road work](../best-cooling-gear-summer-road-work/) for towels, evaporative vests and a high-vis sun hat.

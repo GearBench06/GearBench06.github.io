@@ -3,9 +3,11 @@ category: tools
 order: 03
 description: DeWalt 20V MAX XR DCF887B and DCF845B against the Milwaukee M18 FUEL 2953-20: published specs, independent test results, warranty and prices, and how to choose.
 date: 2026-12-05
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 Walk onto any jobsite and the toolboxes are mostly yellow or red. I have both DeWalt and Milwaukee tools in my collection, so this one's a fair fight. These are researched picks, built from manufacturer specs, an independent head-to-head test and current Amazon listings. Prices and stock were rechecked on December 22, 2026 and can change.
+
+Price refresh (Dec 29, 2026): we rechecked all three Amazon listings, and each still opens the intended impact driver. The DeWalt DCF845B was $116.99 (list $169.00), in stock, sold by a third-party seller (Sole Providers). Another check the same day showed $116.50 from a different third-party seller, so the price and seller can change between visits. The DeWalt DCF887B featured offer was still used: $127.99 for Used: Like New from a third-party seller. The Milwaukee 2953-20 was $125.02 new, in stock, sold by a third-party seller (Express Shipping Tools); that link now opens another Amazon listing for the same 2953-20 model.
 
 ## The short answer
 

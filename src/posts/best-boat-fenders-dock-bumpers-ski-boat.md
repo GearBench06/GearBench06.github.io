@@ -89,3 +89,5 @@ Amazon's summary of the reviews says customers find these good quality, as adver
 - **Dock-mounted bumpers:** [OCEANBROAD 2-pack](amz:B0GGQJ99SC), $20.39, or [JYINCPED 6-pack](amz:B0F5JKG7FR), $79.99.
 
 If the boat is going under a cover for the winter, see [best ski boat covers for winter storage](../best-ski-boat-covers-winter-storage/).
+
+For the people on board, see [best life jackets for a ski boat](../best-life-jackets-for-ski-boat/).

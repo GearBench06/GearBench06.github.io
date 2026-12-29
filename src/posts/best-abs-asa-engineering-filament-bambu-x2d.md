@@ -3,11 +3,13 @@ category: 3d-printing
 order: 05
 description: ABS, ASA, PETG-CF and PA6-CF20 filaments researched for a 65 °C heated-chamber printer like my Bambu Lab X2D and AMS 2 Pro: print temps, AMS 2 Pro rules, drying notes and current Amazon prices.
 date: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 I print on a [Bambu Lab X2D with an AMS 2 Pro](../bambu-lab-x2d-and-ams-2-pro/). It's been a great machine: I've had great luck with all kinds of different filament types, and the heated chamber is awesome. I use Bambu's own filament, too.
 
 Everything below beyond that is research, not hands-on lab testing: manufacturer spec sheets, Bambu Lab's AMS 2 Pro compatibility table, and Amazon listings checked on December 22, 2026. If you're still deciding on everyday PLA and PETG, start with our [PLA and PETG functional parts guide](../best-pla-petg-filament-functional-parts/) instead.
+
+Price refresh (Dec 29, 2026): we rechecked all seven Amazon listings on this page. Each still opens the intended filament and was in stock. Polymaker PolyLite ABS was $17.09, SUNLU ABS $14.99, Polymaker ASA $24.48, ELEGOO PETG-CF $18.99, FLASHFORGE PETG-CF $25.99, Polymaker Fiberon PA6-CF20 (0.5 kg) $42.99 and SUNLU PA6-CF20 $35.99.
 
 ## What the X2D and AMS 2 Pro can actually handle (from Bambu's specs)
 

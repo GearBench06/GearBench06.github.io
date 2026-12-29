@@ -81,3 +81,5 @@ Budget filament comes vacuum sealed, and every listing above says to keep it dry
 - **Automatic settings on a Bambu printer:** [Bambu Lab PLA Basic](amz:B0CGQYRSNT), about $21.
 
 Once you're ready to try flexible filament, see [best TPU filament for flexible prints](../best-tpu-filament-flexible-prints/).
+
+If you want a flat finish that makes layer lines less noticeable, see [best matte PLA filament](../best-matte-pla-filament/).
