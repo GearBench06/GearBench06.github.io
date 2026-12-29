@@ -83,3 +83,5 @@ Budget filament comes vacuum sealed, and every listing above says to keep it dry
 Once you're ready to try flexible filament, see [best TPU filament for flexible prints](../best-tpu-filament-flexible-prints/).
 
 If you want a flat finish that makes layer lines less noticeable, see [best matte PLA filament](../best-matte-pla-filament/).
+
+If you still need the printer itself, see [best beginner 3D printers under $500](../best-beginner-3d-printers-under-500/).

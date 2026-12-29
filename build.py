@@ -39,6 +39,9 @@ CAT_INTROS = {
 
 HOME_IMG = ("hero-home", "Illustration of a tidy garage workbench with a 3D printer, filament spools, cordless tools and work boots, with a lake and a vintage ski boat in the window")
 IMAGES = {
+    "best-beginner-3d-printers-under-500": ("bambu-accessories", "Illustration of an enclosed 3D printer on a workbench with a spool holder, build plate, scraper and printed parts"),
+    "best-boat-trailer-accessories": ("ski-rope-dock-lines", "Illustration of a vintage wooden-trim ski boat at a dock on a calm lake with coiled dock lines and a ski rope"),
+    "best-safety-glasses-road-construction-work": ("asphalt-work-boots", "Illustration of a pair of rugged work boots on fresh asphalt with a road roller and traffic cones in the distance"),
     "best-matte-pla-filament": ("pla-petg-filament", "Illustration of a rack of colorful filament spools above a bench of functional 3D printed brackets, a gear and a hook"),
     "best-life-jackets-for-ski-boat": ("ski-rope-dock-lines", "Illustration of a vintage wooden-trim ski boat at a dock on a calm lake with coiled dock lines and a ski rope"),
     "best-cooling-gear-summer-road-work": ("asphalt-work-boots", "Illustration of a pair of rugged work boots on fresh asphalt with a road roller and traffic cones in the distance"),

@@ -70,3 +70,5 @@ Anycubic is another option in enclosed printers. Anycubic describes the Kobra S1
 - More than two AMS units needs a 4-in-1 PTFE adapter, per Bambu.
 
 [Check price on the AMS 2 Pro on Amazon](amz:B0F6397NCM)
+
+If you're buying a first printer and don't need the X2D, see [best beginner 3D printers under $500](../best-beginner-3d-printers-under-500/).

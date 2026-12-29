@@ -108,3 +108,5 @@ Rechargeable is cheaper over a season of nights. AAA (like the Storm 450) means 
 IP54 is dust-protected and handles splashing water. IP67 and IP68 are dust-tight and rated for submersion. For a steady rain on a hard hat, IP54 is generally enough. IP67 matters if the light is going to get soaked or dropped in a puddle.
 
 Related: [work boots for asphalt and paving crews](../best-work-boots-asphalt-paving/), [work socks for long shifts](../best-work-socks-for-long-shifts/), and [DeWalt 20V MAX work lights compared](../dewalt-20v-max-work-lights/). For rain on a road crew, see [best high-vis rain jackets for road crews](../best-high-vis-rain-jackets-road-crews/).
+
+For eye protection on the same shifts, see [best safety glasses for road and construction work](../best-safety-glasses-road-construction-work/).

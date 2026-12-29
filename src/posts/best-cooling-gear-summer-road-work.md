@@ -91,3 +91,5 @@ If you'd rather add airflow during breaks, <a href="https://www.awin1.com/cread.
 - **Machine-washable lighter PVA vest:** [Ergodyne 6667](amz:B084RMW49G), $35.48.
 
 For the rest of a summer workday, see [best work pants for construction and road work](../best-work-pants-construction-road-work/).
+
+Bright sun and dust also call for proper eye protection; see [best safety glasses for road and construction work](../best-safety-glasses-road-construction-work/).

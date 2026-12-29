@@ -71,3 +71,5 @@ iCOVER says this cover is made of 800 denier PU coated marine grade polyester, r
 - **Stop water pooling:** [Oceansouth support pole](amz:B079FHMPL6), about $35.
 
 Once the cover comes off in spring, see [restoring oxidized gelcoat on an older ski boat](../restore-oxidized-gelcoat-older-ski-boat/) and [ski rope and dock lines for a small ski boat](../ski-rope-and-dock-lines-small-boat/). When the boat goes back on the dock, see [best boat fenders and dock bumpers for a ski boat](../best-boat-fenders-dock-bumpers-ski-boat/).
+
+For the trailer under the boat, see [best boat trailer accessories for a ski boat](../best-boat-trailer-accessories/), covering straps, lights, bearings and guides.
