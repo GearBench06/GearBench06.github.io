@@ -17,7 +17,7 @@ Price refresh (Dec 29, 2026): we rechecked every Amazon listing on this page, an
 
 | Jump starter | Battery & voltage | Peak amps (maker) | Weight (maker) | Price seen | Amazon rating |
 |---|---|---|---|---|---|
-| *Reference: [Viking 3400A](../viking-3400-peak-amp-jump-starter/) (Harbor Freight)* | Lead-acid, 12V / 24V | 3,400A (12V) / 1,700A (24V) | 38.51 lb | $399.99 (Harbor Freight, Dec 6) | 4.6 (Harbor Freight) |
+| *Reference: [Viking 3400A](../viking-3400-peak-amp-jump-starter/) (Harbor Freight)* | Lead-acid, 12V / 24V | 3,400A (12V) / 1,700A (24V) | 38.51 lb | $399.99 (Harbor Freight, Dec 6) | 4.6 (Harbor Freight, Dec 6, 2026) |
 | [Clore Jump-N-Carry JNC1224](amz:B000JFHMVG) | Lead-acid, 12V / 24V | 3,400A (12V) / 1,700A (24V) | 40 lb | about $349 | 4.2 (784 ratings) |
 | [Clore Jump-N-Carry JNC660](amz:B000JFJLP6) | Lead-acid, 12V | 1,700A | 18 lb | about $126 | 4.6 (20,000 ratings) |
 | [NOCO Boost Pro GB150](amz:B015TKSSB8) | Lithium, 12V | 3,000A | 7.5 lb | about $300 | 4.6 (13,200 ratings) |

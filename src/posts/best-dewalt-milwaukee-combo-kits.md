@@ -111,3 +111,5 @@ The listing says it includes an M18 drill/driver (2606-20), 1/4 in. hex impact d
 - **Milwaukee FUEL with ONE-KEY:** [Milwaukee 2796-22](amz:B0195M38CK), $499 from a third-party seller, with only 1 left when we checked.
 
 Once you have a kit, see [DeWalt 20V MAX work lights](../dewalt-20v-max-work-lights/) and [best cordless tire inflators](../best-cordless-tire-inflators/) for bare tools that run on the same batteries. If an impact wrench is next, see [best 1/2-inch drive impact socket sets](../best-half-inch-drive-impact-socket-sets/).
+
+For wiring jobs the kit won't handle by itself, see [best wire strippers](../best-wire-strippers/).

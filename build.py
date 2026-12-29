@@ -24,18 +24,20 @@ TODAY = "2026-12-25"
 BUILD_DATE = "2026-12-29"   # date of the last site-wide change (used for sitemap lastmod of hub and static pages)
 
 CATEGORIES = [
-    ("3d-printing", "3D printing gear & filament", "Filament, dryers and add-ons for Bambu-style printers. Will runs a Bambu Lab X2D."),
-    ("tools", "Tools", "Cordless tools and hand tools, researched from specs and buyer feedback."),
-    ("boat-lake", "Boat & lake gear", "Care and gear for older fiberglass ski boats and a day at the lake."),
-    ("work-boots-gear", "Work boots & gear", "Boots, socks and gear for people who work outside on their feet."),
+    ("3d-printing", "3D printing gear & filament", "Beginner 3D printers, filament, dryers and add-ons for Bambu-style printers. Will runs a Bambu Lab X2D."),
+    ("tools", "Tools", "Cordless tools, combo kits, hand tools and vehicle power, researched from specs and buyer feedback."),
+    ("boat-lake", "Boat & lake gear", "Life jackets, trailer accessories, storage and care for older fiberglass ski boats and a day at the lake."),
+    ("work-boots-gear", "Work boots & gear", "Boots, clothing, eye protection and hot- and cold-weather gear for people who work outside."),
 ]
 CAT = {c[0]: c for c in CATEGORIES}
 CAT_INTROS = {
-    "3d-printing": "Filament, dryers, storage and add-ons for Bambu-style printers. I print on a Bambu Lab X2D with an AMS 2 Pro, so that setup gets a hands-on review, and the rest are buying guides built from maker specs, current prices and buyer feedback: PLA and PETG, ABS and ASA, filament dryers, filament storage, nozzles, hotends, build plates and printer accessories.",
-    "tools": "Cordless tools, hand tools and job-site power, researched from specs, independent tests and buyer feedback. You'll find my hands-on review of the Viking jump starter I own, plus guides to heavy-duty jump starters, DeWalt vs Milwaukee impact drivers, DeWalt work lights and wire strippers.",
-    "boat-lake": "Care and gear for older fiberglass ski boats and a day at the lake. This section has my hands-on review of the Honda EU3000iS inverter generator I own, plus guides to generator alternatives and accessories, boat winterizing supplies, restoring oxidized gelcoat, and ski ropes and dock lines.",
-    "work-boots-gear": "Boots, socks and gear for people who work outside on their feet. Start with my hands-on review of the 5.11 ATAC boots I wear, then see guides to asphalt and paving boots, work socks, insulated work gloves, heated jackets, and headlamps for night-shift road work.",
+    "3d-printing": "Printers, filament, dryers, storage and add-ons, especially for Bambu-style printers. I print on a Bambu Lab X2D with an AMS 2 Pro, so that setup gets a hands-on review. The rest are buying guides built from maker specs, current prices and buyer feedback, covering beginner 3D printers, PLA, PETG, ABS, ASA, TPU and matte filament, filament drying and storage, and printer parts and accessories.",
+    "tools": "Cordless tools, hand tools and vehicle and job-site power, researched from specs, independent tests and buyer feedback. You'll find my hands-on review of the Viking jump starter I own, plus guides to DeWalt and Milwaukee impact drivers and combo kits, impact socket sets, jump starters, tire inflators, work lights, wire strippers and roadside emergency kits.",
+    "boat-lake": "Care and gear for older fiberglass ski boats and a day at the lake. This section has my hands-on review of the Honda EU3000iS inverter generator I own, plus guides to life jackets, ski ropes and dock lines, boat fenders, trailer accessories, ski boat covers, winterizing, battery maintainers and restoring oxidized gelcoat.",
+    "work-boots-gear": "Boots, socks and gear for people who work outside on their feet, in every season. Start with my hands-on review of the 5.11 ATAC boots I wear, then see guides to asphalt and paving boots, work pants, work socks, insulated gloves, heated socks and jackets, high-vis rain jackets, safety glasses, summer cooling gear and headlamps for night-shift road work.",
 }
+
+CAT_FEATURED = {'3d-printing': [('best-beginner-3d-printers-under-500', 'best beginner 3D printers under $500'), ('best-pla-petg-filament-functional-parts', 'PLA and PETG for functional parts'), ('best-filament-dryers', 'filament dryers')], 'tools': [('dewalt-vs-milwaukee-impact-driver', 'DeWalt vs Milwaukee impact drivers'), ('best-dewalt-milwaukee-combo-kits', 'DeWalt and Milwaukee combo kits'), ('best-heavy-duty-jump-starters', 'heavy-duty jump starters')], 'boat-lake': [('best-life-jackets-for-ski-boat', 'life jackets for a ski boat'), ('best-boat-trailer-accessories', 'boat trailer accessories'), ('restore-oxidized-gelcoat-older-ski-boat', 'restoring oxidized gelcoat')], 'work-boots-gear': [('best-work-boots-asphalt-paving', 'work boots for asphalt and paving'), ('best-safety-glasses-road-construction-work', 'safety glasses'), ('best-cooling-gear-summer-road-work', 'cooling gear for summer road work')]}
 
 HOME_IMG = ("hero-home", "Illustration of a tidy garage workbench with a 3D printer, filament spools, cordless tools and work boots, with a lake and a vintage ski boat in the window")
 IMAGES = {
@@ -423,7 +425,7 @@ def main():
         sections.append(f'<section class="cat"><h2><a href="category/{slug}/">{html.escape(name)}</a></h2><p class="blurb">{html.escape(blurb)}</p>{card_list(cp, 0)}</section>')
     start_items = owned + [by_slug[x] for x in START_HERE_GUIDES if x in by_slug and not is_hands_on(by_slug[x])]
     start_html = ('<section class="cat start-here"><h2>Start here / Best of Gear Bench</h2>'
-                  '<p class="blurb">New here? Start with the gear I own and review myself, then the buying guides readers look for most.</p><ol class="start-list">'
+                  '<p class="blurb">New here? Start with the gear I own and review myself, then these buying guides across 3D printing, tools, boats and outdoor work.</p><ol class="start-list">'
                   + "".join(f'<li><a href="posts/{q["slug"]}/">{html.escape(q["title"])}</a>'
                             + (' <span class="hands-on-badge">Hands-on: I own this</span>' if is_hands_on(q) else ' <span class="chip">Buying guide</span>')
                             + '</li>' for q in start_items)
@@ -457,7 +459,9 @@ def main():
         intro = CAT_INTROS.get(slug, blurb)
         n_hands = sum(1 for q in cp if is_hands_on(q))
         count_line = f"{len(cp)} post{'s' if len(cp) != 1 else ''} in this section" + (f", including {n_hands} hands-on review{'s' if n_hands != 1 else ''} of gear I own." if n_hands else ".")
-        body = f'<div class="cat-page"><p class="crumbs"><a href="../../">Home</a> &rsaquo; {html.escape(name)}</p><h1>{html.escape(name)}</h1><p class="lead">{html.escape(intro)}</p><p>{count_line}</p><p class="disclosure-top"><strong>{DISCLOSURE}</strong> {OTHER_AFFILIATES}</p>{card_list(cp, 2)}</div>'
+        feature_links = [f'<a href="../../posts/{fs}/">{html.escape(label)}</a>' for fs, label in CAT_FEATURED.get(slug, []) if any(q["slug"] == fs for q in cp)]
+        featured_html = ('<p class="cat-featured"><strong>Start with:</strong> ' + ", ".join(feature_links[:-1]) + " and " + feature_links[-1] + '.</p>') if len(feature_links) > 1 else ''
+        body = f'<div class="cat-page"><p class="crumbs"><a href="../../">Home</a> &rsaquo; {html.escape(name)}</p><h1>{html.escape(name)}</h1><p class="lead">{html.escape(intro)}</p>{featured_html}<p>{count_line}</p><p class="disclosure-top"><strong>{DISCLOSURE}</strong> {OTHER_AFFILIATES}</p>{card_list(cp, 2)}</div>'
         cat_url = f"{SITE_URL}/category/{slug}/"
         cat_ld = ld_json({"@context": "https://schema.org", "@graph": [
             {"@type": "CollectionPage", "name": name, "description": intro, "url": cat_url,

@@ -48,7 +48,7 @@ The catch is price. You're paying a premium for the convenience. And some third-
 
 ### eSUN PLA Basic: the common budget default
 
-[eSUN PLA Basic](amz:B0F8V19RQN) is a popular step up from generic. The listing we checked showed 4.2 stars from about 7,277 ratings and a price in the high teens for a 1 kg spool (it varies by color). eSUN also has the widest specialty range of the budget brands, which matters later if you want PVA supports or engineering materials.
+[eSUN PLA Basic](amz:B0F8V19RQN) is a popular step up from generic. The listing we checked showed 4.2 stars from about 7,277 ratings and a price in the high teens for a 1 kg spool (it varies by color). eSUN also sells specialty filaments, which matters later if you want PVA supports or engineering materials.
 
 What buyers say: print quality is usually fine, but "arrived damp" and loose winding after the spool is partly used come up a lot. One SpoolHound roundup of community feedback calls "wet from the factory" the most repeated complaint on eSUN and says it's fixed by drying. A Reddit poster in the Bambu community describes one eSUN PLA+ roll as badly bent and weaving. That's one post, not a statistic. It's the kind of complaint you see across every budget brand.
 
@@ -76,7 +76,7 @@ Owner threads on the Bambu forum keep returning to one theme: PETG color matters
 
 ### Elegoo PETG and SUNLU PETG: budget options
 
-[Elegoo PETG](amz:B0D41Y3WWZ) listed around $13 with 4.6 stars from about 588 ratings. [SUNLU PETG](amz:B0DJS3PJVX) listed around $14. Community write-ups rate Elegoo as the more consistent brand of the budget group, and SUNLU's PETG lines as more likely to string. The one universal Elegoo complaint is cardboard spools that warp with humidity and shed dust into an AMS. People print adapter rings to fix it.
+[Elegoo PETG](amz:B0D41Y3WWZ) listed around $13 with 4.6 stars from about 588 ratings. [SUNLU PETG](amz:B0DJS3PJVX) listed around $14. Community write-ups rate Elegoo as the more consistent brand of the budget group, and SUNLU's PETG lines as more likely to string. A common Elegoo complaint is cardboard spools that warp with humidity and shed dust into an AMS. People print adapter rings to fix it.
 
 Geeetech is another budget filament brand worth a look if you buy straight from the maker. On Dec 27, 2026, <a href="https://www.awin1.com/cread.php?awinmid=132216&amp;awinaffid=3195337" rel="sponsored noopener" target="_blank">Geeetech's US store</a> listed its 1 kg PLA at $9.79 to $10.79 and its 1 kg PETG at $9.49 to $10.49, depending on color, and Geeetech lists a diameter tolerance of ±0.02 mm for the PLA and ±0.03 mm for the PETG. That's from Geeetech's own listings, not hands-on testing.
 
@@ -84,7 +84,7 @@ Another direct option is <a href="https://overture3d.com/products/overture-high-
 
 ### Elegoo PETG-CF: when you need it stiffer
 
-[Elegoo PETG-CF](amz:B0F37YCK6K) is PETG with chopped carbon fiber. Carbon fiber filaments are stiffer and hold shape better under heat, but they lose some impact resistance and layer adhesion, and they are abrasive. Every maker says to run a hardened steel nozzle. The Bambu Lab X2D ships with hardened steel nozzles and gears (per third-party spec write-ups of Bambu's sheet), which is a nice fit. Carbon-fiber printing on a brass nozzle will wear it out fast. Listing: about $18 and 4.7 stars from about 4,567 ratings.
+[Elegoo PETG-CF](amz:B0F37YCK6K) is PETG with chopped carbon fiber. Carbon fiber filaments are stiffer and hold shape better under heat, but they lose some impact resistance and layer adhesion, and they are abrasive. Every maker says to run a hardened steel nozzle. The Bambu Lab X2D ships with hardened steel nozzles and gears (per third-party spec write-ups of Bambu's sheet), which is a nice fit. Carbon-fiber printing on a brass nozzle will wear it out fast. Listing: about $18 on Dec 5, 2026. On Dec 29, 2026 the Amazon listing showed 4.7 stars from 403 ratings.
 
 ## Comparison table
 
@@ -97,9 +97,9 @@ Another direct option is <a href="https://overture3d.com/products/overture-high-
 | [Bambu PETG](amz:B0GS568LQ1) | PETG | about $21 | 4.6 (1,629 ratings) | RFID and profiles |
 | [Elegoo PETG](amz:B0D41Y3WWZ) | PETG | about $13 | 4.6 (588 ratings) | Budget PETG |
 | [SUNLU PETG](amz:B0DJS3PJVX) | PETG | about $14 | see listing | Cheapest PETG |
-| [Elegoo PETG-CF](amz:B0F37YCK6K) | PETG-CF | about $18 | 4.7 (4,567 ratings) | Stiff brackets, hardened nozzle only |
+| [Elegoo PETG-CF](amz:B0F37YCK6K) | PETG-CF | about $18 | 4.7 (403 ratings, Dec 29, 2026) | Stiff brackets, hardened nozzle only |
 
-Prices and star ratings are what we saw on the listings in Dec 2026. They change daily and vary by color and pack size.
+The prices and Amazon star ratings in this table and in the original product notes are from the Amazon listings on Dec 5, 2026, except where a line gives another date. They change daily and vary by color and pack size. See the Dec 29, 2026 price refresh at the top for newer prices.
 
 ## What decides whether a part survives
 
@@ -111,7 +111,7 @@ Prices and star ratings are what we saw on the listings in Dec 2026. They change
 
 **Add walls, not infill.** For most functional parts, extra perimeters do more than denser infill.
 
-**Look at ASA for sun.** Published comparisons put ASA's heat deflection near 93 to 100 °C and say it's the better choice in direct sun, but it warps more and needs an enclosed printer and ventilation. The X2D is an enclosed printer with an active heated chamber (up to 65 °C per Bambu), so it's the kind of machine that can handle it. We haven't covered ASA picks here yet.
+**Look at ASA for sun.** Published comparisons put ASA's heat deflection near 93 to 100 °C and say it's the better choice in direct sun, but it warps more and needs an enclosed printer and ventilation. The X2D is an enclosed printer with an active heated chamber (up to 65 °C per Bambu), so it's the kind of machine that can handle it. For specific ASA spools and other heat-resistant materials, see [best ABS, ASA and engineering filaments](../best-abs-asa-engineering-filament-bambu-x2d/).
 
 If you're still choosing a printer for ASA and other engineering filaments and want an alternative to Bambu, QIDI is another brand with enclosed, heated-chamber machines. QIDI lists second-generation active chamber heating up to 65 °C on both the Plus4 and the Q2, and a nozzle rated up to 370 °C on the Q2 and the Plus4. See <a href="https://www.awin1.com/cread.php?awinmid=33397&amp;awinaffid=3178543&amp;ued=https%3A%2F%2Fus.qidi3d.com%2F" rel="sponsored noopener" target="_blank">QIDI's US store</a>. That's from QIDI's published specs, not hands-on testing.
 
@@ -119,4 +119,4 @@ If you're still choosing a printer for ASA and other engineering filaments and w
 
 If you just want parts that work: **Polymaker PETG or Bambu PETG for anything that gets warm or knocked around, and Bambu PLA Basic or eSUN PLA for indoor stuff.** Buy a dryer before you buy a fifth brand of filament. For keeping spools dry between prints, see [filament storage](../best-filament-storage-boxes-vacuum-bags/). And keep your PLA out of the truck. If you're new to printing and just want cheap PLA to learn on, see [best cheap PLA filament for beginners](../best-cheap-pla-filament-for-beginners/).
 
-For flexible parts like gaskets, feet and phone cases, see [best TPU filament for flexible prints](../best-tpu-filament-flexible-prints/).
+This guide is about choosing filament for parts that need to hold up. For decorative prints with a flat finish, see [best matte PLA filament](../best-matte-pla-filament/). For flexible parts like gaskets, feet and phone cases, see [best TPU filament for flexible prints](../best-tpu-filament-flexible-prints/).

@@ -7,7 +7,7 @@ updated: 2026-12-29
 ---
 I own a Honda EU3000iS. I've used it on a fishing boat, and it can power the house if the power goes out in a storm. You can read my take in the [hands-on review](../honda-eu3000is-inverter-generator/). This post covers the stuff that goes with it.
 
-**Read this first:** the picks below are research, not things I've tested. Specs and part numbers come from Honda's [EU3000iS owner's manual](https://cdn.powerequipment.honda.com/pe/pdf/manuals/00X31ZT76340.pdf) and [generator accessories catalog](https://cdn.powerequipment.honda.com/pe/pdf/Accessories/generators.pdf). Buyer feedback comes from Amazon's review summaries on each listing. Prices are what we saw on **Dec 15, 2026** and will move.
+**Read this first:** the picks below are research, not things I've tested. Specs and part numbers come from Honda's [EU3000iS owner's manual](https://cdn.powerequipment.honda.com/pe/pdf/manuals/00X31ZT76340.pdf) and [generator accessories catalog](https://cdn.powerequipment.honda.com/pe/pdf/Accessories/generators.pdf). Buyer feedback comes from Amazon's review summaries on each listing. Prices and Amazon star ratings are what we saw on **Dec 15, 2026** and will move.
 
 Price refresh (Dec 29, 2026): the Honda standard cover was $29.48, the Honda heavy-duty cover $45.68, the budget cover $16.99, the tune-up kit $24.95, STA-BIL 360 Marine $13.26, the L5-30P to TT-30R adapter $14.99 and the wheel kit $139.99. The Honda 10W-30 quart had no featured offer, with new offers from $20.95 from third-party sellers. The Honda EU3000iS generator listing also had no featured offer, with new offers from $2,399.00.
 
@@ -87,3 +87,5 @@ Going by the manual, not by testing:
 The first four come to roughly $70 at the prices we saw.
 
 [See the Honda EU3000iS on Amazon](amz:B08YJ1LDX7)
+
+This page covers add-ons for a Honda EU3000iS you already own. If you're still choosing a generator, see [best 3000W–4000W inverter generators compared with the Honda EU3000iS](../best-3000w-inverter-generators-vs-honda-eu3000is/).

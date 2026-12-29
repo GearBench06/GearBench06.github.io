@@ -173,12 +173,14 @@ RELATED = {
 
 # Top buying guides for the homepage "Start here" section (hands-on reviews are listed first, automatically).
 START_HERE_GUIDES = [
+    "best-beginner-3d-printers-under-500",
     "best-pla-petg-filament-functional-parts",
-    "best-filament-dryers",
-    "best-work-boots-asphalt-paving",
     "dewalt-vs-milwaukee-impact-driver",
-    "best-heavy-duty-jump-starters",
-    "best-3000w-inverter-generators-vs-honda-eu3000is",
+    "best-dewalt-milwaukee-combo-kits",
+    "best-boat-trailer-accessories",
+    "best-life-jackets-for-ski-boat",
+    "best-work-boots-asphalt-paving",
+    "best-safety-glasses-road-construction-work",
 ]
 
 # Explicit ItemList entries for roundups whose products aren't in one comparison table.
@@ -203,19 +205,6 @@ ITEMLIST_OVERRIDES = {
         "HysiPrui double-sided textured PEI plate",
         "SAHVAIM smooth and textured PEI plate",
         "Bambu Lab liquid glue",
-    ],
-    "boat-winterizing-supplies-inboard-ski-boat": [
-        "Sta-Bil 360 Marine, 32 oz",
-        "Star Tron Enzyme Fuel Treatment, 32 oz",
-        "Sea Foam SF-16, 16 oz, 3-pack",
-        "Splash RV & Marine antifreeze, 1 gallon",
-        "Splash RV/Marine, 2 x 1 gallon",
-        "RecPro RV antifreeze, 2 x 1 gallon",
-        "Prime Guard -50°F RV & Marine, 6 gallons",
-        "Quicksilver Storage Seal fogging oil, 12 oz",
-        "Powerbuilt 6.3 qt extractor",
-        "WORKPRO 6.5L pneumatic/manual extractor",
-        "Battery Tender Plus 1.25 amp",
     ],
     "dewalt-vs-milwaukee-impact-driver": [
         "DeWalt DCF887B",

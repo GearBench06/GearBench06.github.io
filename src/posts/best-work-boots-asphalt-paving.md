@@ -29,7 +29,7 @@ A BootsGuru guide to asphalt boots explains the common rating this way: HRO (hea
 
 ## Quick picks
 
-| Boot | Toe | Heat claim | Amazon price seen | Stars seen |
+| Boot | Toe | Heat claim | Amazon price seen | Amazon stars (Dec 5, 2026) |
 |---|---|---|---|---|
 | [Timberland PRO Pit Boss 6"](amz:B0CVNMR1HS) | Steel | "Heat-, oil-, slip-, and abrasion-resistant" outsole (Timberland), EH | about $112-160 by size | 4.3 |
 | [KEEN Utility Cincinnati 6" waterproof](amz:B07VFPWPNG) | Composite/carbon (check listing) | Outsole rated to 572 °F (300 °C) by KEEN (per Maisano) | not captured (varies by size/color) | 4.2 |

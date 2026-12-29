@@ -7,7 +7,7 @@ updated: 2026-12-28
 ---
 Will is working on a 1978 Correct Craft Ski Tique and a 1985 Ski Nautique, and old fiberglass boats have one problem in common: dull, chalky gelcoat. This is the research version of how people bring it back, plus three products that cover the steps. Prices are at time of writing (Dec 2026), and all three products were rechecked on Dec 28, 2026.
 
-**Read this first:** these are researched picks. The process comes from published guides (cited below); the product details come from the Amazon listings. If your boat has cracked, flaking or crazed gelcoat, none of this applies, and you need a pro to look at it.
+**Read this first:** these are researched picks. The process comes from published guides (cited below); the product details and ratings come from the Amazon listings as seen on Dec 5, 2026, with newer ratings in the Dec 28, 2026 refresh notes. If your boat has cracked, flaking or crazed gelcoat, none of this applies, and you need a pro to look at it.
 
 ## The order that comes up everywhere
 
@@ -37,7 +37,7 @@ This is the part to be careful with. FastPlus warns that wet sanding removes gel
 
 ## Quick picks
 
-| Step | Product | Key spec from the listing | Rating on listing |
+| Step | Product | Key spec from the listing | Amazon rating (Dec 5, 2026; newer counts below) |
 |---|---|---|---|
 | Stain removal | [TotalBoat White Knight Fiberglass Stain Remover, 15 oz](amz:B01CYOEO56) | Non-abrasive gel, sits 10-15 minutes then rinse | 4.2 stars, 239 ratings |
 | Oxidation removal | [Meguiar's M49 Heavy Duty Oxidation Remover, 16 oz](amz:B0000AY4YX) | Diminishing abrasives plus feeder oils; hand or DA polisher | 4.4 stars, 5,679 ratings |

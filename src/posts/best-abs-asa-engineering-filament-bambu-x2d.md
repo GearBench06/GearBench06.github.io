@@ -23,7 +23,7 @@ Before buying spools, two spec tables from Bambu Lab matter a lot:
 
 ## Quick picks at a glance (Amazon, Dec 22, 2026)
 
-| Filament | Material | Weight | Amazon price (Dec 22, 2026) | Amazon stars seen | AMS 2 Pro feeding (per Bambu) |
+| Filament | Material | Weight | Amazon price (Dec 22, 2026) | Amazon stars (Dec 22, 2026) | AMS 2 Pro feeding (per Bambu) |
 |---|---|---|---|---|---|
 | [Polymaker PolyLite ABS](amz:B09DKQR8HD) | ABS | 1 kg | $17.09 | 4.5 (1,738) | Supported (check spool rims) |
 | [SUNLU ABS](amz:B07XF5KM74) | ABS | 1 kg | $14.39 | 4.4 (1,914) | Supported |
