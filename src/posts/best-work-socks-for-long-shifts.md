@@ -3,11 +3,11 @@ category: work-boots-gear
 order: 07
 description: Researching work socks for 10-hour days in safety-toe boots: why fiber matters more than brand, what the maker specs say, and how two Carhartt packs on Amazon compare, with the Darn Tough and Thorlo option explained too.
 date: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-28
 ---
 Work socks are the cheapest upgrade in a boot setup and the one most people skip. Here's what the published specs and the Amazon listings say, so you can pick without buying five brands to find out.
 
-**Read this first:** these are researched picks. Prices and ratings are what I saw on the listings at time of writing (Dec 2026). Amazon prices on multipacks swing a lot by size and color.
+**Read this first:** these are researched picks. Prices and ratings are what I saw on the listings at time of writing (Dec 2026), and both Carhartt packs were rechecked on Dec 28, 2026 (see the refresh notes below). Amazon prices on multipacks swing a lot by size and color.
 
 ## The one rule: fiber
 
@@ -24,7 +24,7 @@ That's a general rule of thumb from one guide, so treat it as that. It matches t
 
 ## Carhartt Force Midweight Crew, 3-pack: the cheap synthetic
 
-[This pack](amz:B09L9D5JTF) is the one with the numbers behind it: 26,917 ratings at 4.5 stars, and the listing's breakdown shows 72% of ratings at 5 stars and 4% at 1 star. The Amazon price we saw was about $4.25 a pair for one size (3 pairs, so roughly $12.74 for the pack). It varies by size and color.
+[This pack](amz:B09L9D5JTF) is the one with the numbers behind it: 26,917 ratings at 4.5 stars, and the listing's breakdown shows 72% of ratings at 5 stars and 4% at 1 star. The Amazon price we saw was about $4.25 a pair for one size (3 pairs, so roughly $12.74 for the pack). It varies by size and color. Price refresh (Dec 28, 2026): the listing showed **$16.99** for the 3-pack (about $5.66 a pair), in stock, with 4.5 stars from 26,946 ratings.
 
 What Carhartt says: Force sweat-wicking technology, a heel pocket, heel, arch and toe cushioning, a mesh instep for ventilation, and ribbed channels. The fiber content is mostly recycled polyester, so it's on the right side of the "no cotton" rule.
 
@@ -36,7 +36,7 @@ One note on height: it's listed at 10 inches, which is a tall crew. A 6-inch boo
 
 [This one](amz:B09L9CXC3C) is built for safety-toe boots, with cushioning on the heel, arch, toe, instep and leg, Cordura in the high-wear areas and a 14-inch height. It's also 84% cotton, which is what we just said to avoid on long hot days.
 
-That doesn't mean it's wrong for everyone. It has 4.5 stars across 5,117 ratings, and Amazon's summary of the reviews says buyers like the thick cushioning and say it keeps their feet warm and dry through Midwest winters. The mixed side: some find it too tight above the ankle, some report holes after a month, and opinions on value are split. Our read: if you work in the cold and want padded socks, it's a reasonable budget option, but if your boots get hot and sweaty, you'll want the synthetic or merino. The price we saw was about $9 for the pack at one size, though that varied.
+That doesn't mean it's wrong for everyone. It has 4.5 stars across 5,117 ratings, and Amazon's summary of the reviews says buyers like the thick cushioning and say it keeps their feet warm and dry through Midwest winters. The mixed side: some find it too tight above the ankle, some report holes after a month, and opinions on value are split. Our read: if you work in the cold and want padded socks, it's a reasonable budget option, but if your boots get hot and sweaty, you'll want the synthetic or merino. The price we saw was about $9 for the pack at one size, though that varied. Price refresh (Dec 28, 2026): the listing showed **$17.99** for the 2-pack, in stock, with 4.5 stars from 5,128 ratings.
 
 ## The merino option we can't link
 

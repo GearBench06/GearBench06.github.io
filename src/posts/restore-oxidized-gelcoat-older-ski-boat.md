@@ -3,9 +3,9 @@ category: boat-lake
 order: 08
 description: A research guide to bringing dull, chalky gelcoat back on a 30 to 50 year old fiberglass boat: the order to do it in, when not to wet sand, and three products compared on specs and Amazon buyer feedback.
 date: 2026-12-05
-updated: 2026-12-05
+updated: 2026-12-28
 ---
-Will is working on a 1978 Correct Craft Ski Tique and a 1985 Ski Nautique, and old fiberglass boats have one problem in common: dull, chalky gelcoat. This is the research version of how people bring it back, plus three products that cover the steps. Prices are at time of writing (Dec 2026).
+Will is working on a 1978 Correct Craft Ski Tique and a 1985 Ski Nautique, and old fiberglass boats have one problem in common: dull, chalky gelcoat. This is the research version of how people bring it back, plus three products that cover the steps. Prices are at time of writing (Dec 2026), and all three products were rechecked on Dec 28, 2026.
 
 **Read this first:** these are researched picks. The process comes from published guides (cited below); the product details come from the Amazon listings. If your boat has cracked, flaking or crazed gelcoat, none of this applies, and you need a pro to look at it.
 
@@ -45,13 +45,13 @@ This is the part to be careful with. FastPlus warns that wet sanding removes gel
 
 ## TotalBoat White Knight Fiberglass Stain Remover
 
-[This gel](amz:B01CYOEO56) is for the yellow and brown waterline or exhaust stains that no amount of polishing fixes. Per the listing: apply a thin layer, let it sit 10 to 15 minutes, scrub with a soft brush or sponge, rinse, and repeat once if needed. It says it's non-abrasive and made in the USA. We saw it at about $16.99, with 4.2 stars on 239 ratings, and 67% of those ratings are 5 stars and 10% are 1 star.
+[This gel](amz:B01CYOEO56) is for the yellow and brown waterline or exhaust stains that no amount of polishing fixes. Per the listing: apply a thin layer, let it sit 10 to 15 minutes, scrub with a soft brush or sponge, rinse, and repeat once if needed. It says it's non-abrasive and made in the USA. We saw it at about $16.99, with 4.2 stars on 239 ratings, and 67% of those ratings are 5 stars and 10% are 1 star. Price refresh (Dec 28, 2026): still **$16.99**, in stock, with 4.2 stars from 242 ratings.
 
 Buyer feedback is mixed on the core job. Of 68 people who mention effectiveness, 48 are positive and 20 negative. Some say it takes brown waterline stains off with little scrubbing. Others say it doesn't remove much or doesn't lighten hulls. One reviewer said it shipped with a loose cap, and another used it on a bathtub and wasn't impressed. Our read: worth a try on tannin and waterline staining, but test it first, because ten percent of buyers gave it one star.
 
 ## Meguiar's M49 Heavy Duty Oxidation Remover
 
-[M49](amz:B0000AY4YX) is the well-known one. The listing describes it as a diminishing-abrasive compound with feeder oils, usable by hand or with a dual action polisher, with a rotary buffer as an option for a more aggressive cut. It's listed at 1500 grit. It's rated 4.4 stars on 5,679 ratings. We didn't capture a clean price. The listing also shows a newer version at 4.3 stars on 190 ratings.
+[M49](amz:B0000AY4YX) is the well-known one. The listing describes it as a diminishing-abrasive compound with feeder oils, usable by hand or with a dual action polisher, with a rotary buffer as an option for a more aggressive cut. It's listed at 1500 grit. It's rated 4.4 stars on 5,679 ratings. We didn't capture a clean price. The listing also shows a newer version at 4.3 stars on 190 ratings. Price refresh (Dec 28, 2026): **$14.97**, in stock, with 4.4 stars from 5,703 ratings.
 
 The review pattern is useful because it's honest about limits. Amazon's summary of reviews says buyers find it effective and many report a showroom shine, with mixed opinions on removing it (41 positive and 35 negative of 76 who mention it). Of 216 mentioning oxidation removal, 174 are positive and 42 negative. The negative reviews include one saying it didn't work on heavy oxidation on a red RV, and another that described it as little more than a gentle polishing compound that takes hours to cut through heavy oxidation. One boat owner wrote that their heavily oxidized boat got its shine back.
 
@@ -59,7 +59,7 @@ Our read: M49 is a reasonable first step for light to moderate oxidation. If you
 
 ## Meguiar's M2501 Hybrid Ceramic All Surface Sealant
 
-[M2501](amz:B0DLC91T7Z) is the protection step. It's a spray, spread and wipe sealant that Meguiar's says is designed for fiberglass and gel coat and safe on paint, metal, vinyl and glass. It's listed with 4.5 stars on 451 ratings, and around $11.04 for the 32 oz bottle when we looked.
+[M2501](amz:B0DLC91T7Z) is the protection step. It's a spray, spread and wipe sealant that Meguiar's says is designed for fiberglass and gel coat and safe on paint, metal, vinyl and glass. It's listed with 4.5 stars on 451 ratings, and around $11.04 for the 32 oz bottle when we looked. Price refresh (Dec 28, 2026): still **$11.04**, in stock, with 4.5 stars from 469 ratings.
 
 Buyer feedback: 31 of 31 people mentioning ease of use are positive. Shine gets 32 positive out of 38. The mixed spot is streaking. 17 positive and 8 negative of 25. The product listing itself says that using more than you need can cause streaking. One reviewer who used it on gelcoat said it applied easily with phenomenal beading but that durability was still unproven. Another said it doesn't repel water as well as a more expensive wax.
 

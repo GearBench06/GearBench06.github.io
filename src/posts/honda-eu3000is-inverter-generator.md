@@ -4,7 +4,7 @@ type: hands-on
 order: 03
 description: I own a Honda EU3000iS and it's been reliable, from a fishing boat to powering the house in a storm. My take, plus Honda's specs and the Amazon price.
 date: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-28
 photos: honda-eu3000is-generator.jpg|Will's red Honda EU3000is inverter generator strapped down on a trailer
 ---
 I own the [Honda EU3000iS](amz:B08YJ1LDX7) inverter generator, a 3000 watt unit with electric start.
@@ -34,6 +34,8 @@ This section is research, not something I measured. It comes from [Honda Power E
 ## Price (as of Dec 6, 2026)
 
 Honda lists it at $2,399 MSRP. The Amazon listing I'm linking showed $2,399 on Dec 6, 2026, shipped from a third-party seller (Jacks Small Engines), and it has a 4.1-star average on Amazon. The listing says it isn't available in California.
+
+Price refresh (Dec 28, 2026): the listing had no featured offer, but other sellers' new offers started at **$2,399.00**, the same as before.
 
 ## Who it's for
 

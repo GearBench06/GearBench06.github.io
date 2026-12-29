@@ -51,6 +51,9 @@ IMAGES = {
     "best-3000w-inverter-generators-vs-honda-eu3000is": ("hero-honda-eu3000is", "Will's red Honda EU3000is inverter generator strapped down on a trailer"),
     "honda-eu3000is-inverter-generator": ("hero-honda-eu3000is", "Will's red Honda EU3000is inverter generator strapped down on a trailer"),
     "bambu-lab-x2d-and-ams-2-pro": ("hero-x2d-ams", "Will's Bambu Lab AMS 2 Pro loaded with four spools of filament on top of his X2D"),
+    "dewalt-vs-milwaukee-heated-jackets": ("impact-drivers", "Illustration of two cordless impact drivers on a workbench with a socket set and a bag of screws"),
+    "best-filament-storage-boxes-vacuum-bags": ("filament-dryers", "Illustration of a clear storage box filament dryer holding an orange spool, next to a stack of spools"),
+    "best-insulated-work-gloves-cold-weather": ("work-socks", "Illustration of a stack of folded work socks beside a pair of leather work boots on a wooden bench"),
     "best-abs-asa-engineering-filament-bambu-x2d": ("hero-x2d-ams", "Will's Bambu Lab AMS 2 Pro loaded with four spools of filament on top of his X2D"),
 }
 PHOTO_HEROES = {"viking-3400-peak-amp-jump-starter", "best-heavy-duty-jump-starters", "bosch-live-data-plus-obd-scanner", "honda-eu3000is-inverter-generator", "honda-eu3000is-accessories", "bambu-lab-x2d-and-ams-2-pro", "best-abs-asa-engineering-filament-bambu-x2d", "best-3000w-inverter-generators-vs-honda-eu3000is"}

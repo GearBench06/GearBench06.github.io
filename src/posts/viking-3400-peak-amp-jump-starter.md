@@ -4,7 +4,7 @@ type: hands-on
 order: 01
 description: I own the Viking 3400 peak amp 12V/24V jump starter and use it on everything from mowers to buses. My take, plus the maker's specs and where it's actually sold.
 date: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-28
 photos: viking-3400-jump-starter.jpg|Will's red Viking 3400 peak amp 12 volt / 24 volt jump starter with its clamps and charge cord
 ---
 This is the Viking 3400 peak amp, 12 volt / 24 volt jump starter I own. Viking is Harbor Freight's brand, and I couldn't find the jump starter itself on Amazon, so there's no Amazon link for it on this page. The one thing Amazon does sell for it, a replacement charge cord, is further down.
@@ -47,6 +47,6 @@ Going by the specs, not by my testing: it's a shop, farm or service-truck unit. 
 
 ## Replacement charge cord (an accessory, not the jump starter)
 
-Amazon sells aftermarket charge cords that list the 57084 as compatible. I haven't bought or used one. The listing I'm linking is the SKKSource 6-foot cord, $12.98 as of Dec 6, 2026, and its listing says UL listed. It isn't Viking's own part, so check the plug against yours before you order.
+Amazon sells aftermarket charge cords that list the 57084 as compatible. I haven't bought or used one. The listing I'm linking is the SKKSource 6-foot cord, $12.98 as of Dec 6, 2026, and its listing says UL listed. It isn't Viking's own part, so check the plug against yours before you order. Price refresh (Dec 28, 2026): the SKKSource cord was **$9.98**, in stock, with 4.6 stars from 69 ratings.
 
 [Check price on the replacement charge cord on Amazon](amz:B0CCDJ852Z)
