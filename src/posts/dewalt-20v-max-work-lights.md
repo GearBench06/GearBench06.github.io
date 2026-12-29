@@ -3,11 +3,13 @@ category: tools
 order: 03
 description: A research comparison of three DeWalt battery work lights that run on the 20V MAX pack you already own: the small DCL044, the 2,000-lumen DCL077B and the DCL045B hood light, with specs and what Amazon buyers say.
 date: 2026-12-05
-updated: 2026-12-11
+updated: 2026-12-29
 ---
 If you already own DeWalt 20V MAX batteries, a bare-tool work light is one of the cheaper ways to put them to use. DeWalt makes a lot of them, so here's a spec and feedback comparison of three that cover three different jobs: a small clip-on light, a general-purpose task light, and a hood light for under a truck or machine.
 
-**Read this first:** these are researched picks. Specs below come from the Amazon listings and DeWalt's descriptions on them. We last checked prices, stock and ratings on **Dec 11, 2026**. I carry a DeWalt DCL043 flashlight, but that's not one of the three here and this isn't a review of it. All three are "bare tool" listings, meaning battery and charger are not included.
+**Read this first:** these are researched picks. Specs below come from the Amazon listings and DeWalt's descriptions on them. We last checked prices, stock and ratings on **Dec 11, 2026**.
+
+Price refresh (Dec 29, 2026): the DCL044 was $53.59 (list $59.00), in stock, sold by a third-party seller (Household Trends) and shipped by Amazon. The DCL077B was $89.89, in stock, sold by Amazon.com. The DCL045B hood light had no new featured offer: the featured offer was a used "Very Good" one from Amazon Resale at $120.45, and new offers from third-party sellers started at $231.74. I carry a DeWalt DCL043 flashlight, but that's not one of the three here and this isn't a review of it. All three are "bare tool" listings, meaning battery and charger are not included.
 
 ## Quick comparison
 
@@ -62,4 +64,4 @@ Our read: only worth it if you work under hoods often, since it costs well over 
 
 We didn't include the larger tower-style lights because we couldn't find clean Amazon listings to verify. If you want to see one covered, we'll look.
 
-Related: if you're thinking about the rest of the DeWalt platform, read our [DeWalt vs Milwaukee impact driver comparison](../dewalt-vs-milwaukee-impact-driver/). For headlamps and flashlights you wear on a night shift, see [headlamps and flashlights for night-shift road work](../best-headlamps-flashlights-night-shift-road-work/).
+Related: if you're thinking about the rest of the DeWalt platform, read our [DeWalt vs Milwaukee impact driver comparison](../dewalt-vs-milwaukee-impact-driver/). For headlamps and flashlights you wear on a night shift, see [headlamps and flashlights for night-shift road work](../best-headlamps-flashlights-night-shift-road-work/). If you don't own DeWalt or Milwaukee batteries yet, see [best DeWalt and Milwaukee combo kits](../best-dewalt-milwaukee-combo-kits/).

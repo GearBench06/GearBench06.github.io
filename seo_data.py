@@ -3,6 +3,15 @@
 # The visible H1 and the URL slug never change. Edit here, then run python3 build.py.
 
 SEO = {
+    "best-dewalt-milwaukee-combo-kits": (
+        "Best DeWalt 20V and Milwaukee M18 Combo Kits",
+        "Best DeWalt 20V MAX and Milwaukee M18 combo kits: drill and impact driver sets from 2 to 7 tools compared on batteries, brushless motors and price."),
+    "best-high-vis-rain-jackets-road-crews": (
+        "Best High-Vis Rain Jackets for Road Crews",
+        "Best high-vis rain jackets for road crews: TICONN, JORESTECH, Ergodyne and Pioneer ANSI Class 3 jackets compared on lining, hood and Amazon price."),
+    "best-tpu-filament-flexible-prints": (
+        "Best TPU Filament for Flexible 3D Prints",
+        "Best TPU filament for flexible 3D prints: Geeetech, ELEGOO, SUNLU and OVERTURE 95A TPU compared on settings, drying advice, reviews and Amazon price."),
     "best-heated-socks-for-work": (
         "Best Heated Socks for Work: Rechargeable Picks",
         "Best heated socks for work: Black Squid, PEKWZIZ and SNOW DEER rechargeable socks compared on battery claims, heat settings, sizes and Amazon prices."),
@@ -97,6 +106,9 @@ SEO = {
 
 # Related guides shown at the end of each post (3-4 links), matched by topic.
 RELATED = {
+    "best-dewalt-milwaukee-combo-kits": ["dewalt-vs-milwaukee-impact-driver", "dewalt-20v-max-work-lights", "best-cordless-tire-inflators", "dewalt-vs-milwaukee-heated-jackets"],
+    "best-high-vis-rain-jackets-road-crews": ["best-headlamps-flashlights-night-shift-road-work", "best-work-boots-asphalt-paving", "dewalt-vs-milwaukee-heated-jackets", "best-insulated-work-gloves-cold-weather"],
+    "best-tpu-filament-flexible-prints": ["best-pla-petg-filament-functional-parts", "best-filament-dryers", "best-filament-storage-boxes-vacuum-bags", "bambu-lab-x2d-nozzle-hotend-build-plate-guide"],
     "best-heated-socks-for-work": ["best-work-socks-for-long-shifts", "dewalt-vs-milwaukee-heated-jackets", "best-insulated-work-gloves-cold-weather", "best-work-boots-asphalt-paving"],
     "best-truck-roadside-emergency-kits": ["best-heavy-duty-jump-starters", "viking-3400-peak-amp-jump-starter", "best-cordless-tire-inflators", "best-battery-maintainers-boats-trucks-winter"],
     "best-ski-boat-covers-winter-storage": ["boat-winterizing-supplies-inboard-ski-boat", "best-battery-maintainers-boats-trucks-winter", "restore-oxidized-gelcoat-older-ski-boat", "ski-rope-and-dock-lines-small-boat"],

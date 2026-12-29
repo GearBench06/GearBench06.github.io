@@ -3,9 +3,11 @@ category: work-boots-gear
 order: 08
 description: A research guide to headlamps, flashlights and wearable safety lights for night paving and milling crews: Milwaukee, Klein, Streamlight, Black Diamond and Guardian Angel compared on lumens, runtime, IP rating and what Amazon buyers say.
 date: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-29
 ---
 Will runs a milling crew on night shift, and a light is part of the uniform: one to see what you're doing, and one so the trucks and rollers can see you. This is a research roundup of the lights that keep coming up for night road work: hard hat headlamps, a handheld, and a wearable safety beacon. Prices are what we saw on **Dec 11, 2026** and will move.
+
+Price refresh (Dec 29, 2026): we rechecked every Amazon listing on this page. The old Storm 500-R link (B0GT6LRNP7) now opens a Storm 450 listing, so we replaced it with the live Storm 500-R listing, which was $69.88, in stock, sold by Black Diamond and shipped by Amazon. The Milwaukee 2115-21 had no featured offer, with new offers from $94.59 from third-party sellers. The Klein 56062 was $29.97, the Streamlight Bandit Pro $30.99, the Storm 450 $69.95, the Streamlight ProTac HL-X USB $97.00 and the Guardian Angel Elite $114.99.
 
 **Read this first:** these are researched picks, not hands-on reviews. Specs come from the makers and the Amazon listings. Buyer feedback comes from Amazon's review summaries on each listing. Will carries a DeWalt DCL043 flashlight on the job. It isn't one of the picks here, and we haven't tested the lights below. A light is not a substitute for your high-vis vest, your site's traffic control plan, or your employer's PPE rules.
 
@@ -26,7 +28,7 @@ We looked for lights that make sense on a road crew at 2 a.m., not on a hiking t
 | [Milwaukee 2115-21 Low-Profile Headlamp](amz:B087QKMN4H) | Hard hat headlamp | 600 lumens | 2 hrs (28+ hrs on Eco) | IP54 | about $80 (third-party seller) |
 | [Klein Tools 56062 Headlamp/Worklight](amz:B089CHFBL3) | Hard hat headlamp + magnet | 300 lumens | 4 hrs (14 hrs flood) | IP54 | about $28 |
 | [Streamlight Bandit Pro](amz:B07NDBFGS3) | Cap/strap headlamp | 180 lumens | 4.5 hrs (21 hrs low) | IPX4 | about $31 |
-| [Black Diamond Storm 500-R](amz:B0GT6LRNP7) | Strap headlamp | 500 lumens | 7 hrs | IP67 | about $75 (third-party seller) |
+| [Black Diamond Storm 500-R](amz:B0GT7GB7QB) | Strap headlamp | 500 lumens | 7 hrs | IP67 | about $75 (third-party seller) |
 | [Streamlight ProTac HL-X USB](amz:B079DDC5C6) | Handheld flashlight | 1,300 lumens | see listing | IPX7 | about $98 |
 | [Guardian Angel Elite](amz:B0763TY19V) | Wearable safety beacon | 800 lumens (listing) | up to 150 hrs (maker, mode not stated) | IP68 | about $115 (third-party seller) |
 
@@ -58,13 +60,13 @@ Our read: a good second light for close work, like looking at a teeth drum, read
 
 ## Black Diamond Storm 500-R: the waterproof one
 
-[The Storm 500-R](amz:B0GT6LRNP7) is a camping and climbing headlamp, but its IP67 rating is the toughest of the headlamps here: dust-tight and tested underwater at 1 meter for 30 minutes. Black Diamond lists 500 lumens, a 120-meter beam, 7 hours on high, 19 on medium, a 2,400 mAh battery that charges by micro-USB, brightness memory, a lockout so it doesn't turn on in your pocket, and red, green and blue night modes. The listing gives 3.2 oz and a 3-year warranty. It's a strap headlamp, not a hard hat clip-on, so it goes over the hat or on a bare head.
+[The Storm 500-R](amz:B0GT7GB7QB) is a camping and climbing headlamp, but its IP67 rating is the toughest of the headlamps here: dust-tight and tested underwater at 1 meter for 30 minutes. Black Diamond lists 500 lumens, a 120-meter beam, 7 hours on high, 19 on medium, a 2,400 mAh battery that charges by micro-USB, brightness memory, a lockout so it doesn't turn on in your pocket, and red, green and blue night modes. The listing gives 3.2 oz and a 3-year warranty. It's a strap headlamp, not a hard hat clip-on, so it goes over the hat or on a bare head.
 
-If you'd rather run AAA batteries, the [Storm 450](amz:B0GT7JLZ3B) is the AAA version: 450 lumens, also IP67. It takes three AAAs (included) or Black Diamond's BD 1500 rechargeable pack, sold separately. It was about $55, sold by Black Diamond and shipped by Amazon.
+If you'd rather run AAA batteries, the [Storm 450](amz:B0GT7JLZ3B) is the AAA version: 450 lumens, also IP67. It takes three AAAs (included) or Black Diamond's BD 1500 rechargeable pack, sold separately. It was about $55, sold by Black Diamond and shipped by Amazon. On Dec 29, 2026 it was $69.95.
 
 What buyers say: there isn't much feedback on this newer listing yet. On an older Storm 500-R listing, Amazon's summary said buyers like the brightness and modes and call the recharge feature a game changer. One buyer said it wasn't as bright as they expected. That's thin, so treat it as thin.
 
-Our read: worth a look if rain is your problem. About $75 from a third-party seller.
+Our read: worth a look if rain is your problem. About $75 from a third-party seller on Dec 11, 2026. On Dec 29, 2026 the Storm 500-R was $69.88, sold by Black Diamond and shipped by Amazon.
 
 ## Streamlight ProTac HL-X USB: the handheld
 
@@ -105,4 +107,4 @@ Rechargeable is cheaper over a season of nights. AAA (like the Storm 450) means 
 **What does IP54 vs IP67 mean in the rain?**
 IP54 is dust-protected and handles splashing water. IP67 and IP68 are dust-tight and rated for submersion. For a steady rain on a hard hat, IP54 is generally enough. IP67 matters if the light is going to get soaked or dropped in a puddle.
 
-Related: [work boots for asphalt and paving crews](../best-work-boots-asphalt-paving/), [work socks for long shifts](../best-work-socks-for-long-shifts/), and [DeWalt 20V MAX work lights compared](../dewalt-20v-max-work-lights/).
+Related: [work boots for asphalt and paving crews](../best-work-boots-asphalt-paving/), [work socks for long shifts](../best-work-socks-for-long-shifts/), and [DeWalt 20V MAX work lights compared](../dewalt-20v-max-work-lights/). For rain on a road crew, see [best high-vis rain jackets for road crews](../best-high-vis-rain-jackets-road-crews/).

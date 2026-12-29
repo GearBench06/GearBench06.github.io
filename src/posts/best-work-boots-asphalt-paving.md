@@ -79,3 +79,5 @@ We went looking for real feedback from paving crews and didn't find enough indep
 ## Bottom line
 
 Nobody gets to say a boot is safe on hot mix based on a blog post. Pick a safety toe your employer approves, a wedge sole with a stated heat rating, and size it with the socks you'll actually wear. We'd start with the Pit Boss for price and the KEEN for the published heat number, then check the exact listing for your size. On socks, see [our guide to work socks](../best-work-socks-for-long-shifts/). For cold-weather shifts, see [insulated work gloves](../best-insulated-work-gloves-cold-weather/), and for the side-zip boots I wear myself, my [5.11 ATAC 2.0 review](../511-atac-2-0-8-side-zip/).
+
+For wet shifts, see [best high-vis rain jackets for road crews](../best-high-vis-rain-jackets-road-crews/).

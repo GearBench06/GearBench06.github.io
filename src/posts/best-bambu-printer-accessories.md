@@ -3,11 +3,13 @@ category: 3d-printing
 order: 05
 description: A short, honest list of 3D printer add-ons worth buying for a Bambu Lab printer like the X2D: flush cutters, a caliper, a deburring tool, CA glue, hygrometers and heat-set inserts, plus what to skip.
 date: 2026-12-05
-updated: 2026-12-15
+updated: 2026-12-29
 ---
 A new Bambu printer comes with enough to start printing. What it doesn't come with is everything you reach for in the first month. This guide covers the add-ons that come up again and again, what each one is for, and what you can skip.
 
 I run a [Bambu Lab X2D](../bambu-lab-x2d-and-ams-2-pro/), so the X2D notes are in here, but almost everything applies to any Bambu printer (and most other FDM printers). These are researched picks, built from Bambu's own wiki and packing lists, a roundup of the tools owners keep next to their printers, forum threads and Amazon listings. Prices were last checked on Dec 15, 2026 and can change.
+
+Price refresh (Dec 29, 2026): we rechecked every Amazon listing on this page, and all were live and in stock. The WORKPRO flush cutters were $11.99, the General Tools caliper $37.39, the AFA deburring tool $11.99, Starbond CA glue $14.79, the Elmer's glue stick 12-pack $6.88, the hygrometer 6-pack $8.99, the heat-set insert kit $6.57 and ELEGOO PETG-CF $18.99.
 
 ## What's in the box
 

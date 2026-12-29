@@ -79,3 +79,5 @@ Budget filament comes vacuum sealed, and every listing above says to keep it dry
 - **Highest budget rating:** [ELEGOO PLA](amz:B0BM739JRF), about $14, on a cardboard spool.
 - **Labeled for faster printing:** [OVERTURE High Speed PLA](amz:B07PGY2JP1), about $14.
 - **Automatic settings on a Bambu printer:** [Bambu Lab PLA Basic](amz:B0CGQYRSNT), about $21.
+
+Once you're ready to try flexible filament, see [best TPU filament for flexible prints](../best-tpu-filament-flexible-prints/).

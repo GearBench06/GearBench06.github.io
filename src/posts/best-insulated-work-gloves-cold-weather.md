@@ -71,3 +71,5 @@ Wet gloves and boots are miserable the next morning. If you want a dryer for wet
 - **Cold plus impact protection:** [Mechanix ColdWork M-Pact insulated](amz:B08HSP3XML), about $37.
 
 For the rest of a cold-weather setup, see [best work socks for long shifts](../best-work-socks-for-long-shifts/) and [5.11 ATAC 2.0 boots](../511-atac-2-0-8-side-zip/).
+
+If rain is part of the cold, see [best high-vis rain jackets for road crews](../best-high-vis-rain-jackets-road-crews/).
