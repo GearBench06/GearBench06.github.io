@@ -3,11 +3,15 @@ category: 3d-printing
 order: 02
 description: Wet filament ruins prints. Here's what a filament dryer does, how hot it needs to get, and how the SUNLU S2 and S4, Creality Space Pi, Polymaker PolyDryer and eSUN eBOX compare, with current prices.
 date: 2026-12-05
-updated: 2026-12-25
+updated: 2027-01-01
 ---
 If your PETG is stringing like a spider web and your PLA pops and crackles in the nozzle, the plastic is probably wet, not bad. Filament soaks up moisture from the air, and the usual fix is a dedicated dryer.
 
-These are researched picks. I went through manufacturer specs, independent roundups and listings. Prices and star ratings below are what I saw on Dec 25, 2026 and can change.
+These are researched picks. I went through manufacturer specs, independent roundups and listings. Prices and star ratings below are what I saw on Dec 25, 2026 and can change. The quick comparison table was refreshed on Jan 1, 2027.
+
+Price refresh (Jan 1, 2027): we rechecked all eight Amazon listings, and every one still opens the intended dryer and showed in stock. The SUNLU S2 was $44.99, the SUNLU S1 Plus $38.99 (up from $32.29), the eSUN eBOX Lite $35.99, the Creality Space Pi SE $39.99 (list $44.99), the Polymaker PolyDryer $69.99, the Creality Space Pi Plus $89.00 for Prime members ($98.79 regular), the SUNLU S4 $116.99 and the Creality Space Pi X4 $159.00.
+
+If you run a Bambu AMS 2 Pro, it has its own 65 °C drying built in. See [AMS 2 Pro maintenance and drying settings](../bambu-ams-2-pro-maintenance-drying-ptfe-tubes/) before buying a separate dryer.
 
 ## Do you actually need one?
 
@@ -40,14 +44,14 @@ If you only print PLA out of fresh vacuum-sealed bags and finish the spool in a 
 
 | Dryer | Spools | Max temp (maker/roundup) | Price seen on Amazon | Stars seen |
 |---|---|---|---|---|
-| [SUNLU S2](amz:B09XMT9SVX) | 1 | 70 °C | $44.99 | 4.4 (595 ratings) |
-| [SUNLU S1 Plus](amz:B09HJL95RH) | 1 | see listing | $32.29 | 4.4 (1,423 ratings) |
-| [eSUN eBOX Lite](amz:B0969L64TT) | 1 | see listing | $35.99 | 4.4 (263 ratings) |
-| [Creality Space Pi SE](amz:B0GHTWQNR7) | 1 | 65 °C (listing) | $38.99 | 4.4 (104 ratings) |
-| [Polymaker PolyDryer](amz:B0CK1BX9G2) ([direct from Polymaker](poly)) | 1 (plus storage box) | see listing | $69.99 | 4.3 (1,589 ratings) |
-| [Creality Space Pi Plus](amz:B0D22D1L46) | 2 | 70 °C | $89.00 Prime member price ($98.79 regular) | 4.2 (436 ratings) |
-| [SUNLU S4](amz:B0CQJMV71Z) | 4 | 70 °C | $116.99 | 4.5 (578 ratings) |
-| [Creality Space Pi X4](amz:B0F7LTR3N7) | 4 (two chambers) | 85 °C | $159.00 | 4.6 (668 ratings) |
+| [SUNLU S2](amz:B09XMT9SVX) | 1 | 70 °C | $44.99 | 4.4 (614 ratings) |
+| [SUNLU S1 Plus](amz:B09HJL95RH) | 1 | see listing | $38.99 | 4.4 (1,454 ratings) |
+| [eSUN eBOX Lite](amz:B0969L64TT) | 1 | see listing | $35.99 | 4.4 (264 ratings) |
+| [Creality Space Pi SE](amz:B0GHTWQNR7) | 1 | 65 °C (listing) | $39.99 | 4.4 (111 ratings) |
+| [Polymaker PolyDryer](amz:B0CK1BX9G2) ([direct from Polymaker](poly)) | 1 (plus storage box) | see listing | $69.99 | 4.3 (1,602 ratings) |
+| [Creality Space Pi Plus](amz:B0D22D1L46) | 2 | 70 °C | $89.00 Prime member price ($98.79 regular) | 4.2 (450 ratings) |
+| [SUNLU S4](amz:B0CQJMV71Z) | 4 | 70 °C | $116.99 | 4.6 (584 ratings) |
+| [Creality Space Pi X4](amz:B0F7LTR3N7) | 4 (two chambers) | 85 °C | $159.00 | 4.6 (681 ratings) |
 
 ## The picks
 
@@ -59,7 +63,7 @@ The Amazon listing was $44.99 and showed 4.4 stars from 595 ratings on Dec 25, 2
 
 ### Cheapest options: SUNLU S1 Plus and eSUN eBOX Lite
 
-[SUNLU S1 Plus](amz:B09HJL95RH) is the older, cheaper box at $32.29. The listing describes a fan for faster drying and a 2-inch screen showing temperature, time and humidity. On Dec 25, 2026 it was in stock, with 4.4 stars from 1,423 ratings.
+[SUNLU S1 Plus](amz:B09HJL95RH) is the older, cheaper box. It was $32.29 on Dec 25 and $38.99 on Jan 1, 2027. The listing describes a fan for faster drying and a 2-inch screen showing temperature, time and humidity. On Dec 25, 2026 it was in stock, with 4.4 stars from 1,423 ratings.
 
 [eSUN eBOX Lite](amz:B0969L64TT) is a simple spool holder with a heater, $35.99 and 4.4 stars from 263 ratings on Dec 25, 2026. It was in stock. FilamentFinders describes it as best for keeping an already-dry spool warm while it prints. Another roundup lists the basic controls as the main con.
 

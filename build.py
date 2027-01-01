@@ -41,6 +41,7 @@ CAT_FEATURED = {'3d-printing': [('best-beginner-3d-printers-under-500', 'best be
 
 HOME_IMG = ("hero-home", "Illustration of a tidy garage workbench with a 3D printer, filament spools, cordless tools and work boots, with a lake and a vintage ski boat in the window")
 IMAGES = {
+    "bambu-ams-2-pro-maintenance-drying-ptfe-tubes": ("hero-x2d-ams", "Will's Bambu Lab AMS 2 Pro loaded with four spools of filament on top of his X2D"),
     "best-dewalt-milwaukee-batteries-chargers": ("impact-drivers", "Illustration of two cordless impact drivers on a workbench with a socket set and a bag of screws"),
     "best-3d-printer-enclosures-air-filters-abs-asa": ("bambu-accessories", "Illustration of an enclosed 3D printer on a workbench with a spool holder, build plate, scraper and printed parts"),
     "best-beginner-3d-printers-under-500": ("bambu-accessories", "Illustration of an enclosed 3D printer on a workbench with a spool holder, build plate, scraper and printed parts"),
@@ -87,7 +88,7 @@ IMAGES = {
     "best-work-pants-construction-road-work": ("asphalt-work-boots", "Illustration of a pair of rugged work boots on fresh asphalt with a road roller and traffic cones in the distance"),
     "best-abs-asa-engineering-filament-bambu-x2d": ("hero-x2d-ams", "Will's Bambu Lab AMS 2 Pro loaded with four spools of filament on top of his X2D"),
 }
-PHOTO_HEROES = {"viking-3400-peak-amp-jump-starter", "best-heavy-duty-jump-starters", "bosch-live-data-plus-obd-scanner", "honda-eu3000is-inverter-generator", "honda-eu3000is-accessories", "bambu-lab-x2d-and-ams-2-pro", "best-abs-asa-engineering-filament-bambu-x2d", "best-3000w-inverter-generators-vs-honda-eu3000is"}
+PHOTO_HEROES = {"bambu-ams-2-pro-maintenance-drying-ptfe-tubes", "viking-3400-peak-amp-jump-starter", "best-heavy-duty-jump-starters", "bosch-live-data-plus-obd-scanner", "honda-eu3000is-inverter-generator", "honda-eu3000is-accessories", "bambu-lab-x2d-and-ams-2-pro", "best-abs-asa-engineering-filament-bambu-x2d", "best-3000w-inverter-generators-vs-honda-eu3000is"}
 IMG_NOTE = "Illustration by Gear Bench, not a photo of the product."
 
 def img_tag(name, alt, depth, small=False, eager=False, cls=""):
