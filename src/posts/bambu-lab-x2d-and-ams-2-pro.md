@@ -4,7 +4,7 @@ type: hands-on
 order: 04
 description: I print on a Bambu Lab X2D with an AMS 2 Pro. My take on the printer, its heated chamber and multicolor printing, plus Bambu's specs and current prices.
 date: 2026-12-06
-updated: 2026-12-28
+updated: 2027-01-01
 photos: x2d-ams-2-pro.jpg|Will's Bambu Lab AMS 2 Pro loaded with four spools of filament on top of his X2D ; x2d-printing-chamber.jpg|Inside Will's Bambu Lab X2D during a tall blue print
 ---
 This is my Bambu Lab X2D 3D printer and the AMS 2 Pro that sits on top of it. I couldn't find an official Bambu Lab X2D listing on Amazon. The X2D listings I checked there looked like third-party resellers, and they showed as unavailable. So the printer links go to Bambu's own store, and the AMS 2 Pro links to Amazon, where Bambu Lab's store sells it.
@@ -51,6 +51,8 @@ This section is research, not something I measured. It comes from [Bambu Lab's X
 - Amazon: the AMS 2 Pro listing, sold by Bambu Lab Store, showed $259 and in stock
 
 Price refresh (Dec 28, 2026): Bambu's US store still listed the X2D at $799 (typical $899) and the AMS 2 Pro at $229 (typical $299). The AMS 2 Pro listing on Amazon showed **$245.00**, in stock, with 4.4 stars from 72 ratings.
+
+Price refresh (Jan 1, 2027): Bambu's US store still listed the X2D at $799 (typical $899) and the AMS 2 Pro at $229 (typical $299). The Amazon link still opens the AMS 2 Pro, which showed **$245.00**, in stock, sold by Bambu Lab Store, with 4.4 stars from 80 ratings.
 
 Bambu's prices move with sales, so check before you buy. Plain link to [the X2D on Bambu's US store](https://us.store.bambulab.com/products/x2d). That one isn't an Amazon link.
 

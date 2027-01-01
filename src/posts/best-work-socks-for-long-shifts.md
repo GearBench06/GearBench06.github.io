@@ -3,11 +3,13 @@ category: work-boots-gear
 order: 07
 description: Researching work socks for 10-hour days in safety-toe boots: why fiber matters more than brand, what the maker specs say, and how two Carhartt packs on Amazon compare, with the Darn Tough and Thorlo option explained too.
 date: 2026-12-05
-updated: 2026-12-28
+updated: 2027-01-01
 ---
 Work socks are one of the cheapest upgrades in a boot setup. Here's what the published specs and the Amazon listings say, so you can pick without buying five brands to find out.
 
-**Read this first:** these are researched picks. Prices and ratings are what I saw on Amazon and the makers' sites on Dec 5, 2026, and both Carhartt packs were rechecked on Dec 28, 2026 (see the refresh notes below). Amazon prices on multipacks swing a lot by size and color.
+**Read this first:** these are researched picks. Prices and ratings are what I saw on Amazon and the makers' sites on Dec 5, 2026, and both Carhartt packs were rechecked on Dec 28, 2026 and Jan 1, 2027 (see the refresh notes below). Amazon prices on multipacks swing a lot by size and color.
+
+Price refresh (Jan 1, 2027): we rechecked both Amazon listings, and both still open the intended Carhartt socks. The black X-Large Carhartt Force Midweight Crew 3-pack had a one-time price of $16.99 (about $5.66 a pair), in stock, with 4.5 stars from 26,952 ratings. The grey X-Large Carhartt Midweight Cotton Blend Steel Toe Boot Sock 2-pack had a one-time price of $17.99 (about $9.00 a pair), in stock, with 4.5 stars from 5,129 ratings. Both one-time prices are unchanged from Dec 28, 2026.
 
 ## The one rule: fiber
 

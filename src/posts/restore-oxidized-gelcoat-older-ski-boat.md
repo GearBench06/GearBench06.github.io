@@ -3,11 +3,13 @@ category: boat-lake
 order: 08
 description: A research guide to bringing dull, chalky gelcoat back on a 30 to 50 year old fiberglass boat: the order to do it in, when not to wet sand, and three products compared on specs and Amazon buyer feedback.
 date: 2026-12-05
-updated: 2026-12-28
+updated: 2027-01-01
 ---
 Will is working on a 1978 Correct Craft Ski Tique and a 1985 Ski Nautique, and old fiberglass boats have one problem in common: dull, chalky gelcoat. This is the research version of how people bring it back, plus three products that cover the steps. Prices are at time of writing (Dec 2026), and all three products were rechecked on Dec 28, 2026.
 
 **Read this first:** these are researched picks. The process comes from published guides (cited below); the product details and ratings come from the Amazon listings as seen on Dec 5, 2026, with newer ratings in the Dec 28, 2026 refresh notes. If your boat has cracked, flaking or crazed gelcoat, none of this applies, and you need a pro to look at it.
+
+Price refresh (Jan 1, 2027): we rechecked all three Amazon listings, and each still opens the intended product and was in stock. TotalBoat White Knight, 15 oz, was $16.99 with 4.2 stars from 242 ratings. Meguiar's M49, 16 oz, was $14.97 with 4.4 stars from 5,704 ratings. Meguiar's M2501, 32 oz, was $11.04 with 4.6 stars from 477 ratings. That's $43.00 for all three at these one-time prices, with no change in price since Dec 28, 2026.
 
 ## The order that comes up everywhere
 

@@ -3,6 +3,10 @@
 # The visible H1 and the URL slug never change. Edit here, then run python3 build.py.
 
 SEO = {
+    "best-3d-printer-tool-kits": ("Best 3D Printer Tool Kits for 2027: 6 Sets Compared",
+        "Best 3D printer tool kits for 2027: six all-in-one sets for print removal, finishing and maintenance compared on included tools, price and reviews."),
+    "best-boat-trailer-tires-bearing-kits": ("Best Boat Trailer Tires and Bearing Kits",
+        "Best boat trailer tires and bearing kits: eCustomrim tire and wheel assemblies, replacement hubs, bearing kits and marine grease compared by fit and price."),
     "best-dewalt-milwaukee-batteries-chargers": ("Best DeWalt 20V and Milwaukee M18 Batteries & Chargers",
         "Best DeWalt 20V MAX and Milwaukee M18 batteries and chargers: genuine spare packs and fast chargers compared on price per amp-hour and buyer feedback."),
     "best-3d-printer-enclosures-air-filters-abs-asa": ("Best 3D Printer Enclosures and Air Filters for ABS/ASA",
@@ -131,10 +135,12 @@ SEO = {
 
 # Related guides shown at the end of each post (3-4 links), matched by topic.
 RELATED = {
+    "best-3d-printer-tool-kits": ["best-bambu-printer-accessories", "best-beginner-3d-printers-under-500", "bambu-lab-x2d-nozzle-hotend-build-plate-guide", "bambu-ams-2-pro-maintenance-drying-ptfe-tubes"],
+    "best-boat-trailer-tires-bearing-kits": ["best-boat-trailer-accessories", "best-cordless-tire-inflators", "boat-winterizing-supplies-inboard-ski-boat", "best-half-inch-drive-impact-socket-sets"],
     "best-dewalt-milwaukee-batteries-chargers": ["best-dewalt-milwaukee-combo-kits", "dewalt-vs-milwaukee-impact-driver", "best-cordless-tire-inflators", "dewalt-20v-max-work-lights"],
     "best-3d-printer-enclosures-air-filters-abs-asa": ["best-abs-asa-engineering-filament-bambu-x2d", "best-beginner-3d-printers-under-500", "best-filament-dryers", "bambu-lab-x2d-and-ams-2-pro"],
-    "best-beginner-3d-printers-under-500": ["best-3d-printer-enclosures-air-filters-abs-asa", "best-cheap-pla-filament-for-beginners", "best-pla-petg-filament-functional-parts", "bambu-lab-x2d-and-ams-2-pro", "best-bambu-printer-accessories"],
-    "best-boat-trailer-accessories": ["best-ski-boat-covers-winter-storage", "boat-winterizing-supplies-inboard-ski-boat", "best-battery-maintainers-boats-trucks-winter", "best-cordless-tire-inflators"],
+    "best-beginner-3d-printers-under-500": ["best-3d-printer-tool-kits", "best-3d-printer-enclosures-air-filters-abs-asa", "best-cheap-pla-filament-for-beginners", "best-pla-petg-filament-functional-parts", "bambu-lab-x2d-and-ams-2-pro", "best-bambu-printer-accessories"],
+    "best-boat-trailer-accessories": ["best-boat-trailer-tires-bearing-kits", "best-ski-boat-covers-winter-storage", "boat-winterizing-supplies-inboard-ski-boat", "best-battery-maintainers-boats-trucks-winter", "best-cordless-tire-inflators"],
     "best-safety-glasses-road-construction-work": ["best-headlamps-flashlights-night-shift-road-work", "best-cooling-gear-summer-road-work", "best-work-pants-construction-road-work", "best-high-vis-rain-jackets-road-crews"],
     "best-matte-pla-filament": ["best-cheap-pla-filament-for-beginners", "best-pla-petg-filament-functional-parts", "best-filament-storage-boxes-vacuum-bags", "best-filament-dryers"],
     "best-life-jackets-for-ski-boat": ["ski-rope-and-dock-lines-small-boat", "best-boat-fenders-dock-bumpers-ski-boat", "best-ski-boat-covers-winter-storage", "boat-winterizing-supplies-inboard-ski-boat"],
@@ -149,14 +155,14 @@ RELATED = {
     "best-truck-roadside-emergency-kits": ["best-heavy-duty-jump-starters", "viking-3400-peak-amp-jump-starter", "best-cordless-tire-inflators", "best-battery-maintainers-boats-trucks-winter"],
     "best-ski-boat-covers-winter-storage": ["best-boat-trailer-accessories", "best-boat-fenders-dock-bumpers-ski-boat", "boat-winterizing-supplies-inboard-ski-boat", "best-battery-maintainers-boats-trucks-winter", "restore-oxidized-gelcoat-older-ski-boat", "ski-rope-and-dock-lines-small-boat"],
     "best-cheap-pla-filament-for-beginners": ["best-beginner-3d-printers-under-500", "best-matte-pla-filament", "best-pla-petg-filament-functional-parts", "best-filament-dryers", "best-filament-storage-boxes-vacuum-bags", "bambu-lab-x2d-and-ams-2-pro"],
-    "best-cordless-tire-inflators": ["best-dewalt-milwaukee-batteries-chargers", "best-truck-roadside-emergency-kits", "best-heavy-duty-jump-starters", "viking-3400-peak-amp-jump-starter", "best-battery-maintainers-boats-trucks-winter", "dewalt-vs-milwaukee-impact-driver"],
+    "best-cordless-tire-inflators": ["best-boat-trailer-tires-bearing-kits", "best-dewalt-milwaukee-batteries-chargers", "best-truck-roadside-emergency-kits", "best-heavy-duty-jump-starters", "viking-3400-peak-amp-jump-starter", "best-battery-maintainers-boats-trucks-winter", "dewalt-vs-milwaukee-impact-driver"],
     "best-battery-maintainers-boats-trucks-winter": ["best-ski-boat-covers-winter-storage", "boat-winterizing-supplies-inboard-ski-boat", "viking-3400-peak-amp-jump-starter", "best-heavy-duty-jump-starters", "best-cordless-tire-inflators"],
     "511-atac-2-0-8-side-zip": ["best-work-boots-asphalt-paving", "best-work-socks-for-long-shifts", "best-insulated-work-gloves-cold-weather", "dewalt-vs-milwaukee-heated-jackets"],
     "bambu-lab-x2d-and-ams-2-pro": ["best-beginner-3d-printers-under-500", "bambu-lab-x2d-nozzle-hotend-build-plate-guide", "best-filament-storage-boxes-vacuum-bags", "best-abs-asa-engineering-filament-bambu-x2d", "best-pla-petg-filament-functional-parts"],
     "bambu-lab-x2d-nozzle-hotend-build-plate-guide": ["bambu-lab-x2d-and-ams-2-pro", "best-abs-asa-engineering-filament-bambu-x2d", "best-bambu-printer-accessories", "best-pla-petg-filament-functional-parts"],
     "best-3000w-inverter-generators-vs-honda-eu3000is": ["honda-eu3000is-inverter-generator", "honda-eu3000is-accessories", "boat-winterizing-supplies-inboard-ski-boat", "best-heavy-duty-jump-starters"],
     "best-abs-asa-engineering-filament-bambu-x2d": ["best-3d-printer-enclosures-air-filters-abs-asa", "bambu-lab-x2d-and-ams-2-pro", "best-filament-dryers", "best-filament-storage-boxes-vacuum-bags", "bambu-lab-x2d-nozzle-hotend-build-plate-guide"],
-    "best-bambu-printer-accessories": ["bambu-lab-x2d-and-ams-2-pro", "bambu-lab-x2d-nozzle-hotend-build-plate-guide", "best-filament-dryers", "best-filament-storage-boxes-vacuum-bags"],
+    "best-bambu-printer-accessories": ["best-3d-printer-tool-kits", "bambu-lab-x2d-and-ams-2-pro", "bambu-lab-x2d-nozzle-hotend-build-plate-guide", "best-filament-dryers", "best-filament-storage-boxes-vacuum-bags"],
     "best-filament-dryers": ["best-3d-printer-enclosures-air-filters-abs-asa", "best-filament-storage-boxes-vacuum-bags", "best-pla-petg-filament-functional-parts", "best-abs-asa-engineering-filament-bambu-x2d", "best-bambu-printer-accessories"],
     "best-filament-storage-boxes-vacuum-bags": ["best-matte-pla-filament", "best-filament-dryers", "bambu-lab-x2d-and-ams-2-pro", "best-abs-asa-engineering-filament-bambu-x2d", "best-bambu-printer-accessories"],
     "best-headlamps-flashlights-night-shift-road-work": ["best-safety-glasses-road-construction-work", "dewalt-20v-max-work-lights", "best-work-boots-asphalt-paving", "best-insulated-work-gloves-cold-weather", "dewalt-vs-milwaukee-heated-jackets"],
@@ -166,7 +172,7 @@ RELATED = {
     "best-wire-strippers": ["dewalt-vs-milwaukee-impact-driver", "dewalt-20v-max-work-lights", "best-heavy-duty-jump-starters", "viking-3400-peak-amp-jump-starter"],
     "best-work-boots-asphalt-paving": ["best-cooling-gear-summer-road-work", "best-work-pants-construction-road-work", "best-work-socks-for-long-shifts", "511-atac-2-0-8-side-zip", "best-insulated-work-gloves-cold-weather", "best-headlamps-flashlights-night-shift-road-work"],
     "best-work-socks-for-long-shifts": ["best-work-pants-construction-road-work", "best-heated-socks-for-work", "best-work-boots-asphalt-paving", "511-atac-2-0-8-side-zip", "best-insulated-work-gloves-cold-weather", "dewalt-vs-milwaukee-heated-jackets"],
-    "boat-winterizing-supplies-inboard-ski-boat": ["best-boat-trailer-accessories", "best-ski-boat-covers-winter-storage", "best-battery-maintainers-boats-trucks-winter", "restore-oxidized-gelcoat-older-ski-boat", "ski-rope-and-dock-lines-small-boat", "honda-eu3000is-inverter-generator"],
+    "boat-winterizing-supplies-inboard-ski-boat": ["best-boat-trailer-tires-bearing-kits", "best-boat-trailer-accessories", "best-ski-boat-covers-winter-storage", "best-battery-maintainers-boats-trucks-winter", "restore-oxidized-gelcoat-older-ski-boat", "ski-rope-and-dock-lines-small-boat", "honda-eu3000is-inverter-generator"],
     "dewalt-20v-max-work-lights": ["best-headlamps-flashlights-night-shift-road-work", "dewalt-vs-milwaukee-impact-driver", "best-wire-strippers", "dewalt-vs-milwaukee-heated-jackets"],
     "dewalt-vs-milwaukee-heated-jackets": ["best-heated-socks-for-work", "best-insulated-work-gloves-cold-weather", "dewalt-20v-max-work-lights", "best-work-socks-for-long-shifts", "dewalt-vs-milwaukee-impact-driver"],
     "dewalt-vs-milwaukee-impact-driver": ["best-dewalt-milwaukee-batteries-chargers", "best-half-inch-drive-impact-socket-sets", "dewalt-20v-max-work-lights", "best-wire-strippers", "dewalt-vs-milwaukee-heated-jackets", "viking-3400-peak-amp-jump-starter"],

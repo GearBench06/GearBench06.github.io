@@ -132,3 +132,5 @@ For that first filament, you can also buy direct: <a href="https://www.awin1.com
 **Will accessories from one Bambu printer fit another?** Not always. The A1 and P1S take 256 x 256 mm build plates, while the A1 mini takes 180 x 180 mm plates. Check the printer name on any replacement part before ordering.
 
 If you already own an open printer and want to try ABS or ASA, see [best 3D printer enclosures and air filters](../best-3d-printer-enclosures-air-filters-abs-asa/).
+
+For cutters, scrapers and finishing tools in one purchase, see [best 3D printer tool kits](../best-3d-printer-tool-kits/).

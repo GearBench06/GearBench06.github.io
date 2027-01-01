@@ -21,7 +21,7 @@ DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
 OTHER_AFFILIATES = "This site also earns commissions from other affiliate programs, such as Polymaker, Awin and Impact partners."
 CONTACT_PLACEHOLDER = '<a href="mailto:gearbench06@gmail.com">gearbench06@gmail.com</a>'
 TODAY = "2026-12-25"
-BUILD_DATE = "2026-12-29"   # date of the last site-wide change (used for sitemap lastmod of hub and static pages)
+BUILD_DATE = "2027-01-01"   # date of the last site-wide change (used for sitemap lastmod of hub and static pages)
 
 CATEGORIES = [
     ("3d-printing", "3D printing gear & filament", "Beginner 3D printers, filament, dryers and add-ons for Bambu-style printers. Will runs a Bambu Lab X2D."),
@@ -41,6 +41,8 @@ CAT_FEATURED = {'3d-printing': [('best-beginner-3d-printers-under-500', 'best be
 
 HOME_IMG = ("hero-home", "Illustration of a tidy garage workbench with a 3D printer, filament spools, cordless tools and work boots, with a lake and a vintage ski boat in the window")
 IMAGES = {
+    "best-3d-printer-tool-kits": ("bambu-accessories", "Illustration of an enclosed 3D printer on a workbench with a spool holder, build plate, scraper and printed parts"),
+    "best-boat-trailer-tires-bearing-kits": ("ski-rope-dock-lines", "Illustration of a vintage wooden-trim ski boat at a dock on a calm lake with coiled dock lines and a ski rope"),
     "bambu-ams-2-pro-maintenance-drying-ptfe-tubes": ("hero-x2d-ams", "Will's Bambu Lab AMS 2 Pro loaded with four spools of filament on top of his X2D"),
     "best-dewalt-milwaukee-batteries-chargers": ("impact-drivers", "Illustration of two cordless impact drivers on a workbench with a socket set and a bag of screws"),
     "best-3d-printer-enclosures-air-filters-abs-asa": ("bambu-accessories", "Illustration of an enclosed 3D printer on a workbench with a spool holder, build plate, scraper and printed parts"),

@@ -86,3 +86,5 @@ These are from Bambu's own store and spec pages, not Amazon.
 5. Heat-set inserts the first time you need a real thread.
 
 Add up the listing prices above and that's roughly $100, and it covers most of what the roundups and forum threads we read say people reach for early on.
+
+If you'd rather buy everything in one case, see [best 3D printer tool kits](../best-3d-printer-tool-kits/), which compares all-in-one sets.

@@ -132,3 +132,5 @@ Discover Boating's checklist covers the rest of the trailer as well:
 At fuel stops, check the hubs. Discover Boating says an excessively hot hub is the main warning sign of overheating bearings or a sticking brake.
 
 For the rest of the off-season work, see [boat winterizing supplies for an inboard ski boat](../boat-winterizing-supplies-inboard-ski-boat/) and [best battery maintainers for boats and trucks](../best-battery-maintainers-boats-trucks-winter/). If you're checking wheel nuts with an impact driver, finish with a torque wrench set to your trailer's specification; our [1/2-inch impact socket set guide](../best-half-inch-drive-impact-socket-sets/) covers sockets for lug nuts.
+
+If the tires or bearings themselves need replacing, see [best boat trailer tires and bearing kits](../best-boat-trailer-tires-bearing-kits/).

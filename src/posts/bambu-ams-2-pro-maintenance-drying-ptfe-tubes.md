@@ -114,3 +114,5 @@ Going by Bambu's guides, not by testing every item:
 That's roughly $25 of parts to head off most feeding problems. If you're still setting up your printer, see [Bambu printer accessories worth buying](../best-bambu-printer-accessories/) and [X2D nozzles, hotends and build plates](../bambu-lab-x2d-nozzle-hotend-build-plate-guide/).
 
 [Check the AMS 2 Pro on Amazon](amz:B0F6397NCM)
+
+For general maintenance and finishing tools, see [best 3D printer tool kits](../best-3d-printer-tool-kits/).
